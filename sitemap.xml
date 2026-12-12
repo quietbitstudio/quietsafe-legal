@@ -2,7 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://quietbitstudio.cz/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://quietbitstudio.cz/sluzby/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://quietbitstudio.cz/studio/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://quietbitstudio.cz/produkty/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://quietbitstudio.cz/kontakt/</loc>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://quietbitstudio.cz/quietsafe/</loc>

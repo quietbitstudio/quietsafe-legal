@@ -74,7 +74,7 @@
         '<div class="privacy-consent__copy">' +
           '<strong id="privacy-consent-title">Nastavení soukromí a cookies</strong>' +
           '<p>Používáme nezbytné technologie pro provoz webu. S vaším souhlasem také používáme Microsoft UET a Google Ads k přesnějšímu měření návštěvnosti a účinnosti reklamy. Bez souhlasu zůstávají reklamní značky v omezeném režimu bez reklamních cookies.</p>' +
-          '<a href="/privacy-policy.html#website-measurement">Více informací</a>' +
+          '<a href="/mereni-webu/">Více informací</a>' +
         '</div>' +
         '<div class="privacy-consent__actions">' +
           '<button type="button" class="privacy-consent__button privacy-consent__button--secondary" data-consent="denied">Pouze nezbytné</button>' +
