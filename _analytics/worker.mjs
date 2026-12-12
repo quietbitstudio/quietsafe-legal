@@ -17,6 +17,7 @@ const ranges = new Map([
 ]);
 const routes = new Map([
   ["/view", "POST"],
+  ["/setup-status", "GET"],
   ["/setup", "POST"],
   ["/login", "POST"],
   ["/logout", "POST"],
@@ -118,11 +119,15 @@ export class Stats extends DurableObject {
     return json({ token });
   }
 
+  hasAdmin() {
+    return this.sql.exec("SELECT 1 FROM admin WHERE id = 1").toArray().length > 0;
+  }
+
   async setup(request) {
-    const body = await readJson(request);
-    if (this.sql.exec("SELECT 1 FROM admin WHERE id = 1").toArray().length) {
+    if (this.hasAdmin()) {
       return json({ error: "setup_complete" }, 409);
     }
+    const body = await readJson(request);
     const setupKey = this.env.ADMIN_SETUP_KEY;
     if (!setupKey || setupKey.length < 32 || typeof body?.code !== "string" ||
         !timingSafeEqual(digest(body.code), digest(setupKey))) {
@@ -196,6 +201,9 @@ export class Stats extends DurableObject {
   fetch(request) {
     const url = new URL(request.url);
     if (url.pathname === "/view") return this.recordView();
+    if (url.pathname === "/setup-status") {
+      return json({ available: this.env.ADMIN_SETUP_KEY?.length >= 32 && !this.hasAdmin() });
+    }
     if (url.pathname === "/setup") return this.setup(request);
     if (url.pathname === "/login") return this.login(request);
 

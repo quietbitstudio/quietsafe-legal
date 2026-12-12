@@ -18,7 +18,7 @@ const messages = {
   invalid_setup: "Jednorázový kód není platný.",
   invalid_password: "Nové heslo musí mít alespoň 8 znaků a vejít se do 256 bajtů.",
   setup_complete: "Účet je už nastavený. Přihlas se heslem správce.",
-  invalid_login: "Přihlášení se nezdařilo. Zkontroluj heslo nebo dokonči první nastavení.",
+  invalid_login: "Přihlášení se nezdařilo. Zkontroluj heslo.",
   rate_limit: "Příliš mnoho pokusů. Počkej 15 minut a zkus to znovu."
 };
 
@@ -61,6 +61,28 @@ function showLogin(message = "") {
   dashboard.hidden = true;
   auth.hidden = false;
   authStatus.textContent = message;
+}
+
+function showSetupForm(visible) {
+  setup.hidden = !visible;
+  login.hidden = visible;
+  setupSwitch.textContent = visible ? "Zpět k přihlášení" : "První nastavení";
+}
+
+function closeSetup() {
+  setup.reset();
+  showSetupForm(false);
+  setupSwitch.hidden = true;
+}
+
+async function checkSetupAvailability() {
+  const status = await callApi("/setup-status").catch(() => null);
+  if (status?.available === true && !token) {
+    setupSwitch.hidden = false;
+    return true;
+  }
+  closeSetup();
+  return false;
 }
 
 function formatDay(day) {
@@ -118,19 +140,20 @@ async function authenticate(event) {
     auth.hidden = true;
     dashboard.hidden = false;
     authStatus.textContent = "";
-    if (confirm) setupSwitch.click();
+    closeSetup();
     await showStats(periods.querySelector("[data-period=today]"));
   } catch (error) {
+    if (confirm && error.status === 409) closeSetup();
     authStatus.textContent = error.message;
   } finally {
     submit.disabled = false;
   }
 }
 
-setupSwitch.addEventListener("click", () => {
-  setup.hidden = !setup.hidden;
-  login.hidden = !setup.hidden;
-  setupSwitch.textContent = setup.hidden ? "První nastavení" : "Zpět k přihlášení";
+setupSwitch.addEventListener("click", async () => {
+  const opening = setup.hidden;
+  if (opening && !(await checkSetupAvailability())) return;
+  showSetupForm(opening);
   authStatus.textContent = "";
 });
 login.addEventListener("submit", authenticate);
@@ -149,3 +172,7 @@ document.getElementById("sign-out").addEventListener("click", async () => {
     showLogin("Přehled je zavřený. Pokud odhlášení nedorazilo na server, relace vyprší automaticky.");
   }
 });
+window.addEventListener("pageshow", event => {
+  if (event.persisted) void checkSetupAvailability();
+});
+void checkSetupAvailability();
