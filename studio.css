@@ -231,8 +231,16 @@ h2 { font-size: clamp(1.55rem, 3vw, 2.45rem); }
 .service-icon::before, .service-icon::after { content: ""; }
 .browser-icon::before { width: 23px; height: 16px; border: 2px solid currentColor; border-radius: 3px; }
 .browser-icon::after { position: absolute; width: 20px; height: 2px; top: 17px; background: currentColor; }
-.edit-icon::before { width: 21px; height: 6px; border: 2px solid currentColor; border-radius: 2px; transform: rotate(-45deg); }
-.edit-icon::after { position: absolute; bottom: 11px; left: 11px; width: 5px; height: 5px; background: currentColor; clip-path: polygon(20% 0, 100% 80%, 0 100%); }
+.examples-icon::before, .examples-icon::after {
+  position: absolute;
+  width: 17px;
+  height: 13px;
+  border: 2px solid currentColor;
+  border-radius: 2px;
+}
+
+.examples-icon::before { top: 11px; left: 10px; }
+.examples-icon::after { top: 17px; left: 16px; background: var(--blue-wash); }
 
 .page-intro { padding-block: clamp(45px, 7vw, 96px) clamp(28px, 4vw, 54px); }
 .page-intro h1 { font-size: clamp(2.55rem, 6.35vw, 5.2rem); }
@@ -260,6 +268,21 @@ h2 { font-size: clamp(1.55rem, 3vw, 2.45rem); }
 }
 
 .service-list li::marker { color: var(--blue); }
+
+.service-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 5vw, 72px);
+}
+
+.service-feature > .service-list {
+  margin: 0;
+  padding: 12px 0 12px 34px;
+  border-top: 0;
+  border-left: 1px solid var(--line);
+}
+
 .web-examples {
   margin-top: clamp(36px, 5vw, 68px);
   padding-top: clamp(28px, 4vw, 48px);
@@ -325,11 +348,16 @@ h2 { font-size: clamp(1.55rem, 3vw, 2.45rem); }
 @media (max-width: 700px) {
   .header-inner { flex-wrap: wrap; gap: 8px; }
   .studio-nav { justify-content: space-between; width: 100%; }
-  .home-hero-inner, .home-capabilities, .service-grid, .studio-overview, .contact-grid, .product {
+  .home-hero-inner, .home-capabilities, .service-grid, .studio-overview, .contact-grid, .product, .service-feature {
     grid-template-columns: 1fr;
   }
   .home-copy h1 { font-size: clamp(2.65rem, 9.2vw, 4.45rem); }
   .hero-art { border-radius: 8px; }
+  .service-feature > .service-list {
+    padding: 16px 0 0 1.2em;
+    border-top: 1px solid var(--line);
+    border-left: 0;
+  }
 }
 
 @media (max-width: 380px) {
