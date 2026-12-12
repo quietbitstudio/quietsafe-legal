@@ -292,23 +292,35 @@ h2 { font-size: clamp(1.55rem, 3vw, 2.45rem); }
 .web-examples h2 { margin-bottom: 20px; }
 
 .example-card {
-  padding: clamp(20px, 3vw, 32px);
   border: 1px solid var(--line);
   border-radius: 9px;
   background: var(--blue-wash);
 }
+
+.example-link {
+  display: block;
+  height: 100%;
+  overflow: hidden;
+  border-radius: inherit;
+  text-decoration: none;
+}
+
+.example-preview { width: 100%; height: auto; border-bottom: 1px solid var(--line); }
+.example-copy { padding: clamp(20px, 3vw, 32px); }
 
 .example-card h3 {
   margin: 10px 0 8px;
   font-size: clamp(1.3rem, 2.4vw, 1.8rem);
   line-height: 1.15;
   letter-spacing: -.025em;
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: .2em;
 }
 
-.example-card a { color: var(--blue); text-underline-offset: .2em; }
-.example-card a:hover { color: var(--ink); }
+.example-link:hover h3 { color: var(--ink); }
 .example-card h3 span { font-size: .75em; }
-.example-card > p:last-child { color: var(--muted); }
+.example-copy > p:last-child { color: var(--muted); }
 .services-contact { margin-top: 24px; }
 .studio-panel:nth-child(2) { background: var(--blue-wash); }
 
