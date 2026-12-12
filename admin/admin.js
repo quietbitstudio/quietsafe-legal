@@ -1,4 +1,4 @@
-import { trafficApi } from "/traffic-config.js?v=1";
+import { excludeOwnBrowser, trafficApi } from "/traffic-config.js?v=2";
 
 const auth = document.getElementById("auth");
 const login = document.getElementById("login");
@@ -6,6 +6,7 @@ const setup = document.getElementById("setup");
 const setupSwitch = document.getElementById("show-setup");
 const authStatus = document.getElementById("auth-status");
 const statsStatus = document.getElementById("stats-status");
+const ownViewsStatus = document.getElementById("own-views-status");
 const dashboard = document.getElementById("dashboard");
 const periods = document.getElementById("periods");
 const results = document.getElementById("results");
@@ -136,6 +137,9 @@ async function authenticate(event) {
   try {
     const session = await callApi(confirm ? "/setup" : "/login", "POST", data);
     token = session.token;
+    ownViewsStatus.textContent = excludeOwnBrowser()
+      ? "Zobrazení z tohoto prohlížeče se nezapočítávají."
+      : "Prohlížeč nepovolil uložit výjimku. Zobrazení se mohou započítat.";
     form.reset();
     auth.hidden = true;
     dashboard.hidden = false;

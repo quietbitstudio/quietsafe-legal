@@ -1,9 +1,9 @@
-import { trafficApi } from "./traffic-config.js?v=1";
+import { isOwnBrowserExcluded, trafficApi } from "./traffic-config.js?v=2";
 
 function recordView() {
   if (document.visibilityState !== "visible") return;
   document.removeEventListener("visibilitychange", recordView);
-  if (!trafficApi) return;
+  if (!trafficApi || isOwnBrowserExcluded()) return;
   fetch(trafficApi + "/view", {
     method: "POST",
     credentials: "omit",

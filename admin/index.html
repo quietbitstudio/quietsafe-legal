@@ -10,7 +10,7 @@
   <link rel="icon" href="/favicon-96x96.png" type="image/png">
   <link rel="stylesheet" href="/studio.css?v=20261212-5">
   <link rel="stylesheet" href="/admin/admin.css?v=1">
-  <script type="module" src="/admin/admin.js?v=4"></script>
+  <script type="module" src="/admin/admin.js?v=5"></script>
 </head>
 <body>
   <header class="studio-header">
@@ -48,6 +48,7 @@
         <h2 id="stats-title">Přehled návštěvnosti</h2>
         <button class="admin-text-button" type="button" id="sign-out">Odhlásit se</button>
       </div>
+      <p class="admin-status" id="own-views-status"></p>
       <div class="admin-periods" id="periods" role="group" aria-label="Období">
         <button type="button" data-period="yesterday" aria-pressed="false">Včera</button>
         <button type="button" data-period="today" aria-pressed="true">Dnes</button>
@@ -63,7 +64,7 @@
           <strong id="total"></strong>
           <span>Zobrazení stránek</span>
         </div>
-        <p class="admin-description">Každé otevření stránky zvyšuje počet zobrazení, včetně opakovaných otevření. Dny se řídí českým časem.</p>
+        <p class="admin-description">Přehled zahrnuje i opakovaná otevření stránek návštěvníky. Dny se řídí českým časem.</p>
         <div class="admin-table">
           <table>
             <thead><tr><th scope="col">Den</th><th scope="col">Zobrazení</th></tr></thead>
