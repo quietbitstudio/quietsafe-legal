@@ -231,7 +231,8 @@ h2 { font-size: clamp(1.55rem, 3vw, 2.45rem); }
 .service-icon::before, .service-icon::after { content: ""; }
 .browser-icon::before { width: 23px; height: 16px; border: 2px solid currentColor; border-radius: 3px; }
 .browser-icon::after { position: absolute; width: 20px; height: 2px; top: 17px; background: currentColor; }
-.app-icon::before { width: 7px; height: 7px; margin: 0 10px 10px 0; background: currentColor; box-shadow: 10px 0, 0 10px, 10px 10px; }
+.edit-icon::before { width: 21px; height: 6px; border: 2px solid currentColor; border-radius: 2px; transform: rotate(-45deg); }
+.edit-icon::after { position: absolute; bottom: 11px; left: 11px; width: 5px; height: 5px; background: currentColor; clip-path: polygon(20% 0, 100% 80%, 0 100%); }
 
 .page-intro { padding-block: clamp(45px, 7vw, 96px) clamp(28px, 4vw, 54px); }
 .page-intro h1 { font-size: clamp(2.55rem, 6.35vw, 5.2rem); }
