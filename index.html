@@ -19,19 +19,19 @@
   </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>QuietBit Studio | Aplikace s důrazem na soukromí</title>
-  <meta name="description" content="QuietBit Studio vytváří srozumitelné aplikace s důrazem na soukromí, lokální zpracování dat a jednoduché používání. Poznejte aplikaci QuietSafe pro Windows.">
+  <title>QuietBit Studio | Tvorba webů a aplikací pro Windows</title>
+  <meta name="description" content="QuietBit Studio navrhuje a vytváří webové stránky a desktopové aplikace pro Windows. Seznamte se s našimi službami a vlastní aplikací QuietSafe.">
   <link rel="canonical" href="https://quietbitstudio.cz/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="cs_CZ">
   <meta property="og:title" content="QuietBit Studio">
-  <meta property="og:description" content="Praktické aplikace s důrazem na soukromí a jednoduché používání.">
+  <meta property="og:description" content="Nezávislé studio pro tvorbu webových stránek a vývoj aplikací pro Windows.">
   <meta property="og:url" content="https://quietbitstudio.cz/">
   <meta property="og:image" content="https://quietbitstudio.cz/assets/quietbit-studio-google-1200.png">
-  <meta name="theme-color" content="#07131f">
+  <meta name="theme-color" content="#f6f7f0">
   <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=20260724-3">
+  <link rel="stylesheet" href="studio.css">
   <link rel="stylesheet" href="uet-consent.css">
   <script src="uet-consent.js"></script>
   <script type="application/ld+json">
@@ -41,120 +41,132 @@
     "name": "QuietBit Studio",
     "url": "https://quietbitstudio.cz/",
     "email": "quietbitstudio@gmail.com",
-    "description": "Vývoj praktických aplikací s důrazem na soukromí, lokální zpracování dat a jednoduché používání.",
+    "description": "Tvorba webových stránek a vývoj desktopových aplikací pro Windows.",
     "logo": "https://quietbitstudio.cz/assets/quietbit-studio-google-1200.png"
   }
   </script>
 </head>
-<body class="studio-page">
+<body>
   <a class="skip-link" href="#obsah">Přejít na obsah</a>
-  <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand studio-brand" href="#top" aria-label="QuietBit Studio – úvod">
-        <img class="studio-logo" src="assets/quietbit-studio-mark.svg" alt="" width="40" height="40">
+  <header class="studio-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <img src="assets/quietbit-studio-mark.svg" alt="" width="38" height="38">
         <span>QuietBit Studio</span>
       </a>
-      <nav aria-label="Hlavní navigace">
-        <a href="#studio">O studiu</a>
-        <a href="#aplikace">Aplikace</a>
-        <a href="#kontakt">Kontakt</a>
-        <a class="nav-cta" href="/quietsafe/">QuietSafe</a>
+      <nav class="studio-nav" aria-label="Hlavní navigace">
+        <a href="#sluzby">Služby</a>
+        <a href="#studio">Studio</a>
+        <a href="#aplikace">Produkty</a>
+        <a class="nav-contact" href="#kontakt">Kontakt <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
 
-  <main id="obsah">
-    <section class="hero studio-hero" id="top">
-      <div class="container studio-hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow"><span></span> Nezávislé softwarové studio</p>
-          <h1>Technologie, které pracují <em>pro vás.</em></h1>
-          <p class="hero-lead">QuietBit Studio vytváří praktické aplikace s důrazem na soukromí, srozumitelnost a kontrolu uživatele nad vlastními daty.</p>
-          <div class="hero-actions">
-            <a class="button primary" href="#aplikace">Prohlédnout aplikace</a>
-            <a class="button secondary" href="#studio">Poznat QuietBit Studio</a>
-          </div>
+  <main id="obsah" tabindex="-1">
+    <section class="container studio-hero" aria-labelledby="studio-title">
+      <div>
+        <p class="eyebrow">Nezávislé softwarové studio</p>
+        <h1 id="studio-title">Tvoříme weby. <span>Vyvíjíme pro Windows.</span></h1>
+        <p class="hero-lead">Navrhujeme a vytváříme webové stránky a desktopové aplikace. Od jednoduchého webu pro představení firmy až po program, který usnadní konkrétní práci.</p>
+        <div class="hero-actions">
+          <a class="studio-button" href="#sluzby">Prohlédnout služby <span aria-hidden="true">↓</span></a>
+          <a class="studio-link" href="#kontakt">Probrat projekt <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="studio-identity" aria-label="Logo QuietBit Studio">
-          <img class="studio-mark-large" src="assets/quietbit-studio-mark.svg" alt="Propojený monogram písmen Q a B – logo QuietBit Studio" width="512" height="512">
-          <p>Oficiální značka<br><strong>QuietBit Studio</strong></p>
-        </div>
+      </div>
+      <div class="hero-art">
+        <img src="assets/studio-web-windows.webp" alt="" width="1327" height="1185" fetchpriority="high">
       </div>
     </section>
 
-    <section class="trust-strip" aria-label="Hodnoty QuietBit Studio">
-      <div class="container trust-grid">
-        <div><strong>01</strong><span><b>Soukromí</b>Citlivá data mají zůstat pod kontrolou uživatele.</span></div>
-        <div><strong>02</strong><span><b>Jednoduchost</b>Funkce mají být srozumitelné bez zbytežité složitosti.</span></div>
-        <div><strong>03</strong><span><b>Praktičnost</b>Software má řešit skutečné každodenní potřeby.</span></div>
-      </div>
-    </section>
-
-    <section class="section" id="studio">
-      <div class="container studio-about">
-        <div class="section-heading">
-          <p class="eyebrow"><span></span> QuietBit Studio</p>
-          <h2>Klidný přístup k digitálním nástrojům</h2>
-        </div>
-        <div class="studio-about-copy">
-          <p>Vyvíjíme software, který dává uživatelům jasnou kontrolu nad tím, co se děje s jejich daty. Zaměřujeme se na aplikace pro Windows a na řešení, která lze používat bez zbytečně složitého nastavování.</p>
-          <p>QuietSafe je první aplikací našeho studia. Další produkty budou postupně přibývat na tomto webu, každý s vlastní přehlednou stránkou.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section apps-section" id="aplikace">
+    <section class="studio-section services" id="sluzby" aria-labelledby="services-title">
       <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow"><span></span> Naše aplikace</p>
-          <h2>Software od QuietBit Studio</h2>
-          <p>Každá aplikace má vlastní stránku s podrobnými informacemi, funkcemi a bezpečným odkazem ke stažení.</p>
+        <div class="section-intro">
+          <h2 id="services-title">S čím vám pomůžeme</h2>
+          <p>Postavíme nový web, přepracujeme stávající stránky nebo navrhneme nástroj, který zapadne do vaší každodenní práce.</p>
         </div>
-        <article class="product-card">
-          <div class="product-visual">
-            <img src="assets/quietsafe-shield-clean.png" alt="Logo aplikace QuietSafe" width="1080" height="1080">
-          </div>
-          <div class="product-copy">
-            <p class="product-label">Aplikace pro Windows</p>
-            <h3>QuietSafe</h3>
-            <p>Lokální správa a šifrování vybraných dokumentů, fotografií, videí a dalších souborů pomocí hlavního hesla.</p>
-            <ul class="product-points">
-              <li>Lokální ukládání souborů</li>
-              <li>Bez povinného cloudu</li>
-              <li>Dostupné v Microsoft Storu</li>
+        <div class="service-grid">
+          <article class="service-card">
+            <span class="service-icon browser-icon" aria-hidden="true"></span>
+            <h3>Webové stránky</h3>
+            <p>Navrhneme strukturu a vzhled stránek podle toho, co mají návštěvníci najít nebo udělat. Web přizpůsobíme počítači i mobilu.</p>
+            <ul class="service-list">
+              <li>Firemní a prezentační weby</li>
+              <li>Produktové stránky</li>
+              <li>Úpravy stávajících webů</li>
             </ul>
-            <a class="button primary" href="/quietsafe/">Zjistit více o QuietSafe</a>
-          </div>
-        </article>
-        <div class="future-products">
-          <span>Další aplikace</span>
-          <p>Toto místo je připravené pro budoucí programy QuietBit Studio.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-icon app-icon" aria-hidden="true"></span>
+            <h3>Aplikace pro Windows</h3>
+            <p>Vytváříme desktopové programy, které zjednodušují práci se soubory a daty nebo šetří čas při opakovaných úkolech.</p>
+            <ul class="service-list">
+              <li>Pracovní nástroje na míru</li>
+              <li>Lokální práce se soubory a daty</li>
+              <li>Automatizace opakovaných úloh</li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="section cta-section" id="kontakt">
-      <div class="container cta-box">
+    <section class="studio-section about" id="studio" aria-labelledby="about-title">
+      <div class="container about-inner">
         <div>
-          <p class="eyebrow"><span></span> Kontakt</p>
-          <h2>Máte otázku?</h2>
-          <p>Napište nám ohledně aplikací, podpory nebo QuietBit Studio.</p>
+          <p class="eyebrow">O studiu</p>
+          <h2 id="about-title">Od nápadu k funkčnímu řešení</h2>
         </div>
-        <a class="button primary" href="mailto:quietbitstudio@gmail.com">quietbitstudio@gmail.com</a>
+        <div class="about-copy">
+          <p>QuietBit Studio je nezávislé studio, které spojuje návrh webových stránek s vývojem softwaru. Na začátku si ujasníme, komu má projekt sloužit a co má zvládnout. Podle toho navrhneme strukturu, vzhled i funkce.</p>
+          <p>Záleží nám na přehledném ovládání a soukromí. U desktopových aplikací volíme lokální zpracování dat tam, kde to dává smysl.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container studio-section products" id="aplikace" aria-labelledby="products-title">
+      <h2 id="products-title">Naše produkty</h2>
+      <article class="product">
+        <div class="product-image">
+          <img src="assets/quietsafe-shield-clean.png" alt="" width="1080" height="1080" loading="lazy" decoding="async">
+        </div>
+        <div class="product-copy">
+          <p class="product-label">Aplikace pro Windows</p>
+          <h3>QuietSafe</h3>
+          <p>Ukládejte a šifrujte dokumenty, fotografie a další soubory přímo ve svém počítači. QuietSafe je dostupný v Microsoft Storu.</p>
+        </div>
+        <a class="studio-link product-link" href="/quietsafe/">Poznat QuietSafe <span aria-hidden="true">↗</span></a>
+      </article>
+    </section>
+
+    <section class="container contact" id="kontakt" aria-labelledby="contact-title">
+      <div class="contact-panel">
+        <div>
+          <h2 id="contact-title">Máte v plánu web nebo aplikaci?</h2>
+          <p>Napište nám, co potřebujete a komu má projekt sloužit. Společně probereme možnosti.</p>
+        </div>
+        <a class="studio-button" href="mailto:quietbitstudio@gmail.com">quietbitstudio@gmail.com <span aria-hidden="true">↗</span></a>
       </div>
     </section>
   </main>
 
-  <footer>
+  <footer class="studio-footer">
     <div class="container footer-grid">
-      <div class="footer-brand">
-        <a class="brand studio-brand" href="#top"><img class="studio-logo" src="assets/quietbit-studio-mark.svg" alt="" width="40" height="40"><span>QuietBit Studio</span></a>
-        <p>Praktické aplikace s důrazem na soukromí a jednoduché používání.</p>
+      <div>
+        <a class="brand" href="#top"><img src="assets/quietbit-studio-mark.svg" alt="" width="38" height="38"><span>QuietBit Studio</span></a>
+        <p>Webové stránky a aplikace pro Windows.</p>
       </div>
-      <div><h3>Aplikace</h3><a href="/quietsafe/">QuietSafe</a></div>
-      <div><h3>Informace</h3><a href="privacy-policy.html">Ochrana osobních údajů</a><a href="terms.html">Licenční podmínky</a><a href="support.html">Podpora</a><a href="mailto:quietbitstudio@gmail.com">Kontakt</a></div>
+      <nav aria-label="Studio">
+        <a href="#sluzby">Služby</a>
+        <a href="#studio">O studiu</a>
+        <a href="/quietsafe/">QuietSafe</a>
+      </nav>
+      <nav aria-label="Podpora a právní informace">
+        <a href="privacy-policy.html">Ochrana osobních údajů</a>
+        <a href="terms.html">Licenční podmínky</a>
+        <a href="support.html">Podpora</a>
+      </nav>
     </div>
-    <div class="container footer-bottom"><span>© <span id="year">2026</span> QuietBit Studio</span><span>Software s respektem k vašim datům.</span></div>
+    <div class="container footer-bottom">© <span id="year">2026</span> QuietBit Studio</div>
   </footer>
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
