@@ -13,6 +13,7 @@ const total = document.getElementById("total");
 const daily = document.getElementById("daily");
 const countFormat = new Intl.NumberFormat("cs-CZ");
 const dayFormat = new Intl.DateTimeFormat("cs-CZ", { dateStyle: "medium", timeZone: "UTC" });
+const unavailableMessage = "Spojení s počítadlem se nezdařilo. Zkus to za chvíli znovu.";
 const messages = {
   invalid_setup: "Jednorázový kód není platný.",
   invalid_password: "Nové heslo musí mít alespoň 8 znaků a vejít se do 256 bajtů.",
@@ -29,17 +30,22 @@ async function callApi(path, method = "GET", data) {
   const headers = {};
   if (token) headers.Authorization = "Bearer " + token;
   if (data) headers["Content-Type"] = "application/json";
-  const reply = await fetch(trafficApi + path, {
-    method,
-    headers,
-    body: data ? JSON.stringify(data) : undefined,
-    credentials: "omit",
-    cache: "no-store",
-    referrerPolicy: "no-referrer"
-  });
+  let reply;
+  try {
+    reply = await fetch(trafficApi + path, {
+      method,
+      headers,
+      body: data ? JSON.stringify(data) : undefined,
+      credentials: "omit",
+      cache: "no-store",
+      referrerPolicy: "no-referrer"
+    });
+  } catch {
+    throw new Error(unavailableMessage);
+  }
   if (!reply.ok) {
     const body = await reply.json().catch(() => ({}));
-    const error = new Error(messages[body.error] ?? "Počítadlo teď není dostupné.");
+    const error = new Error(messages[body.error] ?? unavailableMessage);
     error.status = reply.status;
     throw error;
   }

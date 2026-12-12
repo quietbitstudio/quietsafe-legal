@@ -1,9 +1,9 @@
 import { DurableObject } from "cloudflare:workers";
-import { createHash, pbkdf2, randomBytes, timingSafeEqual } from "node:crypto";
+import { createHash, randomBytes, scrypt, timingSafeEqual } from "node:crypto";
 import { promisify } from "node:util";
 
-const deriveKey = promisify(pbkdf2);
-const passwordIterations = 220_000;
+const deriveKey = promisify(scrypt);
+const passwordCost = { N: 32_768, r: 8, p: 3, maxmem: 40 * 1024 * 1024 };
 const sessionDuration = 2 * 60 * 60 * 1000;
 const loginWindow = 15 * 60 * 1000;
 const ranges = new Map([
@@ -43,7 +43,7 @@ function digest(value) {
 }
 
 function hashPassword(password, salt) {
-  return deriveKey(password, salt, passwordIterations, 32, "sha512");
+  return deriveKey(password, salt, 32, passwordCost);
 }
 
 async function readJson(request) {
@@ -231,7 +231,12 @@ export default {
       });
     }
     if (request.method !== method) return new Response(null, { status: 405, headers });
-    const response = await env.STATS.getByName("public-site").fetch(request);
+    let response;
+    try {
+      response = await env.STATS.getByName("public-site").fetch(request);
+    } catch {
+      return Response.json({ error: "unavailable" }, { status: 503, headers });
+    }
     const result = new Response(response.body, response);
     for (const [name, value] of Object.entries(headers)) result.headers.set(name, value);
     return result;
