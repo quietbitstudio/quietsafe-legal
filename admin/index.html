@@ -10,7 +10,7 @@
   <link rel="icon" href="/favicon-96x96.png" type="image/png">
   <link rel="stylesheet" href="/studio.css?v=20261212-5">
   <link rel="stylesheet" href="/admin/admin.css?v=1">
-  <script type="module" src="/admin/admin.js?v=1"></script>
+  <script type="module" src="/admin/admin.js?v=2"></script>
 </head>
 <body>
   <header class="studio-header">
@@ -34,10 +34,10 @@
       <form id="setup" hidden>
         <label for="setup-code">Jednorázový kód pro zřízení účtu</label>
         <input id="setup-code" name="code" type="password" autocomplete="off" maxlength="128" required>
-        <label for="setup-password">Nové heslo (alespoň 15 znaků)</label>
-        <input id="setup-password" name="password" type="password" autocomplete="new-password" minlength="15" maxlength="256" required>
+        <label for="setup-password">Nové heslo (alespoň 8 znaků)</label>
+        <input id="setup-password" name="password" type="password" autocomplete="new-password" minlength="8" maxlength="256" required>
         <label for="setup-confirm">Zopakuj nové heslo</label>
-        <input id="setup-confirm" name="confirm" type="password" autocomplete="new-password" minlength="15" maxlength="256" required>
+        <input id="setup-confirm" name="confirm" type="password" autocomplete="new-password" minlength="8" maxlength="256" required>
         <button class="studio-button" type="submit">Nastavit heslo</button>
       </form>
       <p class="admin-status" id="auth-status" role="status"></p>

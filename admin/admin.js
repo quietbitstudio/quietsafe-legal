@@ -15,7 +15,7 @@ const countFormat = new Intl.NumberFormat("cs-CZ");
 const dayFormat = new Intl.DateTimeFormat("cs-CZ", { dateStyle: "medium", timeZone: "UTC" });
 const messages = {
   invalid_setup: "Jednorázový kód není platný.",
-  invalid_password: "Hesla se musí shodovat a mít alespoň 15 znaků.",
+  invalid_password: "Nové heslo musí mít alespoň 8 znaků a vejít se do 256 bajtů.",
   setup_complete: "Účet je už nastavený. Přihlas se heslem správce.",
   invalid_login: "Přihlášení se nezdařilo. Zkontroluj heslo nebo dokonči první nastavení.",
   rate_limit: "Příliš mnoho pokusů. Počkej 15 minut a zkus to znovu."
@@ -99,7 +99,7 @@ async function authenticate(event) {
   const confirm = form === setup;
   const data = Object.fromEntries(new FormData(form));
   if (confirm && data.password !== data.confirm) {
-    authStatus.textContent = messages.invalid_password;
+    authStatus.textContent = "Zadaná hesla se neshodují.";
     return;
   }
   const submit = form.querySelector("button");

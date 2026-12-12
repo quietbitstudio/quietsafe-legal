@@ -128,7 +128,7 @@ export class Stats extends DurableObject {
         !timingSafeEqual(digest(body.code), digest(setupKey))) {
       return json({ error: "invalid_setup" }, 403);
     }
-    if (typeof body.password !== "string" || body.password.length < 15 ||
+    if (typeof body.password !== "string" || body.password.length < 8 ||
         Buffer.byteLength(body.password) > 256 || body.password !== body.confirm) {
       return json({ error: "invalid_password" }, 400);
     }
