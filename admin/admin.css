@@ -1,0 +1,43 @@
+.admin-layout { padding-block: clamp(32px, 7vw, 78px); }
+.admin-layout h1 { margin-bottom: 24px; font-size: clamp(2.15rem, 5vw, 4rem); }
+.admin-layout h2 { font-size: clamp(1.4rem, 3vw, 1.9rem); }
+.admin-panel { padding: clamp(18px, 4vw, 36px); border: 1px solid var(--line); border-radius: 9px; background: var(--white); }
+.admin-auth { max-width: 470px; }
+.admin-auth h2 { margin-bottom: 22px; }
+.admin-auth form { display: grid; gap: 8px; }
+.admin-layout [hidden] { display: none; }
+.admin-auth label { font-weight: 650; }
+.admin-auth input {
+  width: 100%;
+  min-height: 46px;
+  padding: .6rem .75rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font: inherit;
+}
+.admin-auth input + label { margin-top: 5px; }
+.admin-auth .studio-button { justify-self: start; margin-top: 10px; }
+.admin-layout button { cursor: pointer; font-family: inherit; }
+.admin-layout button:focus-visible, .admin-layout input:focus-visible { outline: 3px solid #4774e7; outline-offset: 3px; }
+.admin-layout button:disabled { opacity: .6; cursor: wait; }
+.admin-bar { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px; }
+.admin-text-button { padding: 8px 0; border: 0; background: none; color: var(--blue); font-size: .95rem; text-decoration: underline; }
+.admin-periods { display: flex; flex-wrap: wrap; gap: 6px; margin-block: 20px; }
+.admin-periods button {
+  min-height: 44px;
+  padding-inline: 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--white);
+  color: var(--ink);
+  font-weight: 650;
+}
+.admin-periods button[aria-pressed="true"] { border-color: var(--blue); background: var(--blue); color: var(--white); }
+.admin-status, .admin-description { margin-block: 12px; color: var(--muted); }
+.admin-status:empty { display: none; }
+.admin-summary { display: flex; flex-direction: column; padding: 14px 18px; border-radius: 6px; background: var(--blue-wash); }
+.admin-summary strong { font-size: 2rem; line-height: 1.2; }
+.admin-table { max-height: 420px; overflow: auto; margin-top: 16px; }
+.admin-table table { width: 100%; border-collapse: collapse; }
+.admin-table th, .admin-table td { border-bottom: 1px solid var(--line); padding: 8px; text-align: left; }
+.admin-table td:last-child, .admin-table th:last-child { text-align: right; font-variant-numeric: tabular-nums; }

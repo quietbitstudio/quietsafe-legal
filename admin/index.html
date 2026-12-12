@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://*.workers.dev http://127.0.0.1:8787; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Návštěvnost webu | QuietBit Studio</title>
+  <link rel="icon" href="/favicon-96x96.png" type="image/png">
+  <link rel="stylesheet" href="/studio.css?v=20261212-5">
+  <link rel="stylesheet" href="/admin/admin.css?v=1">
+  <script type="module" src="/admin/admin.js?v=1"></script>
+</head>
+<body>
+  <header class="studio-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img src="/assets/quietbit-studio-mark.svg" width="38" height="38" alt="">
+        <span>QuietBit Studio</span>
+      </a>
+    </div>
+  </header>
+  <main class="container admin-layout">
+    <h1>Návštěvnost webu</h1>
+    <noscript>Pro přihlášení je potřeba zapnout JavaScript.</noscript>
+    <section class="admin-panel admin-auth" id="auth" aria-labelledby="auth-title">
+      <h2 id="auth-title">Přihlášení správce</h2>
+      <form id="login">
+        <label for="login-password">Heslo</label>
+        <input id="login-password" name="password" type="password" autocomplete="current-password" maxlength="256" required>
+        <button class="studio-button" type="submit">Přihlásit se</button>
+      </form>
+      <form id="setup" hidden>
+        <label for="setup-code">Jednorázový kód pro zřízení účtu</label>
+        <input id="setup-code" name="code" type="password" autocomplete="off" maxlength="128" required>
+        <label for="setup-password">Nové heslo (alespoň 15 znaků)</label>
+        <input id="setup-password" name="password" type="password" autocomplete="new-password" minlength="15" maxlength="256" required>
+        <label for="setup-confirm">Zopakuj nové heslo</label>
+        <input id="setup-confirm" name="confirm" type="password" autocomplete="new-password" minlength="15" maxlength="256" required>
+        <button class="studio-button" type="submit">Nastavit heslo</button>
+      </form>
+      <p class="admin-status" id="auth-status" role="status"></p>
+      <button class="admin-text-button" type="button" id="show-setup">První nastavení</button>
+    </section>
+    <section class="admin-panel" id="dashboard" aria-labelledby="stats-title" hidden>
+      <div class="admin-bar">
+        <h2 id="stats-title">Přehled návštěvnosti</h2>
+        <button class="admin-text-button" type="button" id="sign-out">Odhlásit se</button>
+      </div>
+      <div class="admin-periods" id="periods" role="group" aria-label="Období">
+        <button type="button" data-period="yesterday" aria-pressed="false">Včera</button>
+        <button type="button" data-period="today" aria-pressed="true">Dnes</button>
+        <button type="button" data-period="7" aria-pressed="false">7 dní</button>
+        <button type="button" data-period="14" aria-pressed="false">14 dní</button>
+        <button type="button" data-period="30" aria-pressed="false">30 dní</button>
+        <button type="button" data-period="90" aria-pressed="false">90 dní</button>
+        <button type="button" data-period="year" aria-pressed="false">Rok</button>
+      </div>
+      <p class="admin-status" id="stats-status" role="status"></p>
+      <div id="results" hidden>
+        <div class="admin-summary">
+          <strong id="total"></strong>
+          <span>Zobrazení stránek</span>
+        </div>
+        <p class="admin-description">Každé otevření stránky zvyšuje počet zobrazení, včetně opakovaných otevření. Dny se řídí českým časem.</p>
+        <div class="admin-table">
+          <table>
+            <thead><tr><th scope="col">Den</th><th scope="col">Zobrazení</th></tr></thead>
+            <tbody id="daily"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
