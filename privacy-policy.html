@@ -29,49 +29,86 @@
 </head>
 <body>
   <main style="max-width: 820px; margin: 40px auto; padding: 0 20px; font-family: Arial, sans-serif; line-height: 1.6;">
-    <h1>QuietSafe Privacy Policy</h1>
+    <nav aria-label="Document versions" style="border-left: 4px solid #177b92; background:#e9f6f9; color:#0d293a; padding: 12px 16px; margin-bottom: 24px;">The following app privacy notice covers QuietSafe 2.5.3 and later versions supplied with it. For earlier releases, including 1.1.4, see the <a href="privacy-policy-2026-07-19.html">previous edition (2026-07-19)</a>. <a href="#website-measurement">Website privacy and cookies</a>.</nav>
+    <article lang="en" id="quietsafe-2-5-3">
+      <h1>QuietSafe Privacy Policy</h1>
 
-    <p><strong>Publisher:</strong> QuietBit Studio</p>
-    <p><strong>Contact:</strong> quietbitstudio@gmail.com</p>
-    <p><strong>Effective date:</strong> 2026-06-16 · <strong>Last updated:</strong> 2026-07-19</p>
+      <p>QuietBit Studio · QuietSafe for Windows · Version 2.5.3</p>
 
-    <h2>Summary</h2>
-    <p>QuietSafe is designed as a local encrypted vault application. Vault contents are stored locally on the user's device and are not uploaded to a QuietSafe cloud service.</p>
+      <p>Revision dated 28 December 2026</p>
 
-    <h2>Data processed by the application</h2>
-    <p>QuietSafe may process vault names, vault metadata, encrypted vault files, imported file names and contents, preview data, application settings, and temporary runtime data required for safe preview or playback workflows.</p>
+      <p>QuietSafe stores your encrypted vault on your device. You do not need a QuietBit Studio account. QuietSafe does not send your files, vault contents, search terms, master password or encryption keys to QuietBit Studio. We do not operate a QuietSafe cloud vault, password recovery service or in-app advertising service.</p>
 
-    <h2>Data collection and transmission</h2>
-    <p>QuietSafe does not intentionally collect, transmit, sell, or share vault contents, passwords, encryption keys, imported files, or exported files with the publisher.</p>
+      <p>This notice covers version 2.5.3 and later versions supplied with it. The publisher is QuietBit Studio, as identified in the Microsoft Store listing for QuietSafe. Contact <a href="mailto:quietbitstudio@gmail.com">quietbitstudio@gmail.com</a> about privacy, support or your rights.</p>
 
-    <h2>Passwords and encryption keys</h2>
-    <p>QuietSafe does not provide publisher-side password recovery. If the master password is lost, encrypted vault data may be permanently unrecoverable.</p>
+      <h2 id="section-1">1. What the application processes locally</h2>
 
-    <h2>Local storage</h2>
-    <p>QuietSafe stores vault data on the user's device in user-selected or application-managed folders. The user is responsible for backups and for protecting device access.</p>
+      <p>QuietSafe uses the contents and names of the files you select, the vault index, folder structure, passwords and keys on your device to encrypt, unlock, display, search and export your data. The application stores vault data and settings, such as language and automatic locking, in your Windows profile. Settings are separate from the encrypted vault.</p>
 
-    <h2>Temporary files</h2>
-    <p>QuietSafe is designed to avoid unnecessary full decrypted copies of protected content. Some operations may still require temporary runtime data for previews, media playback, export, or operating system integration. Temporary data should be removed when no longer needed.</p>
+      <p>The contents and file names inside the vault are encrypted. The vault folder name may be visible unless you choose a neutral identifier. A restored folder uses the name you choose. New vaults pad stored files to obscure exact sizes. File counts, approximate sizes and timestamps may remain visible. Earlier vault formats may reveal more information.</p>
 
-    <h2>Exported files</h2>
-    <p>Files exported from QuietSafe are outside the protection of the encrypted vault. The user is responsible for managing and deleting exported files.</p>
+      <h2 id="section-2">2. Your password and earlier copies</h2>
 
-    <h2>Support communications</h2>
-    <p>If the user contacts support, QuietBit Studio may receive information voluntarily provided by the user, such as email address, screenshots, logs, or a description of a problem. Users should not send vault passwords or sensitive files to support.</p>
+      <p>We have no recovery copy of your master password or keys. We cannot reset your password to unlock your data. If you lose it, you may permanently lose access to your files.</p>
 
-    <h2 id="website-measurement">Website analytics and advertising measurement</h2>
-    <p>The QuietBit Studio website uses Microsoft Advertising Universal Event Tracking (UET), tag ID 187262760, and the Google tag for Google Ads, tag ID AW-18332590954, to measure website visits, Microsoft Store link clicks, and advertising campaign performance.</p>
-    <p>Advertising and analytics storage, advertising user data, and ad personalization are denied by default. If a visitor selects “Allow all”, these consent states change to granted and Microsoft Advertising and Google Ads may use measurement and advertising cookies. If a visitor selects “Necessary only”, the tags remain in a restricted, cookieless measurement mode.</p>
-    <p>The visitor's consent choice is stored in the browser's local storage and can be changed at any time with the “Privacy settings” button. For more information, see the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+      <p>After you unlock an eligible older vault, QuietSafe automatically prepares and verifies an upgraded local copy. The previous vault remains in the originals folder in your profile under its earlier password. This uses additional storage. A routine password change on a current vault protects its existing data key with the new password. You can also choose to replace the key and re-encrypt the active vault.</p>
 
-    <h2>Children</h2>
-    <p>QuietSafe is not intended to knowingly collect personal information from children.</p>
+      <p>Changing a password or deleting files in the active vault does not alter previous vault copies, independent backups or exports. A backup requires the password in use when you created it.</p>
 
-    <h2>Terms</h2>
-    <p><a href="terms.html">QuietSafe Terms and EULA</a></p>
+      <h2 id="section-3">3. Viewing, searching and exporting</h2>
 
-    <h2>Changes</h2>
-    <p>This policy may be updated when QuietSafe features change. The applicable policy should be linked from the Microsoft Store listing and made available inside or alongside the application package.</p>
+      <p>The built-in viewers and search tools process decrypted content in memory. QuietSafe does not save a persistent index of search results. The player reads newly imported vault media in blocks and may load older media fully into memory. It does not create a decrypted playback file in the temporary folder. Earlier versions may have left temporary files.</p>
+
+      <p>Windows and other software may write data to disk, for example through paging or diagnostic reports. No application can guarantee a device will retain no traces.</p>
+
+      <p>Import leaves your source files in place. Export creates a readable temporary file in the destination folder before completing the export. An interrupted export may leave a readable copy. Files in shared, network or synchronized locations may be copied or transmitted by those services. Protect these locations separately.</p>
+
+      <h2 id="section-4">4. Controls on your device</h2>
+
+      <p>Use Settings to select automatic locking and limit screen capture. By default QuietSafe asks Windows to restrict capture of its windows. Results depend on Windows and the capture method. When you copy a generated password, QuietSafe asks Windows to exclude it from clipboard history and synchronization. It tries to clear its own unchanged entry after 30 seconds or when the vault locks. Other applications may still read it.</p>
+
+      <p>You control local backups, exports, vaults and deletion. Deleting a file does not guarantee secure erasure from the storage medium. Resetting or uninstalling the app may remove local data. Keep an independent, tested backup on separate storage. Verify it before resetting or uninstalling the app.</p>
+
+      <h2 id="section-5">5. Microsoft Store and Windows</h2>
+
+      <p>QuietSafe can work with vaults locally. The Store edition asks Windows for the app license status on startup and during use to determine which features are available. Choosing to buy opens Microsoft Store for QuietSafe. The app does not supply vault contents, file names, passwords or encryption keys to these licensing or purchase requests.</p>
+
+      <p>Microsoft handles Store account information, payments, license checks, downloads and updates. Windows and Microsoft Store may contact Microsoft and process device, usage or diagnostic information under your settings and their own terms. Store reporting may make sales, usage and reliability information available to the publisher. QuietSafe has no built-in publisher telemetry or automatic crash uploader.</p>
+
+      <p>Microsoft Privacy Statement at <a href="https://privacy.microsoft.com/privacystatement">https://privacy.microsoft.com/privacystatement</a></p>
+
+      <h2 id="section-6">6. Support and your privacy rights</h2>
+
+      <p>If you email us, QuietBit Studio is responsible for handling your email address and the details you choose to send. Include only the app version, Windows version and a description of the issue. Please do not send passwords, keys, vault files, private documents or screenshots showing personal information.</p>
+
+      <p>We use your message to respond, provide requested support and resolve product issues. Where applicable, we rely on performance of our agreement, our legitimate interest in responding to inquiries and protecting legal rights, or a legal duty. Our email service provider processes messages to deliver and store correspondence. We may disclose information when required by law. We do not sell support information or use it for advertising.</p>
+
+      <p>We keep correspondence for the time needed to handle the request and any related legal obligations or claims. Where applicable, you may request access, correction, deletion, restriction or portability, object to processing based on legitimate interests and complain to a data protection authority. Contact <a href="mailto:quietbitstudio@gmail.com">quietbitstudio@gmail.com</a> to exercise your rights. We cannot inspect or delete files stored solely on your device.</p>
+
+      <h2 id="section-7">7. Websites and changes</h2>
+
+      <p>Reading the documents included in QuietSafe does not load a website. Visiting our website in a browser is a separate activity. The online policy describes website hosting, visitor counts, advertising measurement and consent choices.</p>
+
+      <p>We update this notice when relevant practices change and provide any notice or choices required by law. The revision date identifies the version you are reading.</p>
+
+      <p>Online policy at <a href="https://quietbitstudio.cz/privacy-policy.html">https://quietbitstudio.cz/privacy-policy.html</a></p>
+
+      <p>License terms at <a href="https://quietbitstudio.cz/terms.html">https://quietbitstudio.cz/terms.html</a></p>
+    </article>
+    <section aria-labelledby="website-measurement">
+      <hr>
+      <h2 id="website-measurement">Website privacy, analytics and advertising</h2>
+      <p>These details apply when you visit the QuietBit Studio website in a browser. They are separate from the local QuietSafe application, including its offline legal documents.</p>
+      <h3>Hosting and page views</h3>
+      <p>The website runs on GitHub Pages. Hosting and network providers process connection data such as IP addresses to deliver and secure pages. Our page counter sends a separate request to a Cloudflare Worker without cookies, a referrer or a request body. It records daily totals for up to 365 days. The counter operates independently of advertising preferences. Its purpose is to understand overall traffic. Service providers may keep separate connection and security logs.</p>
+      <h3>Advertising choices</h3>
+      <p>The site uses Microsoft Advertising Universal Event Tracking (UET, tag 187262760) and the Google tag for Google Ads (AW-18332590954) to measure visits, clicks on Microsoft Store links and campaign performance.</p>
+      <p>Advertising and analytics storage, use of data for ads and ad personalization are denied by default. Choose “Povolit vše” (Allow all) to allow these uses, including advertising and measurement cookies. Choose “Pouze nezbytné” (Necessary only) to keep the tags in restricted, cookieless measurement mode. Requests may still reach these providers and include connection data and information about the page or event.</p>
+      <p>Your choice is saved in browser local storage. Use “Nastavení soukromí” (Privacy settings) to change it or withdraw consent at any time. You can also clear the site's stored data in your browser. Withdrawing consent does not affect the lawfulness of processing before withdrawal.</p>
+      <h3>Providers and rights</h3>
+      <p>We rely on consent for optional advertising storage and personalization. We have legitimate interests in delivering and securing the website and understanding aggregate traffic where the law permits that basis. Our service providers may process information in other countries, including the United States. For their practices, retention periods and transfer safeguards, see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>, <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>, <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+      <p>For privacy questions or to exercise the rights described in section 6 above, email <a href="mailto:quietbitstudio@gmail.com">quietbitstudio@gmail.com</a>.</p>
+    </section>
   </main>
 </body>
 </html>
