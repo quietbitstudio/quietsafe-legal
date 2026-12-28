@@ -1,0 +1,39 @@
+.studio-languages {
+  display: inline-flex;
+  flex: none;
+  padding: 2px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: .86rem;
+  font-weight: 650;
+  line-height: 1;
+}
+
+.studio-languages a {
+  display: inline-flex;
+  min-height: 38px;
+  align-items: center;
+  padding-inline: .62rem;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.studio-languages a:is(:hover, [aria-current]) {
+  color: var(--blue);
+  background: var(--blue-wash);
+}
+
+.studio-languages a:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: -2px;
+}
+
+@media (max-width: 700px) {
+  .studio-languages { margin-left: auto; }
+  .studio-header .studio-nav { order: 1; }
+}
+
+@media (max-width: 380px) {
+  .studio-languages { font-size: .82rem; }
+  .studio-languages a { padding-inline: .44rem; }
+}
