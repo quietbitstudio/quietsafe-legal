@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="{{tag}}" data-language-codes="{{language_codes}}"{{language_home}}>
+<head>
+  <meta charset="utf-8">
+  <script src="/quietsafe/language.js?v=1"></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18332590954"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'ad_storage': 'denied',
+      'analytics_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied',
+      'wait_for_update': 500
+    });
+    gtag('set', 'ads_data_redaction', true);
+    gtag('js', new Date());
+
+    gtag('config', 'AW-18332590954');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <link rel="canonical" href="{{canonical}}">
+{{alternates}}
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="{{og_locale}}">
+  <meta property="og:title" content="{{og_title}}">
+  <meta property="og:description" content="{{og_description}}">
+  <meta property="og:url" content="{{canonical}}">
+  <meta property="og:image" content="https://quietbitstudio.cz/assets/quietsafe-cover.png">
+  <meta name="theme-color" content="#07131f">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/quietsafe/language.css?v=1">
+  <link rel="stylesheet" href="/uet-consent.css">
+  <script src="/uet-consent.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "QuietSafe",
+    "applicationCategory": "SecurityApplication",
+    "operatingSystem": "Windows",
+    "description": {{json_summary}},
+    "publisher": {
+      "@type": "Organization",
+      "name": "QuietBit Studio",
+      "url": "https://quietbitstudio.cz/",
+      "logo": "https://quietbitstudio.cz/assets/quietsafe-business-logo-1200.png"
+    },
+    "downloadUrl": "{{store}}"
+  }
+  </script>
+  <script type="application/json" id="qs-consent-copy">{{consent_json}}</script>
+</head>
+<body class="qs-product">
+  <a class="skip-link" href="#obsah">{{skip}}</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="{{home_label}}">
+        <img src="/assets/quietsafe-icon.png" alt="" width="40" height="40">
+        <span>QuietSafe</span>
+      </a>
+      <nav aria-label="{{navigation}}">
+        <a href="/">QuietBit Studio</a>
+        <a href="#funkce">{{nav_features}}</a>
+        <a href="#jak-funguje">{{nav_workflow}}</a>
+        <a href="#dulezite">{{nav_notes}}</a>
+        <a class="nav-cta" href="{{store}}">Microsoft Store</a>
+      </nav>
+{{language_picker}}
+    </div>
+  </header>
+
+  <main id="obsah">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> {{platform}}</p>
+          <h1>{{headline}}<br><em>{{headline_em}}</em></h1>
+          <p class="hero-lead">{{lead}}</p>
+          <div class="hero-actions">
+            <a class="button primary" href="{{store}}">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h8v8H3V3Zm10 0h8v8h-8V3ZM3 13h8v8H3v-8Zm10 0h8v8h-8v-8Z"/></svg>
+              <span><small>{{store_prefix}}</small>{{store_suffix}}</span>
+            </a>
+            <a class="button secondary" href="#jak-funguje">{{learn}}</a>
+          </div>
+          <ul class="hero-points" aria-label="{{highlights}}">
+            <li>{{local_saving}}</li>
+            <li>{{cloud_optional}}</li>
+            <li>{{windows}}</li>
+          </ul>
+        </div>
+        <div class="hero-visual" aria-label="{{illustration}}">
+          <div class="glow"></div>
+          <img src="/assets/quietsafe-shield-clean.png" alt="{{shield}}" width="1080" height="1080">
+          <div class="status-card status-one"><span class="status-icon">✓</span><div><strong>{{local_processing}}</strong><small>{{local_processing_text}}</small></div></div>
+          <div class="status-card status-two"><span class="status-icon key">●</span><div><strong>{{master_password}}</strong><small>{{master_password_text}}</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="{{privacy_summary}}">
+      <div class="container trust-grid">
+        <div><strong>01</strong><span><b>{{local_storage}}</b>{{local_storage_text}}</span></div>
+        <div><strong>02</strong><span><b>{{no_cloud}}</b>{{no_cloud_text}}</span></div>
+        <div><strong>03</strong><span><b>{{your_choice}}</b>{{your_choice_text}}</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="funkce">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow"><span></span> {{features_kicker}}</p>
+          <h2>{{features_heading}}</h2>
+          <p>{{features_text}}</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon">⌁</div>
+            <h3>{{encrypt}}</h3>
+            <p>{{encrypt_text}}</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">＋</div>
+            <h3>{{organize}}</h3>
+            <p>{{organize_text}}</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">◉</div>
+            <h3>{{preview}}</h3>
+            <p>{{preview_text}}</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">↗</div>
+            <h3>{{export}}</h3>
+            <p>{{export_text}}</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">◎</div>
+            <h3>{{account}}</h3>
+            <p>{{account_text}}</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">▣</div>
+            <h3>{{built_for_windows}}</h3>
+            <p>{{built_for_windows_text}}</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process-section" id="jak-funguje">
+      <div class="container process-grid">
+        <div class="process-art">
+          <img src="/assets/quietsafe-shield-clean.png" alt="{{shield_alt}}" width="1080" height="1080" loading="lazy">
+        </div>
+        <div class="process-copy">
+          <p class="eyebrow"><span></span> {{workflow_kicker}}</p>
+          <h2>{{workflow_heading}}</h2>
+          <ol class="steps">
+            <li><span>1</span><div><h3>{{install}}</h3><p>{{install_text}}</p></div></li>
+            <li><span>2</span><div><h3>{{create_vault}}</h3><p>{{create_vault_text}}</p></div></li>
+            <li><span>3</span><div><h3>{{add_files}}</h3><p>{{add_files_text}}</p></div></li>
+          </ol>
+          <a class="text-link" href="{{store}}">{{open_store}} <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section notice-section" id="dulezite">
+      <div class="container notice-wrap">
+        <div>
+          <p class="eyebrow"><span></span> {{notes_kicker}}</p>
+          <h2>{{notes_heading}}</h2>
+          <p>{{notes_text}}</p>
+        </div>
+        <ul>
+          <li><span>✓</span> {{backup}}</li>
+          <li><span>✓</span> {{test_restore}}</li>
+          <li><span>✓</span> {{export_note}}</li>
+          <li><span>✓</span> {{secure_pc}}</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section cta-section">
+      <div class="container cta-box">
+        <div>
+          <p class="eyebrow"><span></span> {{cta_kicker}}</p>
+          <h2>{{cta_heading}}</h2>
+          <p>{{cta_text}}</p>
+        </div>
+        <a class="button primary" href="{{store}}">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h8v8H3V3Zm10 0h8v8h-8V3ZM3 13h8v8H3v-8Zm10 0h8v8h-8v-8Z"/></svg>
+          <span><small>{{store_prefix}}</small>{{store_suffix}}</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top"><img src="/assets/quietsafe-icon.png" alt="" width="36" height="36"><span>QuietSafe</span></a>
+        <p>{{summary}}</p>
+      </div>
+      <div><h3>{{information}}</h3><a href="/privacy-policy.html">{{privacy_policy}}</a><a href="/terms.html">{{terms}}</a><a href="/support.html">{{support}}</a></div>
+      <div><h3>{{contact}}</h3><a href="mailto:quietbitstudio@gmail.com">quietbitstudio@gmail.com</a><p>{{publisher}}</p></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year">2026</span> QuietBit Studio</span><span>{{availability}}</span></div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
