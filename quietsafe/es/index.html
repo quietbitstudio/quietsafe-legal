@@ -2,7 +2,7 @@
 <html lang="es" data-language-codes="en cs de es fr it nl pl pt ru sk tr uk">
 <head>
   <meta charset="utf-8">
-  <script src="/quietsafe/language.js?v=1"></script>
+  <script src="/quietsafe/language.js?v=2"></script>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18332590954"></script>
   <script>
@@ -22,7 +22,7 @@
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>QuietSafe para Windows | Cifrado local de archivos</title>
-  <meta name="description" content="QuietSafe te ayuda a organizar y cifrar localmente documentos, fotos y otros archivos seleccionados en Windows. Consigue la aplicación en Microsoft Store.">
+  <meta name="description" content="Guarda fotos, vídeos y documentos en una bóveda cifrada en tu PC con Windows. Con QuietSafe no necesitas usar la nube.">
   <link rel="canonical" href="https://quietbitstudio.cz/quietsafe/es/">
   <link rel="alternate" hreflang="en" href="https://quietbitstudio.cz/quietsafe/">
   <link rel="alternate" hreflang="cs" href="https://quietbitstudio.cz/quietsafe/cs/">
@@ -41,7 +41,7 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="QuietSafe para Windows">
-  <meta property="og:description" content="Organización y cifrado local de archivos seleccionados en Windows.">
+  <meta property="og:description" content="Una bóveda cifrada para tus fotos, vídeos y documentos personales en tu PC con Windows, sin depender de la nube.">
   <meta property="og:url" content="https://quietbitstudio.cz/quietsafe/es/">
   <meta property="og:image" content="https://quietbitstudio.cz/assets/quietsafe-cover.png">
   <meta name="theme-color" content="#07131f">
@@ -49,6 +49,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/styles.css">
   <link rel="stylesheet" href="/quietsafe/language.css?v=1">
+  <link rel="stylesheet" href="/quietsafe/gallery.css?v=1">
+  <script defer src="/quietsafe/gallery.js?v=1"></script>
   <link rel="stylesheet" href="/uet-consent.css">
   <script src="/uet-consent.js"></script>
   <script type="application/ld+json">
@@ -58,7 +60,7 @@
     "name": "QuietSafe",
     "applicationCategory": "SecurityApplication",
     "operatingSystem": "Windows",
-    "description": "Aplicación para organizar y cifrar archivos seleccionados localmente en Windows.",
+    "description": "Con QuietSafe puedes organizar y cifrar tus archivos personales en una bóveda en tu PC con Windows.",
     "publisher": {
       "@type": "Organization",
       "name": "QuietBit Studio",
@@ -80,6 +82,7 @@
       </a>
       <nav aria-label="Navegación principal">
         <a href="/">QuietBit Studio</a>
+        <a href="#galerie">Galería</a>
         <a href="#funkce">Funciones</a>
         <a href="#jak-funguje">Cómo funciona</a>
         <a href="#dulezite">Información importante</a>
@@ -114,18 +117,18 @@
         <div class="hero-copy">
           <p class="eyebrow"><span></span> Aplicación para Windows</p>
           <h1>Tus archivos.<br><em>En tu dispositivo.</em></h1>
-          <p class="hero-lead">Con QuietSafe puedes organizar y cifrar localmente los documentos, fotos, vídeos, archivos de audio, archivos comprimidos y otros archivos que elijas mediante una contraseña maestra.</p>
+          <p class="hero-lead">Guarda tus fotos, vídeos y documentos personales en una bóveda cifrada en tu PC con Windows. Ábrela con tu contraseña maestra sin necesidad de usar la nube.</p>
           <div class="hero-actions">
             <a class="button primary" href="https://apps.microsoft.com/detail/9PLM3BWGZHS3?hl=es-ES">
               <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h8v8H3V3Zm10 0h8v8h-8V3ZM3 13h8v8H3v-8Zm10 0h8v8h-8v-8Z"/></svg>
               <span><small>Disponible en</small>Microsoft Store</span>
             </a>
-            <a class="button secondary" href="#jak-funguje">Descubre cómo funciona</a>
+            <a class="button secondary" href="#galerie">Explora la aplicación</a>
           </div>
           <ul class="hero-points" aria-label="Características principales">
             <li>Almacenamiento local</li>
             <li>Sin necesidad de usar la nube</li>
-            <li>Para Windows</li>
+            <li>13 idiomas</li>
           </ul>
         </div>
         <div class="hero-visual" aria-label="Ilustración de la aplicación QuietSafe">
@@ -139,49 +142,102 @@
 
     <section class="trust-strip" aria-label="Resumen de privacidad">
       <div class="container trust-grid">
-        <div><strong>01</strong><span><b>Almacenamiento local</b>Los archivos se guardan en tu dispositivo.</span></div>
-        <div><strong>02</strong><span><b>Sin servicio en la nube de QuietSafe</b>Los archivos y las claves no se envían al editor.</span></div>
-        <div><strong>03</strong><span><b>Tú decides</b>Importa y exporta únicamente los archivos que elijas.</span></div>
+        <div><strong>01</strong><span><b>Almacenamiento local</b>La bóveda guarda copias cifradas de tus archivos.</span></div>
+        <div><strong>02</strong><span><b>No necesitas la nube</b>Los archivos y las claves no se envían al editor.</span></div>
+        <div><strong>03</strong><span><b>Tú decides</b>Elige qué archivos añadir o exportar.</span></div>
       </div>
+    </section>
+
+    <section class="qs-gallery" id="galerie" aria-labelledby="gallery-heading">
+      <span id="galerie-1" class="qs-target" aria-hidden="true"></span><span id="galerie-2" class="qs-target" aria-hidden="true"></span><span id="galerie-3" class="qs-target" aria-hidden="true"></span><span id="galerie-4" class="qs-target" aria-hidden="true"></span><span id="galerie-5" class="qs-target" aria-hidden="true"></span><span id="galerie-6" class="qs-target" aria-hidden="true"></span><span id="galerie-7" class="qs-target" aria-hidden="true"></span><span id="galerie-8" class="qs-target" aria-hidden="true"></span><span id="galerie-9" class="qs-target" aria-hidden="true"></span><span id="galerie-10" class="qs-target" aria-hidden="true"></span>
+      <div class="container">
+        <div class="qs-intro">
+          <div>
+            <p class="eyebrow"><span></span>Galería</p>
+            <h2 id="gallery-heading">QuietSafe en acción</h2>
+          </div>
+          <p class="qs-release">Descubre la próxima actualización. La versión que se ofrece actualmente en Microsoft Store puede tener funciones diferentes.</p>
+        </div>
+        <div class="qs-stage">
+          <a class="qs-frame" href="/quietsafe/gallery/01-vault.png" aria-label="Ampliar la captura de pantalla">
+            <img src="/quietsafe/gallery/01-vault.png" alt="Tu bóveda privada" width="2240" height="1400" loading="lazy">
+          </a>
+          <div class="qs-story">
+            <div class="qs-meter" aria-hidden="true"><span>01</span><progress max="10" value="1"></progress>10</div>
+            <div aria-live="polite" aria-atomic="true">
+              <h3>Tu bóveda privada</h3>
+              <p class="qs-caption">Guarda tus fotos, vídeos y documentos personales en una bóveda cifrada en tu PC.</p>
+            </div>
+            <div class="qs-controls" hidden>
+              <button type="button" class="qs-step" data-step="-1" aria-label="Captura de pantalla anterior" title="Captura de pantalla anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+              <button type="button" class="qs-step" data-step="1" aria-label="Captura de pantalla siguiente" title="Captura de pantalla siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+              <button class="qs-expand" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>Ampliar</button>
+            </div>
+          </div>
+        </div>
+        <div class="qs-thumbs" role="group" aria-label="Seleccionar una captura de pantalla">
+          <a class="qs-thumb" href="/quietsafe/gallery/01-vault.png" data-title="Tu bóveda privada" data-caption="Guarda tus fotos, vídeos y documentos personales en una bóveda cifrada en tu PC." aria-label="01 · Tu bóveda privada" title="Tu bóveda privada" aria-current="true"><img src="/quietsafe/gallery/01-vault.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/02-video.png" data-title="Reproducción de vídeos" data-caption="Reproduce vídeos compatibles directamente desde la bóveda sin exportar una copia." aria-label="02 · Reproducción de vídeos" title="Reproducción de vídeos"><img src="/quietsafe/gallery/02-video.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/03-pdf.png" data-title="Lector de PDF" data-caption="Lee archivos PDF, recorre las miniaturas de las páginas y busca una palabra en el documento." aria-label="03 · Lector de PDF" title="Lector de PDF"><img src="/quietsafe/gallery/03-pdf.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/04-search.png" data-title="Búsqueda en documentos" data-caption="Busca en el contenido de los documentos compatibles y abre un archivo desde la lista de resultados." aria-label="04 · Búsqueda en documentos" title="Búsqueda en documentos"><img src="/quietsafe/gallery/04-search.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/05-sheets.png" data-title="Hojas de cálculo" data-caption="Consulta tus hojas de cálculo y pasa de una a otra sin salir de QuietSafe." aria-label="05 · Hojas de cálculo" title="Hojas de cálculo"><img src="/quietsafe/gallery/05-sheets.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/06-email.png" data-title="Correos y archivos adjuntos" data-caption="Lee los correos guardados y consulta la vista previa de los archivos adjuntos compatibles en QuietSafe." aria-label="06 · Correos y archivos adjuntos" title="Correos y archivos adjuntos"><img src="/quietsafe/gallery/06-email.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/07-security.png" data-title="Configuración de seguridad" data-caption="Elige cuánto tiempo de inactividad debe pasar para que se bloquee la bóveda y limita la captura de las ventanas de QuietSafe en Windows." aria-label="07 · Configuración de seguridad" title="Configuración de seguridad"><img src="/quietsafe/gallery/07-security.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/08-generator.png" data-title="Generador de contraseñas" data-caption="Elige la longitud y los tipos de caracteres para generar una contraseña." aria-label="08 · Generador de contraseñas" title="Generador de contraseñas"><img src="/quietsafe/gallery/08-generator.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/09-backup.png" data-title="Verificación de la copia de seguridad" data-caption="Comprueba que se pueden leer los archivos de tu copia de seguridad cifrada antes de que necesites restaurarlos." aria-label="09 · Verificación de la copia de seguridad" title="Verificación de la copia de seguridad"><img src="/quietsafe/gallery/09-backup.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/10-languages.png" data-title="13 idiomas" data-caption="Elige entre 13 idiomas para la interfaz. Puedes cambiar de idioma en Configuración." aria-label="10 · 13 idiomas" title="13 idiomas"><img src="/quietsafe/gallery/10-languages.webp" width="320" height="200" loading="lazy" alt=""></a>
+        </div>
+      </div>
+      <dialog class="qs-lightbox" aria-label="Captura de pantalla ampliada">
+        <img alt="" width="2240" height="1400">
+        <div class="qs-bar">
+          <span class="qs-count"></span><strong aria-live="polite"></strong>
+          <div class="qs-controls">
+              <button type="button" class="qs-step" data-step="-1" aria-label="Captura de pantalla anterior" title="Captura de pantalla anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+              <button type="button" class="qs-step" data-step="1" aria-label="Captura de pantalla siguiente" title="Captura de pantalla siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+              <button type="button" class="qs-close" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>Cerrar</button>
+          </div>
+        </div>
+      </dialog>
     </section>
 
     <section class="section" id="funkce">
       <div class="container">
         <div class="section-heading">
           <p class="eyebrow"><span></span> Qué puedes hacer con QuietSafe</p>
-          <h2>Un lugar para los archivos que elijas</h2>
-          <p>Trabaja con archivos de forma local sin tener que guardar su contenido en un servicio del editor.</p>
+          <h2>Tus archivos, siempre a mano</h2>
+          <p>Añade archivos de cualquier tipo. Los visores integrados te permiten abrir los formatos compatibles sin exportar una copia.</p>
         </div>
         <div class="feature-grid">
           <article class="feature-card">
-            <div class="feature-icon">⌁</div>
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 10V7a5 5 0 1 1 10 0v3M5 10h14v11H5zM12 14v3"/></svg></div>
             <h3>Cifrado local</h3>
-            <p>Crea directamente en Windows una caja fuerte cifrada protegida por una contraseña maestra.</p>
+            <p>QuietSafe cifra tus archivos en el PC. Crea contraseñas con el generador integrado.</p>
           </article>
           <article class="feature-card">
-            <div class="feature-icon">＋</div>
-            <h3>Importación y organización</h3>
-            <p>Añade documentos, fotos, vídeos, archivos de audio y archivos comprimidos compatibles.</p>
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10V7H11L9 4H3v15h7M19 15a4 4 0 1 1-8 0 4 4 0 0 1 8 0m-1 3 4 4"/></svg></div>
+            <h3>Carpetas y búsquedas</h3>
+            <p>Organiza tus archivos en carpetas. Busca un archivo por su nombre o una palabra en los documentos compatibles.</p>
           </article>
           <article class="feature-card">
-            <div class="feature-icon">◉</div>
-            <h3>Vista previa y reproducción</h3>
-            <p>Visualiza los tipos de archivo compatibles y reproduce contenido multimedia dentro de la aplicación.</p>
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 4h18v16H3zM10 8l6 4-6 4z"/></svg></div>
+            <h3>Fotos, vídeos y audio</h3>
+            <p>Consulta tus imágenes y reproduce vídeos y archivos de audio compatibles directamente en la bóveda.</p>
           </article>
           <article class="feature-card">
-            <div class="feature-icon">↗</div>
-            <h3>Exportación controlada</h3>
-            <p>Exporta los archivos seleccionados cuando quieras utilizarlos fuera de QuietSafe.</p>
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6M9 16h6"/></svg></div>
+            <h3>Documentos y correos</h3>
+            <p>Consulta archivos PDF, DOCX y XLSX, lee tus correos y abre los archivos adjuntos compatibles.</p>
           </article>
           <article class="feature-card">
-            <div class="feature-icon">◎</div>
-            <h3>Sin cuenta obligatoria</h3>
-            <p>Para trabajar con contenido local no necesitas una cuenta del editor ni almacenamiento en la nube de QuietSafe.</p>
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2 3 6v6q0 6 9 10 9-4 9-10V6zM8 12l3 3 5-6"/></svg></div>
+            <h3>Bloqueo automático</h3>
+            <p>Define cuándo se bloquea la bóveda por inactividad y limita la captura de las ventanas de QuietSafe en Windows.</p>
           </article>
           <article class="feature-card">
-            <div class="feature-icon">▣</div>
-            <h3>Diseñada para Windows</h3>
-            <p>La aplicación está disponible en Microsoft Store para dispositivos Windows.</p>
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6v5h5M3 11a9 9 0 1 1 2 7M9 12l2 2 5-5"/></svg></div>
+            <h3>Copias de seguridad</h3>
+            <p>Crea una copia de seguridad cifrada de la bóveda y prueba a restaurarla.</p>
           </article>
         </div>
       </div>
@@ -197,8 +253,8 @@
           <h2>Tres pasos para proteger tus archivos de forma local</h2>
           <ol class="steps">
             <li><span>1</span><div><h3>Instala QuietSafe</h3><p>Abre la ficha oficial de la aplicación en Microsoft Store y completa la instalación.</p></div></li>
-            <li><span>2</span><div><h3>Crea una caja fuerte</h3><p>Ponle un nombre y elige una contraseña maestra segura y única.</p></div></li>
-            <li><span>3</span><div><h3>Añade los archivos que quieras</h3><p>Importa y organiza los tipos de archivo compatibles según tus necesidades.</p></div></li>
+            <li><span>2</span><div><h3>Crea una bóveda</h3><p>Ponle un nombre y elige una contraseña maestra segura y única.</p></div></li>
+            <li><span>3</span><div><h3>Añade los archivos que quieras</h3><p>Añade tus archivos y organízalos en carpetas. Los originales permanecen en su ubicación.</p></div></li>
           </ol>
           <a class="text-link" href="https://apps.microsoft.com/detail/9PLM3BWGZHS3?hl=es-ES">Abrir QuietSafe en Microsoft Store <span>→</span></a>
         </div>
@@ -214,9 +270,9 @@
         </div>
         <ul>
           <li><span>✓</span> Haz copias de seguridad periódicas de los archivos importantes en un almacenamiento independiente y protegido.</li>
-          <li><span>✓</span> Prueba a restaurar tus copias. Para restaurar una copia de la caja fuerte necesitas la contraseña que estaba en vigor cuando se creó.</li>
+          <li><span>✓</span> Prueba a restaurar tus copias. Para restaurar una copia de la bóveda necesitas la contraseña que estaba en vigor cuando se creó.</li>
           <li><span>✓</span> El cifrado de la aplicación deja de proteger los archivos exportados.</li>
-          <li><span>✓</span> Protege tu ordenador y no dejes nunca una caja fuerte desbloqueada sin supervisión.</li>
+          <li><span>✓</span> Protege tu ordenador y no dejes nunca una bóveda desbloqueada sin supervisión.</li>
         </ul>
       </div>
     </section>
@@ -226,7 +282,7 @@
         <div>
           <p class="eyebrow"><span></span> Lista para Windows</p>
           <h2>Empieza a usar QuietSafe</h2>
-          <p>Descarga la aplicación desde su ficha oficial en Microsoft Store.</p>
+          <p>Consulta la versión disponible actualmente en Microsoft Store.</p>
         </div>
         <a class="button primary" href="https://apps.microsoft.com/detail/9PLM3BWGZHS3?hl=es-ES">
           <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h8v8H3V3Zm10 0h8v8h-8V3ZM3 13h8v8H3v-8Zm10 0h8v8h-8v-8Z"/></svg>
@@ -240,7 +296,7 @@
     <div class="container footer-grid">
       <div class="footer-brand">
         <a class="brand" href="#top"><img src="/assets/quietsafe-icon.png" alt="" width="36" height="36"><span>QuietSafe</span></a>
-        <p>Aplicación para organizar y cifrar archivos seleccionados localmente en Windows.</p>
+        <p>Con QuietSafe puedes organizar y cifrar tus archivos personales en una bóveda en tu PC con Windows.</p>
       </div>
       <div><h3>Información</h3><a href="/privacy-policy.html">Política de privacidad</a><a href="/terms.html">Condiciones de licencia</a><a href="/support.html">Soporte</a></div>
       <div><h3>Contacto</h3><a href="mailto:quietbitstudio@gmail.com">quietbitstudio@gmail.com</a><p>Editor: QuietBit Studio</p></div>

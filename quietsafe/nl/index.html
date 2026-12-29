@@ -2,7 +2,7 @@
 <html lang="nl" data-language-codes="en cs de es fr it nl pl pt ru sk tr uk">
 <head>
   <meta charset="utf-8">
-  <script src="/quietsafe/language.js?v=1"></script>
+  <script src="/quietsafe/language.js?v=2"></script>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18332590954"></script>
   <script>
@@ -22,7 +22,7 @@
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>QuietSafe voor Windows | Lokale bestandsversleuteling</title>
-  <meta name="description" content="Met QuietSafe kun je geselecteerde documenten, foto’s en andere bestanden lokaal ordenen en versleutelen in Windows. Download de app uit de Microsoft Store.">
+  <meta name="description" content="Bewaar je foto’s, video’s en documenten in een versleutelde kluis op je Windows-pc. Met QuietSafe heb je geen cloudopslag nodig.">
   <link rel="canonical" href="https://quietbitstudio.cz/quietsafe/nl/">
   <link rel="alternate" hreflang="en" href="https://quietbitstudio.cz/quietsafe/">
   <link rel="alternate" hreflang="cs" href="https://quietbitstudio.cz/quietsafe/cs/">
@@ -41,7 +41,7 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="nl_NL">
   <meta property="og:title" content="QuietSafe voor Windows">
-  <meta property="og:description" content="Orden en versleutel geselecteerde bestanden lokaal in Windows.">
+  <meta property="og:description" content="Een versleutelde kluis voor je foto’s, video’s en documenten op je Windows-pc. Geen cloudopslag nodig.">
   <meta property="og:url" content="https://quietbitstudio.cz/quietsafe/nl/">
   <meta property="og:image" content="https://quietbitstudio.cz/assets/quietsafe-cover.png">
   <meta name="theme-color" content="#07131f">
@@ -49,6 +49,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/styles.css">
   <link rel="stylesheet" href="/quietsafe/language.css?v=1">
+  <link rel="stylesheet" href="/quietsafe/gallery.css?v=1">
+  <script defer src="/quietsafe/gallery.js?v=1"></script>
   <link rel="stylesheet" href="/uet-consent.css">
   <script src="/uet-consent.js"></script>
   <script type="application/ld+json">
@@ -58,7 +60,7 @@
     "name": "QuietSafe",
     "applicationCategory": "SecurityApplication",
     "operatingSystem": "Windows",
-    "description": "Een app om geselecteerde bestanden lokaal te ordenen en te versleutelen in Windows.",
+    "description": "Met QuietSafe bewaar je foto’s, video’s en documenten in een versleutelde kluis op je eigen Windows-pc.",
     "publisher": {
       "@type": "Organization",
       "name": "QuietBit Studio",
@@ -80,6 +82,7 @@
       </a>
       <nav aria-label="Hoofdnavigatie">
         <a href="/">QuietBit Studio</a>
+        <a href="#galerie">Galerij</a>
         <a href="#funkce">Functies</a>
         <a href="#jak-funguje">Hoe het werkt</a>
         <a href="#dulezite">Belangrijke informatie</a>
@@ -114,18 +117,18 @@
         <div class="hero-copy">
           <p class="eyebrow"><span></span> App voor Windows</p>
           <h1>Jouw bestanden.<br><em>Op jouw apparaat.</em></h1>
-          <p class="hero-lead">Met QuietSafe kun je geselecteerde documenten, foto’s, video’s, audiobestanden, archieven en meer lokaal ordenen en met een hoofdwachtwoord versleutelen.</p>
+          <p class="hero-lead">Bewaar je persoonlijke foto’s, video’s en documenten in een versleutelde kluis op je Windows-pc. Je opent de kluis met je hoofdwachtwoord. Je hebt geen cloudopslag nodig.</p>
           <div class="hero-actions">
             <a class="button primary" href="https://apps.microsoft.com/detail/9PLM3BWGZHS3?hl=nl-NL">
               <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h8v8H3V3Zm10 0h8v8h-8V3ZM3 13h8v8H3v-8Zm10 0h8v8h-8v-8Z"/></svg>
               <span><small>Download uit de</small>Microsoft Store</span>
             </a>
-            <a class="button secondary" href="#jak-funguje">Bekijk hoe het werkt</a>
+            <a class="button secondary" href="#galerie">Ontdek de app</a>
           </div>
           <ul class="hero-points" aria-label="Belangrijkste functies">
             <li>Lokale opslag</li>
             <li>Geen cloud nodig</li>
-            <li>Voor Windows</li>
+            <li>13 talen</li>
           </ul>
         </div>
         <div class="hero-visual" aria-label="Illustratie van de QuietSafe-app">
@@ -139,49 +142,102 @@
 
     <section class="trust-strip" aria-label="Privacy in het kort">
       <div class="container trust-grid">
-        <div><strong>01</strong><span><b>Lokale opslag</b>Bestanden worden op jouw apparaat opgeslagen.</span></div>
-        <div><strong>02</strong><span><b>Geen QuietSafe-clouddienst</b>Bestanden en sleutels worden niet naar de uitgever verzonden.</span></div>
-        <div><strong>03</strong><span><b>Jij bepaalt</b>Importeer en exporteer alleen de bestanden die je selecteert.</span></div>
+        <div><strong>01</strong><span><b>Lokale opslag</b>De kluis bewaart versleutelde kopieën van je bestanden.</span></div>
+        <div><strong>02</strong><span><b>Geen cloud nodig</b>Bestanden en sleutels worden niet naar de uitgever verzonden.</span></div>
+        <div><strong>03</strong><span><b>Jij bepaalt</b>Jij bepaalt welke bestanden je toevoegt of exporteert.</span></div>
       </div>
+    </section>
+
+    <section class="qs-gallery" id="galerie" aria-labelledby="gallery-heading">
+      <span id="galerie-1" class="qs-target" aria-hidden="true"></span><span id="galerie-2" class="qs-target" aria-hidden="true"></span><span id="galerie-3" class="qs-target" aria-hidden="true"></span><span id="galerie-4" class="qs-target" aria-hidden="true"></span><span id="galerie-5" class="qs-target" aria-hidden="true"></span><span id="galerie-6" class="qs-target" aria-hidden="true"></span><span id="galerie-7" class="qs-target" aria-hidden="true"></span><span id="galerie-8" class="qs-target" aria-hidden="true"></span><span id="galerie-9" class="qs-target" aria-hidden="true"></span><span id="galerie-10" class="qs-target" aria-hidden="true"></span>
+      <div class="container">
+        <div class="qs-intro">
+          <div>
+            <p class="eyebrow"><span></span>Galerij</p>
+            <h2 id="gallery-heading">QuietSafe in actie</h2>
+          </div>
+          <p class="qs-release">Bekijk wat er verandert in de volgende update. De versie die nu in de Microsoft Store staat, kan andere functies hebben.</p>
+        </div>
+        <div class="qs-stage">
+          <a class="qs-frame" href="/quietsafe/gallery/01-vault.png" aria-label="Schermafbeelding vergroten">
+            <img src="/quietsafe/gallery/01-vault.png" alt="Je privékluis" width="2240" height="1400" loading="lazy">
+          </a>
+          <div class="qs-story">
+            <div class="qs-meter" aria-hidden="true"><span>01</span><progress max="10" value="1"></progress>10</div>
+            <div aria-live="polite" aria-atomic="true">
+              <h3>Je privékluis</h3>
+              <p class="qs-caption">Bewaar je privéfoto&#x27;s, video&#x27;s en documenten in een versleutelde kluis op je pc.</p>
+            </div>
+            <div class="qs-controls" hidden>
+              <button type="button" class="qs-step" data-step="-1" aria-label="Vorige schermafbeelding" title="Vorige schermafbeelding"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+              <button type="button" class="qs-step" data-step="1" aria-label="Volgende schermafbeelding" title="Volgende schermafbeelding"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+              <button class="qs-expand" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>Vergroten</button>
+            </div>
+          </div>
+        </div>
+        <div class="qs-thumbs" role="group" aria-label="Schermafbeelding kiezen">
+          <a class="qs-thumb" href="/quietsafe/gallery/01-vault.png" data-title="Je privékluis" data-caption="Bewaar je privéfoto&#x27;s, video&#x27;s en documenten in een versleutelde kluis op je pc." aria-label="01 · Je privékluis" title="Je privékluis" aria-current="true"><img src="/quietsafe/gallery/01-vault.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/02-video.png" data-title="Video’s afspelen" data-caption="Speel ondersteunde video&#x27;s rechtstreeks vanuit je kluis af zonder een kopie te exporteren." aria-label="02 · Video’s afspelen" title="Video’s afspelen"><img src="/quietsafe/gallery/02-video.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/03-pdf.png" data-title="PDF-lezer" data-caption="Lees pdf&#x27;s, blader door de paginaminiaturen en zoek een woord in het document." aria-label="03 · PDF-lezer" title="PDF-lezer"><img src="/quietsafe/gallery/03-pdf.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/04-search.png" data-title="Zoeken in documenten" data-caption="Doorzoek de inhoud van ondersteunde documenten en open een bestand vanuit de zoekresultaten." aria-label="04 · Zoeken in documenten" title="Zoeken in documenten"><img src="/quietsafe/gallery/04-search.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/05-sheets.png" data-title="Spreadsheets" data-caption="Bekijk spreadsheets en wissel tussen werkbladen zonder QuietSafe te verlaten." aria-label="05 · Spreadsheets" title="Spreadsheets"><img src="/quietsafe/gallery/05-sheets.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/06-email.png" data-title="E-mail en bijlagen" data-caption="Lees opgeslagen e-mails en bekijk een voorbeeld van ondersteunde bijlagen in de app." aria-label="06 · E-mail en bijlagen" title="E-mail en bijlagen"><img src="/quietsafe/gallery/06-email.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/07-security.png" data-title="Beveiliging" data-caption="Kies na hoeveel minuten inactiviteit je kluis wordt vergrendeld en beperk schermopnamen van QuietSafe-vensters in Windows." aria-label="07 · Beveiliging" title="Beveiliging"><img src="/quietsafe/gallery/07-security.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/08-generator.png" data-title="Wachtwoorden maken" data-caption="Kies de lengte en de tekengroepen voor je wachtwoord en laat QuietSafe het genereren." aria-label="08 · Wachtwoorden maken" title="Wachtwoorden maken"><img src="/quietsafe/gallery/08-generator.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/09-backup.png" data-title="Back-up controleren" data-caption="Controleer of je versleutelde back-up leesbaar is voordat je die moet terugzetten." aria-label="09 · Back-up controleren" title="Back-up controleren"><img src="/quietsafe/gallery/09-backup.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/10-languages.png" data-title="13 talen" data-caption="Kies uit 13 talen voor de interface. Je kunt de taal later wijzigen via Instellingen." aria-label="10 · 13 talen" title="13 talen"><img src="/quietsafe/gallery/10-languages.webp" width="320" height="200" loading="lazy" alt=""></a>
+        </div>
+      </div>
+      <dialog class="qs-lightbox" aria-label="Vergrote weergave">
+        <img alt="" width="2240" height="1400">
+        <div class="qs-bar">
+          <span class="qs-count"></span><strong aria-live="polite"></strong>
+          <div class="qs-controls">
+              <button type="button" class="qs-step" data-step="-1" aria-label="Vorige schermafbeelding" title="Vorige schermafbeelding"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+              <button type="button" class="qs-step" data-step="1" aria-label="Volgende schermafbeelding" title="Volgende schermafbeelding"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+              <button type="button" class="qs-close" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>Sluiten</button>
+          </div>
+        </div>
+      </dialog>
     </section>
 
     <section class="section" id="funkce">
       <div class="container">
         <div class="section-heading">
           <p class="eyebrow"><span></span> Wat QuietSafe biedt</p>
-          <h2>Eén plek voor de bestanden die je kiest</h2>
-          <p>Werk lokaal met bestanden zonder de inhoud bij een dienst van de uitgever te hoeven opslaan.</p>
+          <h2>Je bestanden bij de hand</h2>
+          <p>Je kunt alle soorten bestanden toevoegen. Ondersteunde formaten open je rechtstreeks in QuietSafe zonder een kopie te exporteren.</p>
         </div>
         <div class="feature-grid">
           <article class="feature-card">
-            <div class="feature-icon">⌁</div>
-            <h3>Lokale versleuteling</h3>
-            <p>Maak rechtstreeks in Windows een versleutelde kluis die met een hoofdwachtwoord is beveiligd.</p>
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 10V7a5 5 0 1 1 10 0v3M5 10h14v11H5zM12 14v3"/></svg></div>
+            <h3>Versleutelde kluis</h3>
+            <p>Beveilig je kluis met een hoofdwachtwoord. Met de wachtwoordgenerator maak je wachtwoorden van de gewenste lengte.</p>
           </article>
           <article class="feature-card">
-            <div class="feature-icon">＋</div>
-            <h3>Importeren en ordenen</h3>
-            <p>Voeg ondersteunde documenten, foto’s, video’s, audiobestanden en archieven toe.</p>
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10V7H11L9 4H3v15h7M19 15a4 4 0 1 1-8 0 4 4 0 0 1 8 0m-1 3 4 4"/></svg></div>
+            <h3>Ordenen en zoeken</h3>
+            <p>Orden je bestanden in mappen. Zoek op bestandsnaam of doorzoek de inhoud van ondersteunde documenten.</p>
           </article>
           <article class="feature-card">
-            <div class="feature-icon">◉</div>
-            <h3>Voorbeeldweergave en afspelen</h3>
-            <p>Bekijk ondersteunde bestandstypen en speel media af binnen de app.</p>
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 4h18v16H3zM10 8l6 4-6 4z"/></svg></div>
+            <h3>Foto’s, video’s en audio</h3>
+            <p>Bekijk afbeeldingen en speel ondersteunde video- en audiobestanden rechtstreeks vanuit je kluis af.</p>
           </article>
           <article class="feature-card">
-            <div class="feature-icon">↗</div>
-            <h3>Export onder eigen beheer</h3>
-            <p>Exporteer bestanden wanneer je ze buiten QuietSafe nodig hebt.</p>
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6M9 16h6"/></svg></div>
+            <h3>Documenten en e-mails</h3>
+            <p>Open PDF-, DOCX- en XLSX-bestanden. Lees opgeslagen e-mails en bekijk ondersteunde bijlagen.</p>
           </article>
           <article class="feature-card">
-            <div class="feature-icon">◎</div>
-            <h3>Geen account nodig</h3>
-            <p>Voor lokale inhoud heb je geen account van de uitgever of QuietSafe-cloudopslag nodig.</p>
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2 3 6v6q0 6 9 10 9-4 9-10V6zM8 12l3 3 5-6"/></svg></div>
+            <h3>Automatisch vergrendelen</h3>
+            <p>Laat je kluis automatisch vergrendelen bij inactiviteit. Beperk in Windows schermopnamen van QuietSafe-vensters.</p>
           </article>
           <article class="feature-card">
-            <div class="feature-icon">▣</div>
-            <h3>Ontworpen voor Windows</h3>
-            <p>De app is beschikbaar in de Microsoft Store voor Windows-apparaten.</p>
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6v5h5M3 11a9 9 0 1 1 2 7M9 12l2 2 5-5"/></svg></div>
+            <h3>Back-ups en herstel</h3>
+            <p>Maak een versleutelde back-up van je kluis en test of je die kunt terugzetten.</p>
           </article>
         </div>
       </div>
@@ -198,7 +254,7 @@
           <ol class="steps">
             <li><span>1</span><div><h3>Installeer QuietSafe</h3><p>Open de officiële app-pagina in de Microsoft Store en rond de installatie af.</p></div></li>
             <li><span>2</span><div><h3>Maak een kluis</h3><p>Geef je kluis een naam en kies een sterk, uniek hoofdwachtwoord.</p></div></li>
-            <li><span>3</span><div><h3>Voeg geselecteerde bestanden toe</h3><p>Importeer en orden ondersteunde bestandstypen zoals jij wilt.</p></div></li>
+            <li><span>3</span><div><h3>Voeg geselecteerde bestanden toe</h3><p>Voeg bestanden toe en orden ze in mappen. De originele bestanden blijven op hun plek.</p></div></li>
           </ol>
           <a class="text-link" href="https://apps.microsoft.com/detail/9PLM3BWGZHS3?hl=nl-NL">QuietSafe openen in de Microsoft Store <span>→</span></a>
         </div>
@@ -226,7 +282,7 @@
         <div>
           <p class="eyebrow"><span></span> Klaar voor Windows</p>
           <h2>Aan de slag met QuietSafe</h2>
-          <p>Download de app via de officiële pagina in de Microsoft Store.</p>
+          <p>Bekijk in de Microsoft Store welke versie er nu beschikbaar is.</p>
         </div>
         <a class="button primary" href="https://apps.microsoft.com/detail/9PLM3BWGZHS3?hl=nl-NL">
           <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h8v8H3V3Zm10 0h8v8h-8V3ZM3 13h8v8H3v-8Zm10 0h8v8h-8v-8Z"/></svg>
@@ -240,7 +296,7 @@
     <div class="container footer-grid">
       <div class="footer-brand">
         <a class="brand" href="#top"><img src="/assets/quietsafe-icon.png" alt="" width="36" height="36"><span>QuietSafe</span></a>
-        <p>Een app om geselecteerde bestanden lokaal te ordenen en te versleutelen in Windows.</p>
+        <p>Met QuietSafe bewaar je foto’s, video’s en documenten in een versleutelde kluis op je eigen Windows-pc.</p>
       </div>
       <div><h3>Informatie</h3><a href="/privacy-policy.html">Privacybeleid</a><a href="/terms.html">Licentievoorwaarden</a><a href="/support.html">Ondersteuning</a></div>
       <div><h3>Contact</h3><a href="mailto:quietbitstudio@gmail.com">quietbitstudio@gmail.com</a><p>Uitgever: QuietBit Studio</p></div>

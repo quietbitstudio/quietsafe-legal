@@ -2,7 +2,7 @@
 <html lang="en" data-language-codes="en cs de es fr it nl pl pt ru sk tr uk" data-language-home>
 <head>
   <meta charset="utf-8">
-  <script src="/quietsafe/language.js?v=1"></script>
+  <script src="/quietsafe/language.js?v=2"></script>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18332590954"></script>
   <script>
@@ -22,7 +22,7 @@
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>QuietSafe for Windows | Local file encryption</title>
-  <meta name="description" content="QuietSafe helps you organize and encrypt selected documents, photos, and other files locally on Windows. Get the app from the Microsoft Store.">
+  <meta name="description" content="Keep photos, videos and documents in a password-protected vault on your Windows PC. Explore QuietSafe’s built-in viewers, document search and encrypted backups.">
   <link rel="canonical" href="https://quietbitstudio.cz/quietsafe/">
   <link rel="alternate" hreflang="en" href="https://quietbitstudio.cz/quietsafe/">
   <link rel="alternate" hreflang="cs" href="https://quietbitstudio.cz/quietsafe/cs/">
@@ -41,7 +41,7 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:title" content="QuietSafe for Windows">
-  <meta property="og:description" content="Organize and encrypt selected files locally on Windows.">
+  <meta property="og:description" content="Keep private files in an encrypted vault on your PC. Explore the built-in viewers and search tools.">
   <meta property="og:url" content="https://quietbitstudio.cz/quietsafe/">
   <meta property="og:image" content="https://quietbitstudio.cz/assets/quietsafe-cover.png">
   <meta name="theme-color" content="#07131f">
@@ -49,6 +49,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/styles.css">
   <link rel="stylesheet" href="/quietsafe/language.css?v=1">
+  <link rel="stylesheet" href="/quietsafe/gallery.css?v=1">
+  <script defer src="/quietsafe/gallery.js?v=1"></script>
   <link rel="stylesheet" href="/uet-consent.css">
   <script src="/uet-consent.js"></script>
   <script type="application/ld+json">
@@ -58,7 +60,7 @@
     "name": "QuietSafe",
     "applicationCategory": "SecurityApplication",
     "operatingSystem": "Windows",
-    "description": "An app for organizing and encrypting selected files locally on Windows.",
+    "description": "QuietSafe keeps encrypted copies of your files in a private vault on your Windows PC.",
     "publisher": {
       "@type": "Organization",
       "name": "QuietBit Studio",
@@ -80,6 +82,7 @@
       </a>
       <nav aria-label="Main navigation">
         <a href="/">QuietBit Studio</a>
+        <a href="#galerie">Gallery</a>
         <a href="#funkce">Features</a>
         <a href="#jak-funguje">How it works</a>
         <a href="#dulezite">Important information</a>
@@ -114,18 +117,18 @@
         <div class="hero-copy">
           <p class="eyebrow"><span></span> Windows app</p>
           <h1>Your files.<br><em>On your device.</em></h1>
-          <p class="hero-lead">QuietSafe helps you organize and encrypt selected documents, photos, videos, audio files, archives, and more locally with a master password.</p>
+          <p class="hero-lead">Keep photos, videos and documents in an encrypted vault on your Windows PC. Unlock it with your master password, without a cloud account.</p>
           <div class="hero-actions">
             <a class="button primary" href="https://apps.microsoft.com/detail/9PLM3BWGZHS3?hl=en-US">
               <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h8v8H3V3Zm10 0h8v8h-8V3ZM3 13h8v8H3v-8Zm10 0h8v8h-8v-8Z"/></svg>
               <span><small>Get it from the</small>Microsoft Store</span>
             </a>
-            <a class="button secondary" href="#jak-funguje">See how it works</a>
+            <a class="button secondary" href="#galerie">Explore the app</a>
           </div>
           <ul class="hero-points" aria-label="Key features">
             <li>Local storage</li>
             <li>No cloud required</li>
-            <li>For Windows</li>
+            <li>13 languages</li>
           </ul>
         </div>
         <div class="hero-visual" aria-label="Illustration of the QuietSafe app">
@@ -139,49 +142,102 @@
 
     <section class="trust-strip" aria-label="Privacy overview">
       <div class="container trust-grid">
-        <div><strong>01</strong><span><b>Local storage</b>Files are stored on your device.</span></div>
-        <div><strong>02</strong><span><b>No QuietSafe cloud service</b>Files and keys are never sent to the publisher.</span></div>
-        <div><strong>03</strong><span><b>You decide</b>Import and export only the files you select.</span></div>
+        <div><strong>01</strong><span><b>Local storage</b>Your vault stores encrypted copies.</span></div>
+        <div><strong>02</strong><span><b>No cloud required</b>Files and keys are never sent to the publisher.</span></div>
+        <div><strong>03</strong><span><b>You decide</b>You choose which files to add or export.</span></div>
       </div>
+    </section>
+
+    <section class="qs-gallery" id="galerie" aria-labelledby="gallery-heading">
+      <span id="galerie-1" class="qs-target" aria-hidden="true"></span><span id="galerie-2" class="qs-target" aria-hidden="true"></span><span id="galerie-3" class="qs-target" aria-hidden="true"></span><span id="galerie-4" class="qs-target" aria-hidden="true"></span><span id="galerie-5" class="qs-target" aria-hidden="true"></span><span id="galerie-6" class="qs-target" aria-hidden="true"></span><span id="galerie-7" class="qs-target" aria-hidden="true"></span><span id="galerie-8" class="qs-target" aria-hidden="true"></span><span id="galerie-9" class="qs-target" aria-hidden="true"></span><span id="galerie-10" class="qs-target" aria-hidden="true"></span>
+      <div class="container">
+        <div class="qs-intro">
+          <div>
+            <p class="eyebrow"><span></span>Gallery</p>
+            <h2 id="gallery-heading">QuietSafe in action</h2>
+          </div>
+          <p class="qs-release">Explore the upcoming update. Some features may differ in the version currently available from the Microsoft Store.</p>
+        </div>
+        <div class="qs-stage">
+          <a class="qs-frame" href="/quietsafe/gallery/01-vault.png" aria-label="Enlarge screenshot">
+            <img src="/quietsafe/gallery/01-vault.png" alt="Your private vault" width="2240" height="1400" loading="lazy">
+          </a>
+          <div class="qs-story">
+            <div class="qs-meter" aria-hidden="true"><span>01</span><progress max="10" value="1"></progress>10</div>
+            <div aria-live="polite" aria-atomic="true">
+              <h3>Your private vault</h3>
+              <p class="qs-caption">Keep private photos, videos and documents in an encrypted vault on your PC.</p>
+            </div>
+            <div class="qs-controls" hidden>
+              <button type="button" class="qs-step" data-step="-1" aria-label="Previous screenshot" title="Previous screenshot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+              <button type="button" class="qs-step" data-step="1" aria-label="Next screenshot" title="Next screenshot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+              <button class="qs-expand" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>Full view</button>
+            </div>
+          </div>
+        </div>
+        <div class="qs-thumbs" role="group" aria-label="Select screenshot">
+          <a class="qs-thumb" href="/quietsafe/gallery/01-vault.png" data-title="Your private vault" data-caption="Keep private photos, videos and documents in an encrypted vault on your PC." aria-label="01 · Your private vault" title="Your private vault" aria-current="true"><img src="/quietsafe/gallery/01-vault.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/02-video.png" data-title="Video playback" data-caption="Play supported videos straight from your vault without exporting a copy." aria-label="02 · Video playback" title="Video playback"><img src="/quietsafe/gallery/02-video.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/03-pdf.png" data-title="PDF reader" data-caption="Read PDFs, browse page thumbnails and find a word in the document." aria-label="03 · PDF reader" title="PDF reader"><img src="/quietsafe/gallery/03-pdf.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/04-search.png" data-title="Document search" data-caption="Search inside supported documents and open a match from the results." aria-label="04 · Document search" title="Document search"><img src="/quietsafe/gallery/04-search.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/05-sheets.png" data-title="Spreadsheets" data-caption="Review spreadsheets and switch between worksheets without leaving QuietSafe." aria-label="05 · Spreadsheets" title="Spreadsheets"><img src="/quietsafe/gallery/05-sheets.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/06-email.png" data-title="Email and attachments" data-caption="Read saved emails and preview supported attachments in the app." aria-label="06 · Email and attachments" title="Email and attachments"><img src="/quietsafe/gallery/06-email.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/07-security.png" data-title="Security settings" data-caption="Set the vault to lock after 5, 10 or 30 minutes of inactivity and limit screen capture in Windows." aria-label="07 · Security settings" title="Security settings"><img src="/quietsafe/gallery/07-security.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/08-generator.png" data-title="Password generator" data-caption="Choose the length and character types, then generate a password." aria-label="08 · Password generator" title="Password generator"><img src="/quietsafe/gallery/08-generator.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/09-backup.png" data-title="Backup verification" data-caption="Check that your encrypted backup is readable before you need to restore it." aria-label="09 · Backup verification" title="Backup verification"><img src="/quietsafe/gallery/09-backup.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/10-languages.png" data-title="13 languages" data-caption="Choose from 13 interface languages and change your preference in Settings." aria-label="10 · 13 languages" title="13 languages"><img src="/quietsafe/gallery/10-languages.webp" width="320" height="200" loading="lazy" alt=""></a>
+        </div>
+      </div>
+      <dialog class="qs-lightbox" aria-label="Full view">
+        <img alt="" width="2240" height="1400">
+        <div class="qs-bar">
+          <span class="qs-count"></span><strong aria-live="polite"></strong>
+          <div class="qs-controls">
+              <button type="button" class="qs-step" data-step="-1" aria-label="Previous screenshot" title="Previous screenshot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+              <button type="button" class="qs-step" data-step="1" aria-label="Next screenshot" title="Next screenshot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+              <button type="button" class="qs-close" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>Close</button>
+          </div>
+        </div>
+      </dialog>
     </section>
 
     <section class="section" id="funkce">
       <div class="container">
         <div class="section-heading">
           <p class="eyebrow"><span></span> What QuietSafe does</p>
-          <h2>One place for your selected files</h2>
-          <p>Work with files locally without storing their contents in a service run by the publisher.</p>
+          <h2>Find and open files in your vault</h2>
+          <p>You can store any file type in your vault. Open supported formats in the built-in viewers without exporting a copy.</p>
         </div>
         <div class="feature-grid">
           <article class="feature-card">
-            <div class="feature-icon">⌁</div>
-            <h3>Local encryption</h3>
-            <p>Create an encrypted vault protected by a master password directly on Windows.</p>
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 10V7a5 5 0 1 1 10 0v3M5 10h14v11H5zM12 14v3"/></svg></div>
+            <h3>Encryption and passwords</h3>
+            <p>Protect each vault with a master password. Use the built-in generator to create strong passwords.</p>
           </article>
           <article class="feature-card">
-            <div class="feature-icon">＋</div>
-            <h3>Import and organization</h3>
-            <p>Add supported documents, photos, videos, audio files, and archives.</p>
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10V7H11L9 4H3v15h7M19 15a4 4 0 1 1-8 0 4 4 0 0 1 8 0m-1 3 4 4"/></svg></div>
+            <h3>Folders and search</h3>
+            <p>Organize files in folders and search by name or by a word inside a supported document.</p>
           </article>
           <article class="feature-card">
-            <div class="feature-icon">◉</div>
-            <h3>Preview and playback</h3>
-            <p>View supported file types and play media inside the app.</p>
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 4h18v16H3zM10 8l6 4-6 4z"/></svg></div>
+            <h3>Photos, video and audio</h3>
+            <p>Browse photos and play supported videos and audio files directly from your vault.</p>
           </article>
           <article class="feature-card">
-            <div class="feature-icon">↗</div>
-            <h3>Controlled export</h3>
-            <p>Export selected files whenever you need to use them outside QuietSafe.</p>
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6M9 16h6"/></svg></div>
+            <h3>Documents and email</h3>
+            <p>Read PDFs and DOCX files, browse XLSX worksheets and open saved emails with supported attachments.</p>
           </article>
           <article class="feature-card">
-            <div class="feature-icon">◎</div>
-            <h3>No account required</h3>
-            <p>Working with local content requires neither a publisher account nor QuietSafe cloud storage.</p>
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2 3 6v6q0 6 9 10 9-4 9-10V6zM8 12l3 3 5-6"/></svg></div>
+            <h3>Automatic locking</h3>
+            <p>Set your vault to lock when you step away. You can also limit screen capture of QuietSafe windows.</p>
           </article>
           <article class="feature-card">
-            <div class="feature-icon">▣</div>
-            <h3>Built for Windows</h3>
-            <p>The app is available on the Microsoft Store for Windows devices.</p>
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6v5h5M3 11a9 9 0 1 1 2 7M9 12l2 2 5-5"/></svg></div>
+            <h3>Encrypted backups</h3>
+            <p>Save an encrypted backup on a separate drive. Run a test restore to check that the files are readable.</p>
           </article>
         </div>
       </div>
@@ -198,7 +254,7 @@
           <ol class="steps">
             <li><span>1</span><div><h3>Install QuietSafe</h3><p>Open the app’s official Microsoft Store listing and complete the installation.</p></div></li>
             <li><span>2</span><div><h3>Create a vault</h3><p>Name your vault and choose a strong, unique master password.</p></div></li>
-            <li><span>3</span><div><h3>Add selected files</h3><p>Import and organize supported file types to suit your needs.</p></div></li>
+            <li><span>3</span><div><h3>Add selected files</h3><p>Add files to your vault and organize them in folders. The originals stay where they are.</p></div></li>
           </ol>
           <a class="text-link" href="https://apps.microsoft.com/detail/9PLM3BWGZHS3?hl=en-US">Open QuietSafe in the Microsoft Store <span>→</span></a>
         </div>
@@ -226,7 +282,7 @@
         <div>
           <p class="eyebrow"><span></span> Ready for Windows</p>
           <h2>Get started with QuietSafe</h2>
-          <p>Download the app from its official Microsoft Store listing.</p>
+          <p>Check the Microsoft Store for the version currently available for your PC.</p>
         </div>
         <a class="button primary" href="https://apps.microsoft.com/detail/9PLM3BWGZHS3?hl=en-US">
           <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h8v8H3V3Zm10 0h8v8h-8V3ZM3 13h8v8H3v-8Zm10 0h8v8h-8v-8Z"/></svg>
@@ -240,7 +296,7 @@
     <div class="container footer-grid">
       <div class="footer-brand">
         <a class="brand" href="#top"><img src="/assets/quietsafe-icon.png" alt="" width="36" height="36"><span>QuietSafe</span></a>
-        <p>An app for organizing and encrypting selected files locally on Windows.</p>
+        <p>QuietSafe keeps encrypted copies of your files in a private vault on your Windows PC.</p>
       </div>
       <div><h3>Information</h3><a href="/privacy-policy.html">Privacy policy</a><a href="/terms.html">License terms</a><a href="/support.html">Support</a></div>
       <div><h3>Contact</h3><a href="mailto:quietbitstudio@gmail.com">quietbitstudio@gmail.com</a><p>Publisher: QuietBit Studio</p></div>

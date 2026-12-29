@@ -65,9 +65,39 @@ def picker(code, label):
     return "\n".join([*lines, "        </ul>", "      </details>"])
 
 
-def build(code, template, copy):
+def gallery_values(region, data):
+    labels = data[region]
+    files = data["images"]
+    keys = ("gallery", "select", "expand", "enlarge", "previous", "next", "close", "full")
+    if (len(files) != 10 or len(set(files)) != 10 or set(labels) != {*keys, "titles", "captions"}
+            or not all(isinstance(labels[k], str) and labels[k].strip() for k in keys)):
+        raise ValueError(f"{region}: incomplete gallery")
+    values = {"gallery_" + k: html.escape(labels[k]) for k in keys}
+    items, targets = [], []
+    for i, (name, title, caption) in enumerate(zip(files, labels["titles"], labels["captions"], strict=True), 1):
+        if not re.fullmatch(r"[a-z0-9-]+", name) or not title.strip() or not caption.strip():
+            raise ValueError(f"{region}: invalid slide {i}")
+        for ext in ("png", "webp"):
+            if not (PRODUCT / "gallery" / f"{name}.{ext}").is_file():
+                raise FileNotFoundError(name + "." + ext)
+        url = HOME + "gallery/" + name
+        title, caption = html.escape(title), html.escape(caption)
+        current = ' aria-current="true"' if i == 1 else ''
+        if i == 1:
+            values.update(gallery_src=url + ".png", gallery_title=title, gallery_caption=caption)
+        targets.append(f'<span id="galerie-{i}" class="qs-target" aria-hidden="true"></span>')
+        items.append(f'<a class="qs-thumb" href="{url}.png" data-title="{title}" data-caption="{caption}"'
+                     f' aria-label="{i:02d} · {title}" title="{title}"{current}>'
+                     f'<img src="{url}.webp" width="320" height="200" loading="lazy" alt=""></a>')
+    values.update(gallery_thumbs="\n          ".join(items), gallery_targets="".join(targets),
+                  gallery_count=str(len(files)))
+    return values
+
+
+def build(code, template, copy, gallery):
     tag, region, _, _ = LANGUAGES[code]
     values = {key: html.escape(value) for key, value in copy.items()}
+    values.update(gallery_values(region, gallery))
     values.update(
         canonical=SITE + page_path(code),
         alternates="\n".join([
@@ -95,12 +125,15 @@ def main():
     args = parser.parse_args()
     template = (SOURCE / "page.html").read_text(encoding="utf-8")
     required = set(json.loads((SOURCE / "cs.json").read_text(encoding="utf-8")))
+    gallery = json.loads((SOURCE / "gallery.json").read_text(encoding="utf-8"))
+    if set(gallery) != {"images", *(lang[1] for lang in LANGUAGES.values())}:
+        raise ValueError("Gallery languages differ from the product pages")
     for code in LANGUAGES:
         copy = json.loads((SOURCE / f"{code}.json").read_text(encoding="utf-8"))
         if set(copy) != required or not all(isinstance(value, str) and value.strip() for value in copy.values()):
             raise SystemExit(f"{code}: incomplete translation or keys differ from cs.json")
         page = PRODUCT / "index.html" if code == "en" else PRODUCT / code / "index.html"
-        result = build(code, template, copy)
+        result = build(code, template, copy, gallery)
         if args.check:
             if not page.is_file() or page.read_text(encoding="utf-8") != result:
                 raise SystemExit(f"Regenerate {page}")

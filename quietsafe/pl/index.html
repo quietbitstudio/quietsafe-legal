@@ -2,7 +2,7 @@
 <html lang="pl" data-language-codes="en cs de es fr it nl pl pt ru sk tr uk">
 <head>
   <meta charset="utf-8">
-  <script src="/quietsafe/language.js?v=1"></script>
+  <script src="/quietsafe/language.js?v=2"></script>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18332590954"></script>
   <script>
@@ -22,7 +22,7 @@
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>QuietSafe dla systemu Windows | Lokalne szyfrowanie plików</title>
-  <meta name="description" content="QuietSafe pomaga lokalnie porządkować i szyfrować wybrane dokumenty, zdjęcia oraz inne pliki w systemie Windows. Pobierz aplikację ze sklepu Microsoft Store.">
+  <meta name="description" content="QuietSafe to szyfrowany sejf na prywatne zdjęcia, filmy i dokumenty na komputerze z systemem Windows. Otworzysz go hasłem głównym bez korzystania z chmury.">
   <link rel="canonical" href="https://quietbitstudio.cz/quietsafe/pl/">
   <link rel="alternate" hreflang="en" href="https://quietbitstudio.cz/quietsafe/">
   <link rel="alternate" hreflang="cs" href="https://quietbitstudio.cz/quietsafe/cs/">
@@ -41,7 +41,7 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pl_PL">
   <meta property="og:title" content="QuietSafe dla systemu Windows">
-  <meta property="og:description" content="Lokalne porządkowanie i szyfrowanie wybranych plików w systemie Windows.">
+  <meta property="og:description" content="Przechowuj zdjęcia, filmy i dokumenty w zaszyfrowanym sejfie na komputerze z systemem Windows.">
   <meta property="og:url" content="https://quietbitstudio.cz/quietsafe/pl/">
   <meta property="og:image" content="https://quietbitstudio.cz/assets/quietsafe-cover.png">
   <meta name="theme-color" content="#07131f">
@@ -49,6 +49,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/styles.css">
   <link rel="stylesheet" href="/quietsafe/language.css?v=1">
+  <link rel="stylesheet" href="/quietsafe/gallery.css?v=1">
+  <script defer src="/quietsafe/gallery.js?v=1"></script>
   <link rel="stylesheet" href="/uet-consent.css">
   <script src="/uet-consent.js"></script>
   <script type="application/ld+json">
@@ -58,7 +60,7 @@
     "name": "QuietSafe",
     "applicationCategory": "SecurityApplication",
     "operatingSystem": "Windows",
-    "description": "Aplikacja do lokalnego porządkowania i szyfrowania wybranych plików w systemie Windows.",
+    "description": "Szyfrowany sejf na prywatne pliki na komputerze z systemem Windows.",
     "publisher": {
       "@type": "Organization",
       "name": "QuietBit Studio",
@@ -80,6 +82,7 @@
       </a>
       <nav aria-label="Menu główne">
         <a href="/">QuietBit Studio</a>
+        <a href="#galerie">Galeria</a>
         <a href="#funkce">Funkcje</a>
         <a href="#jak-funguje">Jak to działa</a>
         <a href="#dulezite">Ważne informacje</a>
@@ -114,18 +117,18 @@
         <div class="hero-copy">
           <p class="eyebrow"><span></span> Aplikacja dla systemu Windows</p>
           <h1>Twoje pliki.<br><em>Na Twoim urządzeniu.</em></h1>
-          <p class="hero-lead">QuietSafe pomaga lokalnie porządkować i szyfrować za pomocą hasła głównego wybrane dokumenty, zdjęcia, filmy, pliki audio, archiwa i inne pliki.</p>
+          <p class="hero-lead">Przechowuj prywatne zdjęcia, filmy i dokumenty w zaszyfrowanym sejfie na swoim komputerze z systemem Windows. Sejf otworzysz hasłem głównym. Nie potrzebujesz chmury.</p>
           <div class="hero-actions">
             <a class="button primary" href="https://apps.microsoft.com/detail/9PLM3BWGZHS3?hl=pl-PL">
               <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h8v8H3V3Zm10 0h8v8h-8V3ZM3 13h8v8H3v-8Zm10 0h8v8h-8v-8Z"/></svg>
               <span><small>Pobierz ze sklepu</small>Microsoft Store</span>
             </a>
-            <a class="button secondary" href="#jak-funguje">Zobacz, jak to działa</a>
+            <a class="button secondary" href="#galerie">Poznaj aplikację</a>
           </div>
           <ul class="hero-points" aria-label="Najważniejsze funkcje">
             <li>Przechowywanie lokalne</li>
             <li>Bez konieczności korzystania z chmury</li>
-            <li>Dla systemu Windows</li>
+            <li>13 języków</li>
           </ul>
         </div>
         <div class="hero-visual" aria-label="Ilustracja aplikacji QuietSafe">
@@ -139,49 +142,102 @@
 
     <section class="trust-strip" aria-label="Prywatność w skrócie">
       <div class="container trust-grid">
-        <div><strong>01</strong><span><b>Magazyn lokalny</b>Pliki są przechowywane na Twoim urządzeniu.</span></div>
-        <div><strong>02</strong><span><b>Bez usługi chmurowej QuietSafe</b>Pliki i klucze nie są wysyłane do wydawcy.</span></div>
-        <div><strong>03</strong><span><b>Ty decydujesz</b>Importuj i eksportuj tylko wybrane przez siebie pliki.</span></div>
+        <div><strong>01</strong><span><b>Magazyn lokalny</b>Sejf przechowuje zaszyfrowane kopie plików.</span></div>
+        <div><strong>02</strong><span><b>Chmura nie jest potrzebna</b>Pliki i klucze nie są wysyłane do wydawcy.</span></div>
+        <div><strong>03</strong><span><b>Ty decydujesz</b>Wybierasz, które pliki dodać lub wyeksportować.</span></div>
       </div>
+    </section>
+
+    <section class="qs-gallery" id="galerie" aria-labelledby="gallery-heading">
+      <span id="galerie-1" class="qs-target" aria-hidden="true"></span><span id="galerie-2" class="qs-target" aria-hidden="true"></span><span id="galerie-3" class="qs-target" aria-hidden="true"></span><span id="galerie-4" class="qs-target" aria-hidden="true"></span><span id="galerie-5" class="qs-target" aria-hidden="true"></span><span id="galerie-6" class="qs-target" aria-hidden="true"></span><span id="galerie-7" class="qs-target" aria-hidden="true"></span><span id="galerie-8" class="qs-target" aria-hidden="true"></span><span id="galerie-9" class="qs-target" aria-hidden="true"></span><span id="galerie-10" class="qs-target" aria-hidden="true"></span>
+      <div class="container">
+        <div class="qs-intro">
+          <div>
+            <p class="eyebrow"><span></span>Galeria</p>
+            <h2 id="gallery-heading">QuietSafe w akcji</h2>
+          </div>
+          <p class="qs-release">Zobacz, co przyniesie nadchodząca aktualizacja. Wersja dostępna obecnie w sklepie Microsoft Store może mieć inne funkcje.</p>
+        </div>
+        <div class="qs-stage">
+          <a class="qs-frame" href="/quietsafe/gallery/01-vault.png" aria-label="Powiększ zrzut ekranu">
+            <img src="/quietsafe/gallery/01-vault.png" alt="Twój prywatny sejf" width="2240" height="1400" loading="lazy">
+          </a>
+          <div class="qs-story">
+            <div class="qs-meter" aria-hidden="true"><span>01</span><progress max="10" value="1"></progress>10</div>
+            <div aria-live="polite" aria-atomic="true">
+              <h3>Twój prywatny sejf</h3>
+              <p class="qs-caption">Przechowuj prywatne zdjęcia, filmy i dokumenty w zaszyfrowanym sejfie na swoim komputerze.</p>
+            </div>
+            <div class="qs-controls" hidden>
+              <button type="button" class="qs-step" data-step="-1" aria-label="Poprzedni zrzut ekranu" title="Poprzedni zrzut ekranu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+              <button type="button" class="qs-step" data-step="1" aria-label="Następny zrzut ekranu" title="Następny zrzut ekranu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+              <button class="qs-expand" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>Powiększ</button>
+            </div>
+          </div>
+        </div>
+        <div class="qs-thumbs" role="group" aria-label="Wybierz zrzut ekranu">
+          <a class="qs-thumb" href="/quietsafe/gallery/01-vault.png" data-title="Twój prywatny sejf" data-caption="Przechowuj prywatne zdjęcia, filmy i dokumenty w zaszyfrowanym sejfie na swoim komputerze." aria-label="01 · Twój prywatny sejf" title="Twój prywatny sejf" aria-current="true"><img src="/quietsafe/gallery/01-vault.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/02-video.png" data-title="Odtwarzanie filmów" data-caption="Odtwarzaj filmy w obsługiwanych formatach bezpośrednio z sejfu, bez eksportowania kopii." aria-label="02 · Odtwarzanie filmów" title="Odtwarzanie filmów"><img src="/quietsafe/gallery/02-video.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/03-pdf.png" data-title="Czytnik PDF" data-caption="Czytaj pliki PDF, przeglądaj miniatury stron i wyszukuj słowa w dokumencie." aria-label="03 · Czytnik PDF" title="Czytnik PDF"><img src="/quietsafe/gallery/03-pdf.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/04-search.png" data-title="Wyszukiwanie w dokumentach" data-caption="Przeszukuj treść obsługiwanych dokumentów i otwieraj znalezione pliki prosto z wyników wyszukiwania." aria-label="04 · Wyszukiwanie w dokumentach" title="Wyszukiwanie w dokumentach"><img src="/quietsafe/gallery/04-search.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/05-sheets.png" data-title="Arkusze kalkulacyjne" data-caption="Przeglądaj tabele i przełączaj się między arkuszami bez wychodzenia z QuietSafe." aria-label="05 · Arkusze kalkulacyjne" title="Arkusze kalkulacyjne"><img src="/quietsafe/gallery/05-sheets.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/06-email.png" data-title="E-maile i załączniki" data-caption="Czytaj zapisane wiadomości e-mail i korzystaj z podglądu obsługiwanych załączników w aplikacji." aria-label="06 · E-maile i załączniki" title="E-maile i załączniki"><img src="/quietsafe/gallery/06-email.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/07-security.png" data-title="Ustawienia zabezpieczeń" data-caption="Ustaw czas bezczynności, po którym sejf się zablokuje, i ogranicz przechwytywanie okien QuietSafe w systemie Windows." aria-label="07 · Ustawienia zabezpieczeń" title="Ustawienia zabezpieczeń"><img src="/quietsafe/gallery/07-security.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/08-generator.png" data-title="Generator haseł" data-caption="Wybierz długość hasła i rodzaje znaków, a generator utworzy dla Ciebie nowe hasło." aria-label="08 · Generator haseł" title="Generator haseł"><img src="/quietsafe/gallery/08-generator.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/09-backup.png" data-title="Sprawdzanie kopii zapasowej" data-caption="Sprawdź zawczasu, czy można odczytać wszystkie pliki z zaszyfrowanej kopii zapasowej." aria-label="09 · Sprawdzanie kopii zapasowej" title="Sprawdzanie kopii zapasowej"><img src="/quietsafe/gallery/09-backup.webp" width="320" height="200" loading="lazy" alt=""></a>
+          <a class="qs-thumb" href="/quietsafe/gallery/10-languages.png" data-title="13 języków" data-caption="Wybierz jeden z 13 języków interfejsu. Język możesz w każdej chwili zmienić w ustawieniach." aria-label="10 · 13 języków" title="13 języków"><img src="/quietsafe/gallery/10-languages.webp" width="320" height="200" loading="lazy" alt=""></a>
+        </div>
+      </div>
+      <dialog class="qs-lightbox" aria-label="Powiększony zrzut ekranu">
+        <img alt="" width="2240" height="1400">
+        <div class="qs-bar">
+          <span class="qs-count"></span><strong aria-live="polite"></strong>
+          <div class="qs-controls">
+              <button type="button" class="qs-step" data-step="-1" aria-label="Poprzedni zrzut ekranu" title="Poprzedni zrzut ekranu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+              <button type="button" class="qs-step" data-step="1" aria-label="Następny zrzut ekranu" title="Następny zrzut ekranu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+              <button type="button" class="qs-close" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>Zamknij</button>
+          </div>
+        </div>
+      </dialog>
     </section>
 
     <section class="section" id="funkce">
       <div class="container">
         <div class="section-heading">
           <p class="eyebrow"><span></span> Co oferuje QuietSafe</p>
-          <h2>Jedno miejsce na wybrane pliki</h2>
-          <p>Pracuj z plikami lokalnie bez zapisywania ich zawartości w usłudze wydawcy.</p>
+          <h2>Twoje pliki pod ręką</h2>
+          <p>Do sejfu możesz dodać pliki dowolnego typu. Wbudowane przeglądarki pozwalają otwierać pliki w obsługiwanych formatach bez eksportowania kopii.</p>
         </div>
         <div class="feature-grid">
           <article class="feature-card">
-            <div class="feature-icon">⌁</div>
-            <h3>Szyfrowanie lokalne</h3>
-            <p>Utwórz zaszyfrowany sejf chroniony hasłem głównym bezpośrednio w systemie Windows.</p>
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 10V7a5 5 0 1 1 10 0v3M5 10h14v11H5zM12 14v3"/></svg></div>
+            <h3>Szyfrowanie i hasła</h3>
+            <p>QuietSafe szyfruje pliki na Twoim komputerze. Wybierz długość i rodzaje znaków, a wbudowany generator utworzy hasło.</p>
           </article>
           <article class="feature-card">
-            <div class="feature-icon">＋</div>
-            <h3>Importowanie i porządkowanie</h3>
-            <p>Dodawaj obsługiwane dokumenty, zdjęcia, filmy, pliki audio i archiwa.</p>
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10V7H11L9 4H3v15h7M19 15a4 4 0 1 1-8 0 4 4 0 0 1 8 0m-1 3 4 4"/></svg></div>
+            <h3>Foldery i wyszukiwanie</h3>
+            <p>Uporządkuj pliki w folderach. Szukaj po nazwie pliku lub w treści obsługiwanych dokumentów.</p>
           </article>
           <article class="feature-card">
-            <div class="feature-icon">◉</div>
-            <h3>Podgląd i odtwarzanie</h3>
-            <p>Przeglądaj obsługiwane pliki i odtwarzaj multimedia w aplikacji.</p>
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 4h18v16H3zM10 8l6 4-6 4z"/></svg></div>
+            <h3>Zdjęcia, filmy i dźwięk</h3>
+            <p>Przeglądaj zdjęcia i odtwarzaj filmy oraz nagrania dźwiękowe w obsługiwanych formatach bezpośrednio w sejfie.</p>
           </article>
           <article class="feature-card">
-            <div class="feature-icon">↗</div>
-            <h3>Eksport pod Twoją kontrolą</h3>
-            <p>Eksportuj wybrane pliki, gdy chcesz ich użyć poza QuietSafe.</p>
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6M9 16h6"/></svg></div>
+            <h3>Dokumenty i e-maile</h3>
+            <p>Przeglądaj pliki PDF, DOCX i XLSX oraz czytaj zapisane e-maile z załącznikami w obsługiwanych formatach.</p>
           </article>
           <article class="feature-card">
-            <div class="feature-icon">◎</div>
-            <h3>Bez obowiązkowego konta</h3>
-            <p>Do pracy z lokalnymi plikami nie potrzebujesz konta u wydawcy ani magazynu w chmurze QuietSafe.</p>
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2 3 6v6q0 6 9 10 9-4 9-10V6zM8 12l3 3 5-6"/></svg></div>
+            <h3>Ochrona prywatności</h3>
+            <p>Ustaw automatyczną blokadę sejfu po okresie bezczynności i ogranicz przechwytywanie okien QuietSafe w systemie Windows.</p>
           </article>
           <article class="feature-card">
-            <div class="feature-icon">▣</div>
-            <h3>Stworzona dla systemu Windows</h3>
-            <p>Aplikacja jest dostępna w sklepie Microsoft Store na urządzenia z systemem Windows.</p>
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6v5h5M3 11a9 9 0 1 1 2 7M9 12l2 2 5-5"/></svg></div>
+            <h3>Kopie zapasowe</h3>
+            <p>Utwórz zaszyfrowaną kopię zapasową sejfu i sprawdź, czy możesz z niej przywrócić pliki.</p>
           </article>
         </div>
       </div>
@@ -198,7 +254,7 @@
           <ol class="steps">
             <li><span>1</span><div><h3>Zainstaluj QuietSafe</h3><p>Otwórz oficjalną stronę aplikacji w sklepie Microsoft Store i dokończ instalację.</p></div></li>
             <li><span>2</span><div><h3>Utwórz sejf</h3><p>Nadaj sejfowi nazwę i wybierz silne, niepowtarzalne hasło główne.</p></div></li>
-            <li><span>3</span><div><h3>Dodaj wybrane pliki</h3><p>Importuj i porządkuj obsługiwane typy plików według swoich potrzeb.</p></div></li>
+            <li><span>3</span><div><h3>Dodaj wybrane pliki</h3><p>Dodaj pliki do sejfu i uporządkuj je w folderach. Oryginały pozostaną na swoim miejscu.</p></div></li>
           </ol>
           <a class="text-link" href="https://apps.microsoft.com/detail/9PLM3BWGZHS3?hl=pl-PL">Otwórz QuietSafe w sklepie Microsoft Store <span>→</span></a>
         </div>
@@ -226,7 +282,7 @@
         <div>
           <p class="eyebrow"><span></span> Gotowa do pracy w systemie Windows</p>
           <h2>Zacznij korzystać z QuietSafe</h2>
-          <p>Pobierz aplikację z jej oficjalnej strony w sklepie Microsoft Store.</p>
+          <p>Sprawdź, która wersja jest obecnie dostępna w sklepie Microsoft Store.</p>
         </div>
         <a class="button primary" href="https://apps.microsoft.com/detail/9PLM3BWGZHS3?hl=pl-PL">
           <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h8v8H3V3Zm10 0h8v8h-8V3ZM3 13h8v8H3v-8Zm10 0h8v8h-8v-8Z"/></svg>
@@ -240,7 +296,7 @@
     <div class="container footer-grid">
       <div class="footer-brand">
         <a class="brand" href="#top"><img src="/assets/quietsafe-icon.png" alt="" width="36" height="36"><span>QuietSafe</span></a>
-        <p>Aplikacja do lokalnego porządkowania i szyfrowania wybranych plików w systemie Windows.</p>
+        <p>Szyfrowany sejf na prywatne pliki na komputerze z systemem Windows.</p>
       </div>
       <div><h3>Informacje</h3><a href="/privacy-policy.html">Polityka prywatności</a><a href="/terms.html">Warunki licencji</a><a href="/support.html">Pomoc techniczna</a></div>
       <div><h3>Kontakt</h3><a href="mailto:quietbitstudio@gmail.com">quietbitstudio@gmail.com</a><p>Wydawca: QuietBit Studio</p></div>

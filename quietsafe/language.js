@@ -32,7 +32,7 @@
       destination.search = current.search;
       destination.searchParams.delete("lang");
       if (code === "en") destination.searchParams.set("lang", "en");
-      destination.hash = current.hash;
+      destination.hash = location.hash;
       event.preventDefault();
       if (destination.href !== location.href) location.assign(destination.href);
       else picker.open = false;
