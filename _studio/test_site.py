@@ -95,6 +95,13 @@ def check(root):
     for url, page in pages.items():
         if len(set(page.ids)) != len(page.ids):
             errors.append(f"{url} – duplicitní id")
+        store_links = [a for a in page.elements("a")
+                       if urlsplit(a.get("href", "")).hostname == "apps.microsoft.com"]
+        if (url in PRODUCT.values() or url in ("/produkty/", "/en/products/")) and not store_links:
+            errors.append(f"{url} – chybí odkaz do Microsoft Storu")
+        for anchor in store_links:
+            if anchor.get("target") != "_blank" or "noopener" not in anchor.get("rel", "").split():
+                errors.append(f"{url} – Microsoft Store se musí otevřít samostatně (target a rel)")
         for raw in set(page.links):
             if not raw or not raw.strip():
                 errors.append(f"{url} – prázdný odkaz")

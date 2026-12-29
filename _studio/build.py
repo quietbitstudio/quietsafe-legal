@@ -32,7 +32,8 @@ def url(page, lang):
 
 def link(href, label, cls='', current=False):
     style = f' class="{cls}"' if cls else ''
-    return f'<a href="{escape(href)}"{style}{ACTIVE if current else ""}>{label}</a>'
+    target = ' target="_blank" rel="noopener"' if urlsplit(href).hostname == 'apps.microsoft.com' else ''
+    return f'<a href="{escape(href)}"{style}{target}{ACTIVE if current else ""}>{label}</a>'
 
 
 def app_card(product, lang, featured=False):
