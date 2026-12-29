@@ -61,6 +61,7 @@
   "create_vault_text": "Name your vault and choose a strong, unique master password.",
   "add_files": "Add selected files",
   "add_files_text": "Add files to your vault and organize them in folders. The originals stay where they are.",
+  "user_guide": "User guide",
   "open_store": "Open QuietSafe in the Microsoft Store",
   "notes_kicker": "Before you start",
   "notes_heading": "Keep your master password safe",

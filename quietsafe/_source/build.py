@@ -99,6 +99,8 @@ def build(code, template, copy, gallery):
     values = {key: html.escape(value) for key, value in copy.items()}
     values.update(gallery_values(region, gallery))
     values.update(
+        studio_home="/?lang=cs" if code == "cs" else "/en/",
+        guide_url="/quietsafe/prirucka/" if code == "cs" else "/en/quietsafe/guide/",
         canonical=SITE + page_path(code),
         alternates="\n".join([
             *(

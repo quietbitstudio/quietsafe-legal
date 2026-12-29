@@ -1,0 +1,110 @@
+{
+  "home": {
+    "cs": [
+      "/",
+      "QuietBit Studio | Aplikace pro Windows a weby na míru",
+      "Nezávislé vývojářské studio. Objevte QuietSafe, šifrovaný trezor pro Windows, prohlédněte si naše weby a najděte návody a podporu."
+    ],
+    "en": [
+      "/en/",
+      "QuietBit Studio | Windows apps and custom websites",
+      "An independent software studio. Explore QuietSafe, an encrypted vault for Windows, see our website projects and find guides and support."
+    ]
+  },
+  "products": {
+    "cs": [
+      "/produkty/",
+      "Produkty",
+      "Prohlédněte si naše aplikace pro Windows. U každé najdete ukázky, návod k použití a odkaz na Microsoft Store."
+    ],
+    "en": [
+      "/en/products/",
+      "Products",
+      "Explore our Windows apps, browse screenshots and user guides, and follow the links to the Microsoft Store."
+    ]
+  },
+  "studio": {
+    "cs": [
+      "/studio/",
+      "O studiu",
+      "QuietBit Studio je nezávislé vývojářské studio. Vydáváme vlastní aplikace pro Windows a vytváříme weby na míru."
+    ],
+    "en": [
+      "/en/studio/",
+      "About the studio",
+      "QuietBit Studio is an independent software studio. We publish our own Windows apps and build custom websites."
+    ]
+  },
+  "services": {
+    "cs": [
+      "/sluzby/",
+      "Služby",
+      "Navrhujeme a vytváříme firemní weby, produktové stránky a webové prezentace pro počítač i mobil. Prohlédněte si ukázky naší práce."
+    ],
+    "en": [
+      "/en/services/",
+      "Services",
+      "We design and build business websites, product pages and project sites for desktop and mobile. Browse examples of our work."
+    ]
+  },
+  "support": {
+    "cs": [
+      "/podpora/",
+      "Podpora",
+      "Potřebujete poradit s aplikací? Vyberte si příručku, projděte si odpovědi na časté otázky nebo napište na podporu."
+    ],
+    "en": [
+      "/en/support/",
+      "Support",
+      "Need help with an app? Find a user guide, browse frequently asked questions or contact support."
+    ]
+  },
+  "contact": {
+    "cs": [
+      "/kontakt/",
+      "Kontakt",
+      "Napište nám ohledně aplikace, spolupráce nebo nového webu."
+    ],
+    "en": [
+      "/en/contact/",
+      "Contact",
+      "Get in touch about an app, a collaboration or a new website."
+    ]
+  },
+  "legal": {
+    "cs": [
+      "/pravni/",
+      "Právní informace",
+      "Zde najdete licenční podmínky a zásady ochrany soukromí jednotlivých aplikací i informace o měření návštěvnosti webu."
+    ],
+    "en": [
+      "/en/legal/",
+      "Legal information",
+      "Find license terms and privacy policies for each app, along with information about website analytics."
+    ]
+  },
+  "measurement": {
+    "cs": [
+      "/mereni-webu/",
+      "Měření návštěvnosti a reklamy",
+      "Jak web QuietBit Studio používá měření návštěvnosti a reklamy a jak lze změnit volbu souhlasu."
+    ],
+    "en": [
+      "/en/website-measurement/",
+      "Website analytics and advertising",
+      "How QuietBit Studio measures website traffic and advertising performance and how to change your privacy settings."
+    ]
+  },
+  "guide": {
+    "cs": [
+      "/quietsafe/prirucka/",
+      "QuietSafe – uživatelská příručka",
+      "Jak vytvořit trezor v QuietSafe pro Windows, přidat soubor, vytvořit a ověřit zálohu a co dělat při potížích."
+    ],
+    "en": [
+      "/en/quietsafe/guide/",
+      "QuietSafe user guide",
+      "Learn how to create a vault in QuietSafe for Windows, add a file, make and check backups, and troubleshoot common problems."
+    ]
+  }
+}

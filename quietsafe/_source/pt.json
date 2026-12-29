@@ -61,6 +61,7 @@
   "create_vault_text": "Dê um nome ao cofre e escolha uma senha mestra forte e exclusiva.",
   "add_files": "Adicione os arquivos que quiser",
   "add_files_text": "Adicione seus arquivos e organize-os em pastas. Os originais ficam no mesmo lugar.",
+  "user_guide": "Guia do usuário (EN)",
   "open_store": "Abrir o QuietSafe na Microsoft Store",
   "notes_kicker": "Antes de começar",
   "notes_heading": "Guarde a senha mestra em um local seguro",

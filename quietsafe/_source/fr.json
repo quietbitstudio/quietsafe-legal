@@ -61,6 +61,7 @@
   "create_vault_text": "Nommez votre coffre-fort et choisissez un mot de passe principal fort et unique.",
   "add_files": "Ajoutez les fichiers de votre choix",
   "add_files_text": "Ajoutez vos fichiers et classez-les par dossier. Les originaux restent à leur emplacement.",
+  "user_guide": "Guide d’utilisation (EN)",
   "open_store": "Ouvrir QuietSafe sur le Microsoft Store",
   "notes_kicker": "Avant de commencer",
   "notes_heading": "Gardez votre mot de passe principal en lieu sûr",

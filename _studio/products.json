@@ -1,0 +1,23 @@
+[
+  {
+    "id": "quietsafe",
+    "name": "QuietSafe",
+    "platform": "Windows",
+    "icon": "/assets/quietsafe-icon.png",
+    "preview": "/quietsafe/gallery/01-vault.png",
+    "store": "https://apps.microsoft.com/detail/9PLM3BWGZHS3",
+    "terms": "/terms.html",
+    "privacy": "/privacy-policy.html",
+    "guide": "guide",
+    "cs": {
+      "url": "/quietsafe/cs/",
+      "description": "Šifrovaný trezor na fotky, videa a dokumenty. Soubory si prohlížíte přímo v aplikaci a máte je uložené na vlastním počítači.",
+      "alt": "QuietSafe s náhledem fotografie v ukázkovém trezoru"
+    },
+    "en": {
+      "url": "/quietsafe/?lang=en",
+      "description": "An encrypted vault for photos, videos and documents. Keep your files on your own PC and view them directly in the app.",
+      "alt": "QuietSafe displaying a photo in a sample vault"
+    }
+  }
+]
