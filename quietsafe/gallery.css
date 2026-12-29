@@ -1,6 +1,6 @@
 /* QuietSafe product tour. All media and navigation stay on the product page. */
 .qs-product :is(main > section, .qs-target) { scroll-margin-top: 85px; }
-.qs-product .feature-icon svg, .qs-gallery svg {
+.qs-product .feature-icon svg, .qs-gallery svg, .hero-actions .secondary svg {
   width: 22px;
   height: 22px;
   fill: none;
@@ -10,8 +10,22 @@
   stroke-linejoin: round;
   flex: none;
 }
-.qs-product .hero-actions { flex-wrap: wrap; }
-.qs-product .hero-actions a { text-align: center; }
+.qs-product .hero-actions {
+  display: grid;
+  grid-template-columns: max-content max-content minmax(0, auto);
+  gap: 10px;
+  max-width: 600px;
+}
+.hero-actions .button { padding-inline: 14px; gap: 9px; text-align: center; }
+.hero-actions .secondary { line-height: 1.3; overflow-wrap: anywhere; }
+.hero-actions .secondary svg { color: var(--cyan-2); }
+.hero-actions .qs-guide { border-color: #29778a; background: #0c2b3a; }
+.hero-actions .qs-guide:hover { border-color: var(--cyan-2); background: #103848; }
+.hero-actions a:focus-visible { outline: 3px solid white; outline-offset: 3px; }
+@media (min-width: 901px) and (max-width: 1110px) {
+  .qs-product .hero-actions { grid-template-columns: auto 1fr; }
+  .hero-actions .primary { grid-column: 1 / -1; }
+}
 .qs-product .hero-copy, .qs-product .hero-visual { min-width: 0; }
 .qs-product :is(h1,h2,h3,.status-card,.notice-wrap,.cta-box,.hero-points) { overflow-wrap: anywhere; }
 .qs-product :is(h1,h2,h3) { hyphens: auto; }
@@ -138,6 +152,9 @@ html:has(.qs-lightbox[open]) { overflow: hidden; }
   .qs-thumbs { grid-template-columns: repeat(5,minmax(0,1fr)); margin-top: 20px; gap: 10px; }
 }
 @media (max-width: 620px) {
+  .qs-product .hero-actions { grid-template-columns: minmax(0, 1fr); margin-top: 24px; }
+  .qs-product .hero-grid { padding-top: 42px; }
+  .hero-actions .secondary { min-height: 50px; }
   .qs-product :is(main > section, .qs-target) { scroll-margin-top: 70px; }
   .qs-product .privacy-settings-button {
     position: static;

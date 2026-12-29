@@ -36,7 +36,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/styles.css">
   <link rel="stylesheet" href="/quietsafe/language.css?v=1">
-  <link rel="stylesheet" href="/quietsafe/gallery.css?v=1">
+  <link rel="stylesheet" href="/quietsafe/gallery.css?v=2">
   <script defer src="/quietsafe/gallery.js?v=1"></script>
   <link rel="stylesheet" href="/uet-consent.css">
   <script src="/uet-consent.js"></script>
@@ -91,7 +91,14 @@
               <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h8v8H3V3Zm10 0h8v8h-8V3ZM3 13h8v8H3v-8Zm10 0h8v8h-8v-8Z"/></svg>
               <span><small>{{store_prefix}}</small>{{store_suffix}}</span>
             </a>
-            <a class="button secondary" href="#galerie">{{learn}}</a>
+            <a class="button secondary" href="#galerie" title="{{learn}}">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="9" r="1.5"/><path d="m3 17 5-4 3 3 5-6 5 6"/></svg>
+              {{nav_gallery}}
+            </a>
+            <a class="button secondary qs-guide" href="{{guide_url}}">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1Zm0 0v14"/></svg>
+              {{user_guide}}
+            </a>
           </div>
           <ul class="hero-points" aria-label="{{highlights}}">
             <li>{{local_saving}}</li>
@@ -215,7 +222,6 @@
             <li><span>2</span><div><h3>{{create_vault}}</h3><p>{{create_vault_text}}</p></div></li>
             <li><span>3</span><div><h3>{{add_files}}</h3><p>{{add_files_text}}</p></div></li>
           </ol>
-          <div><a class="text-link" href="{{guide_url}}">{{user_guide}} <span>→</span></a></div>
           <a class="text-link" href="{{store}}">{{open_store}} <span>→</span></a>
         </div>
       </div>
