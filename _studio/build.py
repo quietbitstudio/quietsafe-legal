@@ -120,6 +120,7 @@ def render(page, lang):
         schema = '<script type="application/ld+json">' + json.dumps(org, ensure_ascii=False).replace('<','\\u003c') + '</script>'
     document = BASE.substitute(
         lang=lang, locale='cs_CZ' if cs else 'en_US', site=SITE, schema=schema,
+        guide_style='<link rel="stylesheet" href="/studio-guide.css?v=1">' if page == 'guide' else '',
         title=escape(title + ('' if page=='home' else ' | QuietBit Studio')),
         description=escape(description), canonical=SITE+path, url_cs=SITE+PAGES[page]['cs'][0],
         url_en=SITE+PAGES[page]['en'][0], skip='Přejít na obsah' if cs else 'Skip to content',

@@ -1,58 +1,212 @@
-<section class="container page-intro">
-  <p class="eyebrow"><a class="text-link" href="/quietsafe/?lang=en">QuietSafe</a></p>
+<section class="container page-intro guide-intro">
+  <p class="eyebrow"><a class="text-link" href="/quietsafe/?lang=en"><img src="/assets/quietsafe-icon.png" width="36" height="36" alt="">QuietSafe</a> <span>1.2.2 · Windows</span></p>
   <h1>User guide</h1>
-  <p>Start with a single test file. Learn how to add it to your vault, open it again and make a backup.</p>
+  <p>QuietSafe keeps encrypted copies of your files on your PC. Start with one photo, or jump straight to <a href="#copy">copying files</a>, <a href="#restore">moving a vault</a> or <a href="#delete">deleting a vault</a>.</p>
 </section>
 <div class="container guide">
-  <nav aria-label="In this guide">
+  <nav id="topics" aria-label="In this guide">
     <a href="#start">Your first vault</a>
-    <a href="#backup">Backups and recovery</a>
-    <a href="#faq">Common questions</a>
+    <a href="#files">Files and folders</a>
+    <a href="#copy">Copy and export</a>
+    <a href="#view">Search and view</a>
+    <a href="#backup">Backups</a>
+    <a href="#restore">Restore and transfer</a>
+    <a href="#manage">Vault management</a>
+    <a href="#delete">Delete files or vaults</a>
+    <a href="#settings">Settings and privacy</a>
+    <a href="#license">Trial and purchase</a>
     <a href="#updates">Updates</a>
+    <a href="#faq">Troubleshooting</a>
   </nav>
   <section id="start">
-    <h2>Your first vault</h2>
+    <h2>Create and unlock your first vault</h2>
+    <p>Already have a vault? Select it from the list and unlock it with its existing password. If you have a backup from another PC, go straight to <a href="#restore">restoring a vault</a>.</p>
     <ol>
-      <li>Search for QuietSafe in the Windows Start menu. Choose the option to create a vault and give it a name.</li>
-      <li>Enter and confirm a long, unique master password. Keep it somewhere safe outside the vault. QuietBit Studio cannot recover it for you.</li>
-      <li>Unlock the vault and select <strong>Add file</strong>. Try a photo, for example. QuietSafe stores an encrypted copy in the vault. The original stays in its current location, outside the protection of the vault.</li>
-      <li>Select <strong>Lock</strong>. Choose your vault again, enter your password and check that you can open the photo. Lock the vault when you’re done.</li>
+      <li>Install QuietSafe from the <a href="https://apps.microsoft.com/detail/9PLM3BWGZHS3?hl=en-US" target="_blank" rel="noopener">Microsoft Store</a> and open it from the Start menu. Choose your language on first launch. To add an icon to your desktop, select <b>Create a desktop shortcut</b>. Select <b>Start QuietSafe</b>.</li>
+      <li>Select <b>Create new vault</b>. Give it a name such as “Travel Journal”. If you select <b>Hide vault name until unlocked</b>, make a note of the label starting with <code>QS-</code>. Look for that label next time you sign in.</li>
+      <li>Enter a long, unique master password twice. The minimum length is 8 characters. Keep it somewhere safe outside the vault. When creating your first vault, read the notice and license terms, then tick both boxes if you agree. Select <b>Create vault</b>.</li>
+      <li>Select the vault, enter its master password and select <b>Unlock vault</b>. Its name appears on the left. When you finish, select <b>Lock</b> at the top of the window.</li>
     </ol>
+    <p class="note"><strong>You choose the master password.</strong> Your Microsoft account password won’t unlock your vault. QuietBit Studio cannot recover a forgotten master password.</p>
+    <p>Want to explore first? The <a href="#license">free trial</a> includes a demo vault with sample files.</p>
+    <a class="back" href="#topics">↑ Back to contents</a>
+  </section>
+  <section id="files">
+    <h2>Add files and organize folders</h2>
+    <ol>
+      <li>In your unlocked vault, select <b>New folder</b>. Enter a name such as “Vacation” and confirm. To create another folder inside it, right-click the folder and select <b>New subfolder</b>.</li>
+      <li>Select <b>Add file</b>. Choose a photo on your PC and confirm. In the next window, choose “Vacation” or select the vault itself to keep the file outside any folder.</li>
+      <li>Wait for the transfer to finish. Use the arrow on the left to expand the folder and double-click the photo. Try locking the vault, unlocking it again and reopening the photo.</li>
+    </ol>
+    <p class="note">QuietSafe adds an <strong>encrypted copy</strong>. The original photo remains in its original location, outside the protection of QuietSafe. Before removing the original, check the copy and verify an <a href="#backup">independent backup</a>.</p>
+    <details><summary>How do I add an entire folder or several files?</summary>
+    <p>In File Explorer, hold <kbd>Ctrl</kbd> to select individual files or <kbd>Shift</kbd> to select a range. Drag your selection onto the destination folder in the vault. Drop a folder on an empty part of the window to choose <b>Keep folder structure</b> or <b>Merge into one folder</b>. Check for any errors when the transfer finishes.</p></details>
+    <details><summary>How do I rename or move a file?</summary>
+    <p>Right-click the item. Choose <b>Rename</b> and confirm the new name, or choose <b>Move to folder</b> and select a destination. Move files and folders separately. Moving an item changes its location within the vault without making another copy.</p></details>
+    <a class="back" href="#topics">↑ Back to contents</a>
+  </section>
+  <section id="copy">
+    <h2>Copy files out of a vault</h2>
+    <p>Use export to edit a document in another app or share a photo. To move the whole vault while keeping it encrypted, use an <a href="#backup">encrypted backup</a>.</p>
+    <ol>
+      <li>On the left, select a file, several files or a folder. Right-click the selection and choose <b>Export an unencrypted copy…</b>. To export everything, right-click the vault name at the top of the list.</li>
+      <li>Read the warning, select <b>Yes</b> and choose a safe location outside the vault. When exporting one file, check the name to avoid overwriting another file. Exporting a folder preserves its structure.</li>
+      <li>Open the copy in the destination folder. The original in the vault stays unchanged. After editing a document, use <b>Add file</b> to bring it back, preferably under a new name.</li>
+    </ol>
+    <p class="warning"><strong>The exported copy is readable even when the vault is locked.</strong> A synced folder may upload it to the cloud. If you cancel an export, completed copies remain in the destination.</p>
+    <p>To copy a file to a second vault, export it, lock the first vault, open the second and add the copy. Once you have checked it, remember that the readable file still exists outside both vaults. QuietSafe’s viewers restrict copying text to the clipboard.</p>
+    <a class="back" href="#topics">↑ Back to contents</a>
+  </section>
+  <section id="view">
+    <h2>Find and open a file</h2>
+    <p>Click once to see a preview or file information. Double-click a supported file to open the built-in viewer. Select <b>Hide preview</b> to make more room for the list. <a href="/quietsafe/?lang=en#galerie-1">See the vault window</a></p>
+    <h3>Search by name or by text inside a document</h3>
+    <p>Type part of a name or an extension such as <code>.pdf</code> in <b>Search by name…</b>. Clear the field to see the full list again.</p>
+    <p>To look inside documents, select <b>Search contents</b> or press <kbd>Ctrl + Shift + F</kbd>. Enter a phrase or invoice number, press <kbd>Enter</kbd> and double-click a result. Try <kbd>Ctrl + F</kbd> within the open document. <a href="/quietsafe/?lang=en#galerie-4">See a search example</a></p>
+    <p>Content search skips scans without a text layer, media, archive contents and attachments. Large documents may be skipped or searched only in part. The limit is 16 MiB per encrypted file, with an additional 8 MiB limit on plain text. Check the count of skipped files.</p>
+    <h3>What can I open inside the vault?</h3>
+    <p>You can store any file type. The built-in viewers decrypt content in memory for reading and playback, so you don’t have to save a readable copy to disk. If a preview is unavailable or you want to edit the file in another app, <a href="#copy">export a copy</a>.</p>
+    <details><summary>Photos, PDFs, video and music</summary>
+    <p>Use the arrow keys to browse images such as JPG and PNG. Press <kbd>F11</kbd> to toggle full screen. In a PDF, select a page thumbnail or use <kbd>Page Down</kbd> and <kbd>Page Up</kbd>.</p>
+    <p>Select one or more videos or audio files, right-click and choose <b>Open</b>. Space pauses playback. The left and right arrow keys skip five seconds. Drag items to reorder the playlist. Removing an item from the playlist leaves the file in the vault. Playback of formats such as MP4 and MP3 also depends on the codecs available in Windows.</p></details>
+    <details><summary>Documents, spreadsheets, presentations and books</summary>
+    <p>Read TXT, Markdown, HTML, RTF, DOCX, ODT, text from PPTX slides and EPUB books. Layout may differ from the original. For CSV and TSV, change the delimiter or filter rows. In XLSX and ODS, switch sheets, freeze the first row or view formulas. Results saved in the file may be out of date.</p></details>
+    <details><summary>ZIP archives and saved EML messages</summary>
+    <p>In a ZIP archive, select an item and choose <b>Open</b>. In an EML message, select an attachment and choose <b>Open attachment</b>. Supported content opens in another window. Locking the vault closes the viewers.</p></details>
+    <a class="back" href="#topics">↑ Back to contents</a>
   </section>
   <section id="backup">
-    <h2>Backups and recovery</h2>
-    <p>Keep a separate, protected copy of important files. Before updating QuietSafe or changing your password, check that you have a working backup.</p>
-    <p><strong>For Microsoft Store version 1.1.4.0,</strong> wait for all transfers to finish and close QuietSafe. Copy the entire vault folder to an external drive, including <code>vault.json</code>, the <code>data</code> folder and any hidden files. Windows may store data in more than one location. If you’re unsure whether you have the complete vault, keep all original files and <a href="/en/support/">contact support</a>.</p>
-    <p><strong>In the upcoming update,</strong> the unlock screen offers three options.</p>
-    <ol>
-      <li><strong>Back up vault.</strong> Choose your vault, enter its master password and select a destination folder on an external drive.</li>
-      <li><strong>Verify backup.</strong> Select the backup folder and enter the password you used when you made the backup. Wait for the test restore to finish. If any files could not be verified, keep all copies.</li>
-      <li><strong>Restore from backup.</strong> To keep a restored vault, select the backup folder and enter an unused name such as “Restored vault 1”. Unlock it with the password you used at the time of the backup and check its contents.</li>
-    </ol>
-    <p>Safely eject the drive when you’re done. Make a new backup whenever you change your master password.</p>
+    <h2>Make and verify a backup</h2>
+    <div class="side">
+      <div>
+        <p>Wait for transfers to finish and select <b>Lock</b>. Backup options are below the button for creating a vault.</p>
+        <ol>
+          <li>Select <b>Back up vault</b>. Choose the correct vault, enter its master password and select <b>Choose destination folder</b>.</li>
+          <li>Select <b>Choose folder</b>. Choose a folder on an external drive, outside any vaults and previous backups.</li>
+          <li>Check the destination and select <b>Create backup</b>. Leave the drive connected. Wait for confirmation and note the name of the new folder with the date and time.</li>
+        </ol>
+      </div>
+      <figure><img src="/assets/quietsafe-guide-login-en.png" alt="Travel Journal on the unlock screen with options to back up, restore and verify" width="500" height="510" loading="lazy"><figcaption>The vault unlock screen</figcaption></figure>
+    </div>
+    <h3>Test your backup</h3>
+    <p>Select <b>Verify backup</b>. Choose the dated folder itself, for example <code>QuietSafe 2026-12-26 14-30-00</code>. It should contain a file named <code>vault.json</code> and a folder named <code>data</code>. Enter the <strong>password you used when you made the backup</strong> and select <b>Verify backup</b> again.</p>
+    <p>QuietSafe needs space on your PC for a temporary copy. Verification leaves no new vault in the list. If any files could not be verified, keep all copies. Safely eject the drive once the check finishes.</p>
+    <details><summary>Remembered folders, disconnected drives and OneDrive</summary>
+    <p>Select <b>Remember this folder for this vault</b> to see the same destination next time you enter the password. You still start each backup yourself. If the drive is missing, reconnect it and select <b>Try again</b> or use <b>Change folder</b>. Choosing <b>Forget saved location</b> clears the saved path and leaves your backups intact.</p>
+    <p>A synced folder may upload a copy to the cloud. If QuietSafe warns you about possible syncing, choose <b>Save anyway</b> only if that is what you want. After the password check, you have two minutes to select and confirm the destination. Copying can take longer.</p></details>
+    <a class="back" href="#topics">↑ Back to contents</a>
   </section>
-  <section id="faq">
-    <h2>Common questions</h2>
-    <details>
-      <summary>What if I’ve forgotten my master password?</summary>
-      <p>Check that you’ve selected the right vault and keyboard layout. If you have an older backup and remember its password, you can recover the files as they were when you made that backup. Support cannot retrieve or reset your password.</p>
-    </details>
-    <details>
-      <summary>How is a backup different from an export?</summary>
-      <p>A backup keeps the vault encrypted. Exporting a file creates a readable copy outside your vault. Locking QuietSafe leaves that copy unprotected by the app.</p>
-    </details>
-    <details>
-      <summary>How do I add QuietSafe to my desktop?</summary>
-      <p>Press <kbd>Win + R</kbd>, type <code>shell:AppsFolder</code> and press Enter. Right-click QuietSafe, choose <strong>Create shortcut</strong> and confirm that you want the shortcut on your desktop.</p>
-    </details>
-    <details>
-      <summary>What if my vault is missing or looks empty?</summary>
-      <p>Check which Windows account you’re signed in to. Avoid creating a vault with the same name, merging folders or deleting the original data. Tell <a href="/en/support/">support</a> what you did last and include any error message. Leave out passwords, private file paths and vault files.</p>
-    </details>
+  <section id="restore">
+    <h2>Restore a vault or move it to another PC</h2>
+    <p>To move to a new PC, <a href="#backup">make and verify a backup</a> on the old one first. Transfer the entire backup folder. The <code>.viq</code> files alone are insufficient. Signing in to the Store does not transfer your vault contents.</p>
+    <ol>
+      <li>On the destination PC, open the same or a newer version of QuietSafe. On the unlock screen, select <b>Restore from backup</b>. You can do this before creating any vaults.</li>
+      <li>Choose the dated backup folder. Enter an unused name such as “Restored 1”. It will be visible before unlocking. You can reuse the original name if it is available.</li>
+      <li>Select <b>Restore a copy</b>. Select the new copy from the list and unlock it using the password from the time of the backup. <a href="#manage">Check the vault</a> and open a few older and newer files.</li>
+    </ol>
+    <p>The restored vault is a separate copy. The original vault and backup stay unchanged. Subsequent changes do not sync between computers.</p>
+    <details><summary>How do I recover one file I deleted by mistake?</summary>
+    <p>Restore a backup that still contains the file under a different vault name. <a href="#copy">Export</a> only the file you need. Lock the restored copy, open your regular vault and add the file. Check the result and remember that a readable copy remains outside the vault.</p></details>
+    <a class="back" href="#topics">↑ Back to contents</a>
+  </section>
+  <section id="manage">
+    <h2>Check a vault, rename it or change its password</h2>
+    <div class="side">
+      <div>
+        <p>Unlock the vault you want to manage. Open <b>Settings</b> → <b>Vault management</b>. These options are unavailable in the demo vault.</p>
+        <h3>Check your files</h3>
+        <p>Wait for transfers to finish and select <b>Check vault</b>. Compare the number of readable files with the total. The check never repairs or deletes files. If anything is missing or unreadable, stop making changes and keep all copies.</p>
+        <h3>Change the vault name</h3>
+        <p>Select <b>Rename vault</b>, enter the new name and confirm. If you hid the name, only the name inside the vault changes. The label on the unlock screen stays the same.</p>
+      </div>
+      <figure><img src="/assets/quietsafe-guide-management-en.png" alt="Vault management expanded with options to check, restore copies, rename, change the password and delete" width="408" height="576" loading="lazy"><figcaption>Managing an unlocked vault</figcaption></figure>
+    </div>
+    <h3>Change the master password</h3>
+    <ol>
+      <li><a href="#backup">Verify your backup</a> first. Select <b>Change master password</b>. Enter your current password, then enter a different new password twice.</li>
+      <li>Keep the default options for a routine change. If someone may have obtained both your password and a copy of the vault, consider selecting <b>Also replace the encryption key</b>. This re-encrypts the entire active vault and requires room for an additional copy.</li>
+      <li>Select <b>Change password</b> and confirm with <b>Yes</b>. Wait for the process to finish. Lock the vault, try the new password, then make and verify a new backup.</li>
+    </ol>
+    <p><strong>Older backups still use their original passwords.</strong> Replacing the key cannot change copies someone else already has.</p>
+    <a class="back" href="#topics">↑ Back to contents</a>
+  </section>
+  <section id="delete">
+    <h2>Delete a file, folder or vault</h2>
+    <p class="warning"><strong>Deletion is permanent.</strong> QuietSafe has no trash folder and does not send deleted items to the Windows Recycle Bin. Before deleting anything you might need, <a href="#backup">make and verify a backup</a>.</p>
+    <h3>One file or folder</h3>
+    <p>Right-click the item in the list and choose <b>Delete</b>. Check the selection and confirm. Deleting a folder removes all files and subfolders inside it. The original file on your PC stays in place.</p>
+    <h3>An entire vault on this PC</h3>
+    <ol>
+      <li>Unlock the vault you want to delete. Check the name at the top of the list. If the name is hidden, also check the label from the unlock screen.</li>
+      <li>Open <b>Settings</b> → <b>Vault management</b> → <b>Delete vault</b>. Read the name in the warning. If unsure, select <b>No</b>.</li>
+      <li>To remove the entire vault and all its files, select <b>Yes</b>. Check the name again in the second dialog. Selecting <b>Yes</b> a second time deletes the vault and returns you to the unlock screen.</li>
+    </ol>
+    <p>Separate backups, exported files, copies from before conversion and vaults on other PCs remain intact. If deletion is incomplete, leave the remaining files in place and <a href="/en/support/#quietsafe">contact support</a>.</p>
+    <details><summary>How do I delete only an old copy from before conversion?</summary>
+    <p>First check that the converted vault works and verify an independent backup. In <b>Settings</b> → <b>Vault management</b> → <b>Vault copies from before conversion</b>, match the folder code to the one in the conversion notice. The date alone cannot identify the right copy.</p>
+    <p>Choose <b>Delete copy</b>, enter the password used before conversion and select <b>Verify password</b>. Check the code and the name if shown. Tick the box only after checking both the new vault and the backup. Selecting <b>Delete permanently</b> deletes that old copy immediately. There is no further prompt.</p></details>
+    <a class="back" href="#topics">↑ Back to contents</a>
+  </section>
+  <section id="settings">
+    <h2>Locking, privacy and other settings</h2>
+    <p>After unlocking, open <b>Settings</b>. Select a section name to expand it. Select <b>Save</b> to apply changes to your preferences.</p>
+    <h3>Automatic locking and screen capture</h3>
+    <p>Under <b>Security</b>, choose 5, 10 or 30 minutes of inactivity. The default is 10 minutes. Selecting <b>Don’t lock when idle</b> disables the idle timer. Before stepping away, select <b>Lock</b> and press <kbd>Win + L</kbd> to lock your PC.</p>
+    <p><b>Limit screen capture of QuietSafe windows (Windows)</b> is on by default. Its effectiveness depends on Windows. If you see a warning about an unprotected window, lock the vault before sharing your screen.</p>
+    <details><summary>How do I generate and copy a password?</summary>
+    <p>Select <b>Password generator</b> at the top of the unlocked vault. Choose the length and character types, select <b>Generate</b> and then <b>Copy</b> if needed. Press <kbd>Ctrl + V</kbd> to paste it into the intended field. The generator does not <a href="#manage">change your master password</a> automatically.</p>
+    <p>After 30 seconds or when you lock the vault, QuietSafe tries to clear the password if it is still on the clipboard. Other apps can read the clipboard. Avoid copying passwords on shared PCs.</p></details>
+    <details><summary>How do I change the language, tips or desktop shortcut?</summary>
+    <p>Under <b>Language</b>, choose one of 13 languages. Under <b>Help</b>, turn <b>Show tips on hover</b> on or off. Save your changes. Under <b>Startup</b>, select <b>Create a desktop shortcut</b> to create a shortcut immediately. You can read the terms and privacy policy under <b>Licenses and legal information</b>.</p></details>
+    <a class="back" href="#topics">↑ Back to contents</a>
+  </section>
+  <section id="license">
+    <h2>Free trial and full version</h2>
+    <p>There is one QuietSafe app in the Microsoft Store. The trial and the full version use the same installation. If you already own the app, the Store may offer to install or open it directly.</p>
+    <h3>Try the app without adding personal files</h3>
+    <p>Wait for the license check on the unlock screen. In the <b>QuietSafe Free</b> panel, select <b>Open demo vault</b>. Try opening a photo, PDF, spreadsheet or ZIP archive. The demo is read-only and its files do not count toward your allowance. Select <b>Lock</b> to return.</p>
+    <h3>What are the trial limits?</h3>
+    <p>There is no time limit. You can add up to <strong>5 files</strong> to one personal vault. Archives count toward the five files and can total up to <strong>50 MB</strong> combined. Folders are free, but each file inside counts. Four videos and one document fill all five slots. If a selection exceeds a limit, none of it is added.</p>
+    <h3>Switch to the full version</h3>
+    <p>Select <b>Buy full version</b>. Review the price and confirm the purchase in the Store. When you return, select the circular arrow for <b>Verify purchase</b> if needed. Once the license is confirmed, the panel and trial limits disappear. Keep using the same vault and password.</p>
+    <details><summary>I already paid. Why do I still see limits?</summary>
+    <p>In the Microsoft Store, check that you’re using the account you bought QuietSafe with. Connect to the internet and select <b>Verify license</b> or <b>Verify purchase</b> as shown. Avoid paying again or resetting the app. New imports may be limited until verification succeeds. You can still open, export and back up existing files. Keep them even if you’re over the trial limit.</p>
+    <p>From version 1.2.1, if a license check starts while you’re adding files, just wait. The transfer starts automatically if your license allows it. Locking the vault cancels the pending selection.</p></details>
+    <a class="back" href="#topics">↑ Back to contents</a>
   </section>
   <section id="updates">
-    <h2>Updates</h2>
-    <p><strong>QuietSafe 1.1.4.0.</strong> Check the Microsoft Store for updates. Keep the existing app installed. Uninstalling or resetting it can remove local data. After updating, unlock your original vault and check both older files and recent additions.</p>
-    <p><strong>Upcoming update.</strong> Visit the <a href="/quietsafe/?lang=en#galerie">QuietSafe gallery</a> to preview document search, new file viewers and backup verification. The screens may differ from your installed version.</p>
+    <h2>Update QuietSafe</h2>
+    <ol>
+      <li><a href="#backup">Verify a backup</a> first. In the unlocked vault, open <b>Settings</b> → <b>App information</b> to see your version number. Select <b>Check for updates</b>. Checking alone does not start installation.</li>
+      <li>Finish any transfers. Select <b>Update now</b>. QuietSafe closes its viewers and locks the vault. Follow the Microsoft Store prompts. The vault stays locked even if you cancel installation.</li>
+      <li>If QuietSafe does not reopen automatically, start it from the Start menu. Unlock the same vault with your existing password and check your files. <strong>Avoid uninstalling or resetting the app to update it.</strong> Doing so can remove local data.</li>
+    </ol>
+    <h3>How often does QuietSafe check?</h3>
+    <p>Starting with version 1.2.2, QuietSafe checks automatically at most once every six hours while running. <b>Remind me later</b> postpones the next automatic check for 24 hours. You can check manually at any time. To turn off <b>Automatically check for updates</b>, clear the checkbox under <b>App information</b> and save. Under <b>Startup</b>, you can select <b>Reopen after a Store update</b>. Windows decides whether the app reopens.</p>
+    <details><summary>Why is there no percentage, or why has progress stopped at 80%?</summary>
+    <p>The progress bar appears when you update inside QuietSafe <strong>from version 1.2.2 to a later version</strong>. Your previous app handles the update to 1.2.2. Updates started in the Store use the Store’s own interface.</p>
+    <p>The bar moves without a number until the Store reports progress. For a single package, 80% means the download is complete. Check whether Windows is waiting for you to confirm installation. Windows may close QuietSafe before you see 100%.</p>
+    <figure><img src="/assets/quietsafe-guide-progress-en.png" alt="Locked vault with the update download progress bar" width="500" height="392" loading="lazy"><figcaption>Example showing simulated progress of 63%</figcaption></figure></details>
+    <details><summary>What is a vault copy from before conversion?</summary>
+    <p>When you first unlock an older vault, QuietSafe may convert its data to a newer format automatically. Allow space for another copy. Open <b>Settings</b> → <b>Vault management</b> → <b>Vault copies from before conversion</b>. Each row represents a whole vault as it was before conversion. Your manual backups are in the folders you chose.</p>
+    <p>Identify the copy by its folder code, select <b>Restore a copy</b> and enter an unused name. Open the restored vault with its password from before conversion. This restores earlier data and keeps the installed app version. <a href="#delete">When and how to delete the old copy</a></p></details>
+    <details><summary>My older version does not have these options</summary>
+    <p>Versions 1.2.0 and 1.2.1 check automatically at most once a day. If you’re using 1.1.4 and there’s no update button, check for updates directly in the Microsoft Store.</p>
+    <p>If built-in backup is unavailable, finish all transfers and close QuietSafe. Copy the entire vault folder to an external drive, including <code>vault.json</code>, the <code>data</code> folder and hidden files. If you are unsure whether you have the complete vault, keep all original data and <a href="/en/support/#quietsafe">contact support</a>.</p></details>
+    <a class="back" href="#topics">↑ Back to contents</a>
+  </section>
+  <section id="faq">
+    <h2>Common questions and troubleshooting</h2>
+    <details><summary>What if I forgot my master password?</summary>
+    <p>Check the selected vault, keyboard layout and Caps Lock. After three incorrect attempts, wait 60 seconds. If you know the password to an earlier backup, you can <a href="#restore">recover the files it contains</a>. Support cannot find or reset the password.</p></details>
+    <details><summary>Why can’t I see my vault or some of my files?</summary>
+    <p>Check your Windows account and the vault label. Clear the name filter and expand the folders. If anything is missing, avoid creating a vault with the same name, merging folders or deleting files. Keep your backups and any copies from before conversion.</p></details>
+    <details><summary>What if adding or deleting files was interrupted?</summary>
+    <p>Unlock the same vault. If asked whether to finish an operation, check the name, the operation and the file count. <b>Yes</b> completes the operation shown, including any deletion. If unsure, select <b>No</b>. The vault stays read-only and you can decide again the next time you unlock it. If an error or conflict is reported, keep every copy.</p></details>
+    <details><summary>Can I add a large video?</summary>
+    <p>Allow enough free space for the whole file plus some extra room for encryption. An export also needs space at the destination. For individual files of 4 GiB or more, use a drive such as NTFS or exFAT. FAT32 cannot hold files of that size. Monitor long transfers because locking the vault can interrupt them.</p></details>
+    <details><summary>Where can I get help?</summary>
+    <p>Tell <a href="/en/support/#quietsafe">QuietSafe support</a> your app version, Windows version, the last step you took and the error message. Leave out passwords, private file paths, vault contents and personal documents.</p></details>
+    <a class="back" href="#topics">↑ Back to contents</a>
   </section>
 </div>

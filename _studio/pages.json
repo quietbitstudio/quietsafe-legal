@@ -99,12 +99,12 @@
     "cs": [
       "/quietsafe/prirucka/",
       "QuietSafe – uživatelská příručka",
-      "Jak vytvořit trezor v QuietSafe pro Windows, přidat soubor, vytvořit a ověřit zálohu a co dělat při potížích."
+      "QuietSafe pro Windows krok za krokem. Jak vytvořit trezor, kopírovat a prohlížet soubory, ověřit zálohu, přenést data na jiný počítač a smazat trezor."
     ],
     "en": [
       "/en/quietsafe/guide/",
       "QuietSafe user guide",
-      "Learn how to create a vault in QuietSafe for Windows, add a file, make and check backups, and troubleshoot common problems."
+      "Learn how to use QuietSafe for Windows, copy and view files, verify a backup, move your vault to another PC and delete a vault."
     ]
   }
 }

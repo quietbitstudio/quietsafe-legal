@@ -21,21 +21,21 @@
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>QuietSafe – uživatelská příručka | QuietBit Studio</title>
-  <meta name="description" content="Jak vytvořit trezor v QuietSafe pro Windows, přidat soubor, vytvořit a ověřit zálohu a co dělat při potížích.">
+  <meta name="description" content="QuietSafe pro Windows krok za krokem. Jak vytvořit trezor, kopírovat a prohlížet soubory, ověřit zálohu, přenést data na jiný počítač a smazat trezor.">
   <link rel="canonical" href="https://quietbitstudio.cz/quietsafe/prirucka/">
   <link rel="alternate" hreflang="cs" href="https://quietbitstudio.cz/quietsafe/prirucka/">
   <link rel="alternate" hreflang="en" href="https://quietbitstudio.cz/en/quietsafe/guide/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="cs_CZ">
   <meta property="og:title" content="QuietSafe – uživatelská příručka | QuietBit Studio">
-  <meta property="og:description" content="Jak vytvořit trezor v QuietSafe pro Windows, přidat soubor, vytvořit a ověřit zálohu a co dělat při potížích.">
+  <meta property="og:description" content="QuietSafe pro Windows krok za krokem. Jak vytvořit trezor, kopírovat a prohlížet soubory, ověřit zálohu, přenést data na jiný počítač a smazat trezor.">
   <meta property="og:url" content="https://quietbitstudio.cz/quietsafe/prirucka/">
   <meta property="og:image" content="https://quietbitstudio.cz/assets/quietbit-studio-google-1200.png">
   <meta name="theme-color" content="#091428">
   <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/studio.css?v=3">
-  <link rel="stylesheet" href="/studio-language.css?v=2">
+  <link rel="stylesheet" href="/studio-language.css?v=2"><link rel="stylesheet" href="/studio-guide.css?v=1">
   <link rel="stylesheet" href="/uet-consent.css">
   <script src="/uet-consent.js?v=20261212"></script>
 
@@ -60,62 +60,216 @@
     </div>
   </header>
   <main id="obsah" tabindex="-1">
-    <section class="container page-intro">
-  <p class="eyebrow"><a class="text-link" href="/quietsafe/cs/">QuietSafe</a></p>
+    <section class="container page-intro guide-intro">
+  <p class="eyebrow"><a class="text-link" href="/quietsafe/cs/"><img src="/assets/quietsafe-icon.png" width="36" height="36" alt="">QuietSafe</a> <span>1.2.2 · Windows</span></p>
   <h1>Uživatelská příručka</h1>
-  <p>Začněte jedním zkušebním souborem. Vyzkoušejte si, jak ho do trezoru uložit, znovu otevřít a zálohovat.</p>
+  <p>QuietSafe uchovává šifrované kopie souborů ve vašem počítači. Začněte jednou fotografií nebo přejděte rovnou na <a href="#copy">kopírování souborů</a>, <a href="#restore">přenos trezoru</a> či <a href="#delete">smazání trezoru</a>.</p>
 </section>
 <div class="container guide">
-  <nav aria-label="Obsah příručky">
+  <nav id="topics" aria-label="Obsah příručky">
     <a href="#start">První trezor</a>
-    <a href="#backup">Zálohy a obnova</a>
-    <a href="#faq">Časté otázky</a>
+    <a href="#files">Soubory a složky</a>
+    <a href="#copy">Kopírování a export</a>
+    <a href="#view">Hledání a prohlížení</a>
+    <a href="#backup">Zálohování</a>
+    <a href="#restore">Obnova a přenos</a>
+    <a href="#manage">Správa trezoru</a>
+    <a href="#delete">Mazání</a>
+    <a href="#settings">Nastavení a ochrana</a>
+    <a href="#license">Zkouška a nákup</a>
     <a href="#updates">Aktualizace</a>
+    <a href="#faq">Časté otázky</a>
   </nav>
   <section id="start">
-    <h2>První trezor</h2>
+    <h2>První spuštění a odemknutí</h2>
+    <p>Pokud už máte trezor, vyberte ho v seznamu a odemkněte původním heslem. Máte zálohu z jiného počítače? Přejděte rovnou na <a href="#restore">obnovu</a>.</p>
     <ol>
-      <li>V nabídce Start ve Windows vyhledejte QuietSafe. Zvolte vytvoření nového trezoru a pojmenujte ho.</li>
-      <li>Zadejte dlouhé, jedinečné hlavní heslo a potvrďte ho. Uschovejte ho na bezpečném místě mimo trezor. QuietBit Studio ho nedokáže obnovit.</li>
-      <li>Odemkněte trezor a zvolte <strong>Přidat soubor</strong>. Vyberte třeba fotografii. QuietSafe do trezoru uloží zašifrovanou kopii. Původní soubor zůstane na svém místě mimo ochranu trezoru.</li>
-      <li>Zvolte <strong>Zamknout</strong>. Znovu vyberte svůj trezor, zadejte heslo a zkontrolujte, že fotografii otevřete. Po práci trezor opět zamkněte.</li>
+      <li>Nainstalujte QuietSafe z <a href="https://apps.microsoft.com/detail/9PLM3BWGZHS3?hl=cs-CZ" target="_blank" rel="noopener">Microsoft Storu</a> a otevřete ho z nabídky Start. Při prvním spuštění si vyberte jazyk. Pokud chcete ikonu na ploše, zaškrtněte <b>Vytvořit zástupce na ploše</b>. Zvolte <b>Spustit QuietSafe</b>.</li>
+      <li>Klikněte na <b>Vytvořit nový trezor</b>. Zadejte název, třeba „Cestovní deník“. Pokud zvolíte <b>Skrýt název trezoru do odemčení</b>, poznamenejte si označení začínající <code>QS-</code>. Pod ním trezor příště najdete.</li>
+      <li>Dvakrát napište dlouhé, jedinečné hlavní heslo. Minimum je 8 znaků. Uschovejte ho bezpečně mimo trezor. Při vytváření prvního trezoru si přečtěte upozornění i licenční podmínky a obě volby potvrďte, pokud souhlasíte. Klikněte na <b>Vytvořit trezor</b>.</li>
+      <li>Vyberte svůj trezor, napište hlavní heslo a klikněte na <b>Odemknout trezor</b>. Vlevo uvidíte jeho název. Až skončíte, klikněte nahoře na <b>Zamknout</b>.</li>
     </ol>
+    <p class="note"><strong>Hlavní heslo si volíte sami.</strong> Heslo k účtu Microsoft trezor neodemkne. QuietBit Studio nemůže zapomenuté heslo obnovit.</p>
+    <p>Chcete se nejdřív jen rozhlédnout? Ve <a href="#license">zkušební verzi</a> můžete otevřít ukázkový trezor se smyšlenými soubory.</p>
+    <a class="back" href="#topics">↑ Zpět na obsah</a>
+  </section>
+  <section id="files">
+    <h2>Přidání souborů a složek</h2>
+    <ol>
+      <li>V odemčeném trezoru klikněte na <b>Nová složka</b>. Napište třeba „Dovolená“ a potvrďte. Další úroveň vytvoříte pravým tlačítkem na této složce přes <b>Nová podsložka</b>.</li>
+      <li>Klikněte na <b>Přidat soubor</b>. V počítači vyberte například fotografii a potvrďte výběr. V dalším okně zvolte „Dovolená“ nebo přímo trezor, pokud soubor nechcete ve složce.</li>
+      <li>Počkejte na dokončení. Rozbalte složku šipkou vlevo a dvakrát klikněte na fotografii. Zkuste trezor zamknout, znovu odemknout a fotografii otevřít.</li>
+    </ol>
+    <p class="note">QuietSafe přidá <strong>šifrovanou kopii</strong>. Původní fotografie zůstane na původním místě, kde ji QuietSafe nechrání. Před případným odstraněním originálu ověřte kopii i <a href="#backup">nezávislou zálohu</a>.</p>
+    <details><summary>Jak přidat celou složku nebo více souborů?</summary>
+    <p>V Průzkumníku podržte <kbd>Ctrl</kbd> pro jednotlivé soubory nebo <kbd>Shift</kbd> pro souvislý výběr. Přetáhněte výběr do cílové složky v trezoru. Přetažením složky na volnou plochu okna si můžete vybrat <b>Zachovat strukturu složek</b> nebo <b>Sloučit do jedné složky</b>. Po dokončení zkontrolujte i případné chyby.</p></details>
+    <details><summary>Jak soubor přejmenovat nebo přesunout?</summary>
+    <p>Klikněte na položku pravým tlačítkem. Zvolte <b>Přejmenovat</b> a potvrďte nový název nebo <b>Přesunout do složky</b> a vyberte cíl. Soubory a složky přesouvejte zvlášť. Přesun změní umístění uvnitř trezoru, druhá kopie nevznikne.</p></details>
+    <a class="back" href="#topics">↑ Zpět na obsah</a>
+  </section>
+  <section id="copy">
+    <h2>Jak zkopírovat soubory z trezoru</h2>
+    <p>Potřebujete dokument upravit v jiné aplikaci nebo někomu předat fotografii? Použijte export. Pro přenos celého chráněného trezoru použijte <a href="#backup">šifrovanou zálohu</a>.</p>
+    <ol>
+      <li>Vlevo označte soubor, více souborů nebo složku. Klikněte pravým tlačítkem a vyberte <b>Exportovat nešifrovanou kopii…</b>. Pokud chcete vyexportovat vše, klikněte pravým tlačítkem na horní řádek s názvem trezoru.</li>
+      <li>Po přečtení upozornění potvrďte <b>Ano</b> a vyberte bezpečné místo mimo trezor. U jednoho souboru zkontrolujte název, abyste nepřepsali jiný soubor. Při exportu složky se zachová její členění.</li>
+      <li>Po dokončení otevřete kopii v cílové složce. Soubor v trezoru zůstává beze změny. Upravený dokument přidejte zpět přes <b>Přidat soubor</b>, ideálně s novým názvem.</li>
+    </ol>
+    <p class="warning"><strong>Exportovaná kopie je čitelná i po zamknutí.</strong> Synchronizovaná složka ji může odeslat do cloudu. Při přerušení exportu zůstávají dokončené kopie v cíli.</p>
+    <p>Chcete zachovat původní soubor i v jiném trezoru? Po exportu první trezor zamkněte, otevřete druhý a přidejte kopii. Po kontrole pamatujte na čitelný soubor mimo oba trezory. Prohlížeče v QuietSafe omezují kopírování textu do schránky.</p>
+    <a class="back" href="#topics">↑ Zpět na obsah</a>
+  </section>
+  <section id="view">
+    <h2>Jak soubor najít a otevřít</h2>
+    <p>Jedním kliknutím zobrazíte náhled nebo informace o souboru. Dvojklikem otevřete podporovaný soubor ve vestavěném prohlížeči. Tlačítko <b>Skrýt náhled</b> uvolní místo pro seznam. <a href="/quietsafe/cs/#galerie-1">Prohlédnout okno trezoru</a></p>
+    <h3>Znám název nebo část textu</h3>
+    <p>Do pole <b>Hledat podle názvu…</b> napište třeba <code>.pdf</code>. Vymazáním dotazu opět zobrazíte celý seznam.</p>
+    <p>Pro hledání uvnitř dokumentů zvolte <b>Hledat v obsahu</b> nebo <kbd>Ctrl + Shift + F</kbd>. Napište třeba číslo faktury, stiskněte <kbd>Enter</kbd> a na výsledek dvakrát klikněte. V otevřeném dokumentu zkuste <kbd>Ctrl + F</kbd>. <a href="/quietsafe/cs/#galerie-4">Ukázka hledání</a></p>
+    <p>Hledání v obsahu vynechává snímky bez textové vrstvy, média, obsah archivů a příloh. U velkých dokumentů může být neúplné. Limit je 16 MiB na šifrovaný soubor a u prostého textu navíc 8 MiB na text. Zkontrolujte i údaj o vynechaných souborech.</p>
+    <h3>Co mohu otevřít přímo v trezoru?</h3>
+    <p>Uložit můžete libovolný typ souboru. Vestavěné prohlížeče dešifrují obsah v paměti a slouží ke čtení a přehrávání. Nemusíte kvůli tomu ukládat čitelnou kopii na disk. Pokud náhled chybí nebo chcete soubor upravit v jiné aplikaci, můžete ho <a href="#copy">exportovat</a>.</p>
+    <details><summary>Fotografie, PDF, video a hudba</summary>
+    <p>U obrázků (např. JPG a PNG) listujte šipkami, klávesa <kbd>F11</kbd> přepíná celou obrazovku. V PDF klikněte na miniaturu stránky nebo použijte <kbd>Page Down</kbd> a <kbd>Page Up</kbd>.</p>
+    <p>Označte jedno nebo více videí či nahrávek a pravým tlačítkem zvolte <b>Otevřít</b>. Mezerník pozastaví přehrávání, šipky vlevo a vpravo posunou záznam o pět sekund. Pořadí změníte tažením v seznamu. Odebrání ze seznamu přehrávání nesmaže soubor. Přehrávání například MP4 a MP3 závisí i na kodecích ve Windows.</p></details>
+    <details><summary>Dokumenty, tabulky, prezentace a knihy</summary>
+    <p>Prohlédnete si například TXT, Markdown, HTML, RTF, DOCX, ODT, text snímků PPTX i knihy EPUB. Rozložení se může lišit od originálu. U CSV a TSV lze změnit oddělovač a filtrovat řádky. V XLSX a ODS přepínejte mezi listy, ukotvěte první řádek nebo zobrazte vzorce. Výsledky uložené v souboru nemusí být aktuální.</p></details>
+    <details><summary>Archivy ZIP a uložené e-maily EML</summary>
+    <p>V ZIP vyberte položku a zvolte <b>Otevřít</b>. V EML vyberte přílohu a zvolte <b>Otevřít přílohu</b>. Podporovaný obsah se otevře v dalším okně. Po zamknutí trezoru se prohlížeče zavřou.</p></details>
+    <a class="back" href="#topics">↑ Zpět na obsah</a>
   </section>
   <section id="backup">
-    <h2>Zálohy a obnova</h2>
-    <p>Důležité soubory uchovávejte také na samostatném chráněném úložišti. Před aktualizací nebo změnou hesla ověřte, že máte použitelnou zálohu.</p>
-    <p><strong>Ve verzi 1.1.4.0 z Microsoft Storu</strong> nechte dokončit všechny přenosy a ukončete QuietSafe. Na externí disk zkopírujte celou složku trezoru včetně souboru <code>vault.json</code>, podsložky <code>data</code> a skrytých souborů. Windows mohou data ukládat na více místech. Pokud si nejste jistí, že máte celý trezor, ponechte všechny původní soubory a <a href="/podpora/">obraťte se na podporu</a>.</p>
-    <p><strong>V připravované aktualizaci</strong> najdete na přihlašovací obrazovce tři samostatné volby.</p>
-    <ol>
-      <li><strong>Zálohovat trezor.</strong> Vyberte trezor, zadejte jeho hlavní heslo a zvolte cílovou složku na externím disku.</li>
-      <li><strong>Ověřit zálohu.</strong> Vyberte složku se zálohou a zadejte heslo platné při jejím vytvoření. Počkejte na výsledek zkušební obnovy. Pokud se některé soubory nepodařilo ověřit, uschovejte všechny kopie.</li>
-      <li><strong>Obnovit ze zálohy.</strong> Pro trvalou obnovu vyberte složku zálohy a zadejte volný název, třeba „Obnova 1“. Obnovený trezor odemkněte tehdejším heslem a zkontrolujte obsah.</li>
-    </ol>
-    <p>Po dokončení práce disk bezpečně odpojte. Po změně hlavního hesla vytvořte novou zálohu.</p>
+    <h2>Jak vytvořit a ověřit zálohu</h2>
+    <div class="side">
+      <div>
+        <p>Nechte doběhnout přenosy a klikněte na <b>Zamknout</b>. Volby pro zálohování najdete pod tlačítkem pro vytvoření trezoru.</p>
+        <ol>
+          <li>Klikněte na <b>Zálohovat trezor</b>. Vyberte správný trezor, zadejte jeho hlavní heslo a zvolte <b>Vybrat cílovou složku</b>.</li>
+          <li>Klikněte na <b>Vybrat složku</b>. Vyberte vlastní složku na externím disku mimo trezory a starší zálohy.</li>
+          <li>Zkontrolujte cíl a klikněte na <b>Vytvořit zálohu</b>. Neodpojujte disk. Počkejte na potvrzení a poznamenejte si název nové podsložky s datem a časem.</li>
+        </ol>
+      </div>
+      <figure><img src="/assets/quietsafe-guide-login-cs.png" alt="Zamčený Cestovní deník s tlačítky pro zálohu, obnovu a ověření" width="500" height="510" loading="lazy"><figcaption>Obrazovka odemknutí trezoru</figcaption></figure>
+    </div>
+    <h3>Ověření zálohy nanečisto</h3>
+    <p>Klikněte na <b>Ověřit zálohu</b>. Vyberte přímo novou podsložku, například <code>QuietSafe 2026-12-26 14-30-00</code>. Uvnitř má být soubor <code>vault.json</code> a složka <code>data</code>. Zadejte <strong>heslo platné při zálohování</strong> a znovu klikněte na <b>Ověřit zálohu</b>.</p>
+    <p>QuietSafe potřebuje na počítači volné místo na dočasnou kopii. V seznamu nepřibude nový trezor. Pokud se nepodařilo ověřit všechny soubory, ponechte si všechny kopie. Po dokončení disk bezpečně odpojte.</p>
+    <details><summary>Zapamatování složky, odpojený disk a OneDrive</summary>
+    <p>Volba <b>Zapamatovat si tuto složku pro tento trezor</b> příště nabídne stejný cíl po ověření hesla. Další zálohu vždy spouštíte sami. Když disk chybí, připojte ho a zvolte <b>Zkusit znovu</b> nebo použijte <b>Změnit složku</b>. Volba <b>Zapomenout cestu</b> odstraní uloženou cestu, zálohy ponechá.</p>
+    <p>Synchronizovaná složka může odeslat kopii do cloudu. Pokud QuietSafe upozorní na možnou synchronizaci, zvolte <b>Přesto uložit</b> pouze tehdy, když si to přejete. Na výběr cíle a potvrzení máte po ověření hesla dvě minuty. Samotné kopírování může trvat déle.</p></details>
+    <a class="back" href="#topics">↑ Zpět na obsah</a>
   </section>
-  <section id="faq">
-    <h2>Časté otázky</h2>
-    <details>
-      <summary>Co když jsem zapomněl hlavní heslo?</summary>
-      <p>Zkontrolujte, že jste vybrali správný trezor a rozložení klávesnice. Pokud máte starší zálohu a znáte tehdejší heslo, můžete se vrátit k souborům z doby zálohování. Podpora heslo nedokáže zjistit ani resetovat.</p>
-    </details>
-    <details>
-      <summary>Jaký je rozdíl mezi zálohou a exportem?</summary>
-      <p>Záloha uchovává zašifrovaný trezor. Export vytvoří čitelnou kopii vybraného souboru mimo trezor. Zamknutí QuietSafe tuto kopii neochrání.</p>
-    </details>
-    <details>
-      <summary>Jak přidám QuietSafe na plochu?</summary>
-      <p>Stiskněte <kbd>Win + R</kbd>, zadejte <code>shell:AppsFolder</code> a potvrďte klávesou Enter. Klikněte pravým tlačítkem na QuietSafe, zvolte <strong>Vytvořit zástupce</strong> a potvrďte umístění na ploše.</p>
-    </details>
-    <details>
-      <summary>Co mám dělat, když trezor chybí nebo je prázdný?</summary>
-      <p>Zkontrolujte, pod kterým účtem Windows jste přihlášení. Nevytvářejte nový trezor se stejným názvem, neslučujte složky a nemažte původní data. <a href="/podpora/">Podpoře</a> popište poslední krok a případné chybové hlášení. Neposílejte heslo, soukromé cesty ani soubory trezoru.</p>
-    </details>
+  <section id="restore">
+    <h2>Obnova a přenos na jiný počítač</h2>
+    <p>Pro přenos na nový počítač nejprve na původním počítači <a href="#backup">vytvořte a ověřte zálohu</a>. Přeneste celou složku zálohy. Samotné soubory <code>.viq</code> nestačí. Přihlášení do Storu nepřenáší obsah trezoru.</p>
+    <ol>
+      <li>Na cílovém počítači otevřete stejnou nebo novější verzi QuietSafe. Na obrazovce odemknutí zvolte <b>Obnovit ze zálohy</b>. Trezor nemusíte předem zakládat.</li>
+      <li>Vyberte složku konkrétní zálohy s datem a časem. Zadejte volný název, třeba „Obnova 1“. Bude vidět před odemčením. Původní jméno můžete použít, pokud ho zatím žádný trezor nepoužívá.</li>
+      <li>Klikněte na <b>Obnovit kopii</b>. Novou kopii vyberte v seznamu a odemkněte heslem z doby zálohy. Spusťte <a href="#manage">kontrolu trezoru</a> a otevřete několik starších i novějších souborů.</li>
+    </ol>
+    <p>Obnovený trezor je samostatný. Původní trezor i záloha zůstanou beze změny. Změny mezi počítači se samy nesynchronizují.</p>
+    <details><summary>Jak obnovím jen jeden omylem smazaný soubor?</summary>
+    <p>Obnovte zálohu, která soubor ještě obsahuje, pod jiným názvem. V obnoveném trezoru použijte <a href="#copy">export</a> jen na hledaný soubor. Zamkněte kopii, otevřete svůj běžný trezor a přidejte do něj soubor. Zkontrolujte výsledek a pamatujte na čitelnou kopii mimo trezor.</p></details>
+    <a class="back" href="#topics">↑ Zpět na obsah</a>
+  </section>
+  <section id="manage">
+    <h2>Kontrola trezoru, název a heslo</h2>
+    <div class="side">
+      <div>
+        <p>Odemkněte správný trezor a otevřete <b>Nastavení</b> → <b>Správa trezoru</b>. V ukázkovém trezoru tyto možnosti nenajdete.</p>
+        <h3>Kontrola souborů</h3>
+        <p>Po dokončení přenosů klikněte na <b>Zkontrolovat trezor</b>. Porovnejte počet čitelných souborů s celkovým počtem. Kontrola soubory neopravuje ani nemaže. Pokud něco chybí nebo je nečitelné, zastavte změny a uchovejte všechny kopie.</p>
+        <h3>Změna názvu</h3>
+        <p>Klikněte na <b>Přejmenovat trezor</b>, zadejte nový název a potvrďte. U skrytého názvu se změní jméno uvnitř, označení před odemčením zůstane stejné.</p>
+      </div>
+      <figure><img src="/assets/quietsafe-guide-management-cs.png" alt="Rozbalená Správa trezoru s kontrolou, kopiemi, přejmenováním, změnou hesla a smazáním" width="350" height="576" loading="lazy"><figcaption>Správa odemčeného trezoru</figcaption></figure>
+    </div>
+    <h3>Změna hlavního hesla</h3>
+    <ol>
+      <li>Nejprve <a href="#backup">ověřte zálohu</a>. Zvolte <b>Změnit hlavní heslo</b>. Zadejte současné heslo a dvakrát nové, odlišné heslo.</li>
+      <li>Pro běžnou změnu ponechte výchozí volby. Pokud mohl někdo získat heslo i kopii trezoru, zvažte <b>Vyměnit také šifrovací klíč</b>. Tato volba přešifruje celý aktuální trezor a vyžaduje místo na další kopii.</li>
+      <li>Vyberte <b>Změnit heslo</b> a potvrďte <b>Ano</b>. Počkejte na dokončení. Zamkněte trezor, vyzkoušejte nové heslo a vytvořte a ověřte novou zálohu.</li>
+    </ol>
+    <p><strong>Starší zálohy dál používají tehdejší heslo.</strong> Výměna klíče nezmění kopie, které už má někdo jiný.</p>
+    <a class="back" href="#topics">↑ Zpět na obsah</a>
+  </section>
+  <section id="delete">
+    <h2>Jak smazat soubor, složku nebo trezor</h2>
+    <p class="warning"><strong>Mazání je nevratné.</strong> QuietSafe nemá koš a nepřesouvá odstraněné položky do koše Windows. Co chcete zachovat, nejprve <a href="#backup">zálohujte a ověřte</a>.</p>
+    <h3>Jeden soubor nebo složka</h3>
+    <p>V seznamu klikněte na položku pravým tlačítkem a vyberte <b>Smazat</b>. Zkontrolujte výběr a potvrďte. Složka se smaže včetně obsahu a všech podsložek. Původní soubor v počítači zůstane na místě.</p>
+    <h3>Celý trezor v tomto počítači</h3>
+    <ol>
+      <li>Odemkněte trezor, který chcete smazat. Zkontrolujte název nahoře v seznamu a u skrytého názvu také označení z přihlášení.</li>
+      <li>Otevřete <b>Nastavení</b> → <b>Správa trezoru</b> → <b>Smazat trezor</b>. Znovu si přečtěte název v upozornění. Při pochybnostech zvolte <b>Ne</b>.</li>
+      <li>Pokud opravdu chcete odstranit celý trezor se všemi soubory, zvolte <b>Ano</b>. V druhém okně zkontrolujte název ještě jednou. Druhé <b>Ano</b> trezor smaže a vrátí vás na obrazovku odemknutí.</li>
+    </ol>
+    <p>Samostatné zálohy, exporty, kopie před převodem a trezory na jiných počítačích zůstávají. Pokud se smazání nepodaří dokončit, zbylé soubory ručně nemažte a <a href="/podpora/#quietsafe">kontaktujte podporu</a>.</p>
+    <details><summary>Chci odstranit jen starou kopii před převodem</summary>
+    <p>Nejprve ověřte, že převedený trezor funguje a máte samostatnou ověřenou zálohu. V <b>Nastavení</b> → <b>Správa trezoru</b> → <b>Kopie trezorů před převodem</b> vyberte řádek podle kódu složky z oznámení o převodu. Samotné datum nestačí.</p>
+    <p>Zvolte <b>Odstranit kopii</b>, zadejte heslo před převodem a klikněte na <b>Ověřit heslo</b>. Znovu zkontrolujte kód a případně název. Potvrďte zaškrtnutím, jen pokud jste nový trezor i zálohu skutečně ověřili. Kliknutím na <b>Trvale odstranit</b> ihned smažete vybranou starou kopii. Další dotaz už se neobjeví.</p></details>
+    <a class="back" href="#topics">↑ Zpět na obsah</a>
+  </section>
+  <section id="settings">
+    <h2>Zamykání, soukromí a další nastavení</h2>
+    <p>Po odemčení otevřete <b>Nastavení</b>. Kliknutím na název rozbalíte danou část. Změny voleb potvrďte tlačítkem <b>Uložit</b>.</p>
+    <h3>Automatické zamykání a snímání obrazovky</h3>
+    <p>V části <b>Bezpečnost</b> zvolte 5, 10 nebo 30 minut nečinnosti. Výchozí doba je 10 minut. Volba <b>Při nečinnosti nezamykat</b> vypíná časovač. Při odchodu použijte <b>Zamknout</b> a počítač zamkněte klávesami <kbd>Win + L</kbd>.</p>
+    <p>Volba <b>Omezit snímání oken QuietSafe (Windows)</b> je ve výchozím stavu zapnutá. Účinek závisí na Windows. Při upozornění na nechráněné okno trezor před sdílením obrazovky zamkněte.</p>
+    <details><summary>Jak vygeneruji a zkopíruji nové heslo?</summary>
+    <p>V horní liště odemčeného trezoru otevřete <b>Generátor hesel</b>. Vyberte délku a druhy znaků, klikněte na <b>Vygenerovat</b> a podle potřeby na <b>Kopírovat</b>. Vložte heslo do cílového pole pomocí <kbd>Ctrl + V</kbd>. Generátor sám <a href="#manage">hlavní heslo nezmění</a>.</p>
+    <p>Po 30 sekundách nebo při zamknutí se aplikace pokusí heslo ze schránky odstranit, pokud v ní stále je. Jiné aplikace mohou schránku číst. Na sdíleném počítači hesla raději nekopírujte.</p></details>
+    <details><summary>Jak změním jazyk, nápovědu nebo ikonu na ploše?</summary>
+    <p>V části <b>Jazyk</b> vyberte jeden ze 13 jazyků. V části <b>Nápověda</b> zapněte nebo vypněte <b>Zobrazovat nápovědu při najetí myší</b>. Změny uložte. V části <b>Spouštění</b> tlačítko <b>Vytvořit zástupce na ploše</b> vytvoří zástupce ihned. Podmínky a zásady soukromí najdete v části <b>Licence a právní informace</b>.</p></details>
+    <a class="back" href="#topics">↑ Zpět na obsah</a>
+  </section>
+  <section id="license">
+    <h2>Bezplatná zkouška a plná verze</h2>
+    <p>V Microsoft Storu je jedna aplikace QuietSafe. Zkouška a plná verze používají stejnou instalaci. Pokud už aplikaci vlastníte, Store může rovnou nabídnout instalaci nebo otevření.</p>
+    <h3>Vyzkoušejte si aplikaci bez vlastních dat</h3>
+    <p>Na obrazovce odemknutí počkejte na ověření licence. V panelu <b>QuietSafe zdarma</b> vyberte <b>Otevřít ukázkový trezor</b>. Uvnitř si vyzkoušejte třeba otevření obrázku, PDF, tabulky a archivu ZIP. Ukázka je jen pro čtení a nezabírá žádné z vašich míst. Vraťte se tlačítkem <b>Zamknout</b>.</p>
+    <h3>Jaké jsou limity zkoušky?</h3>
+    <p>Bez časového omezení můžete přidávat do jednoho vlastního trezoru až <strong>5 souborů</strong>. Archivy se počítají mezi těchto pět a dohromady mohou mít <strong>50 MB</strong>. Složky se nepočítají, soubory v nich ano. Čtyři videa a jeden dokument obsadí všech pět míst. Při překročení limitu se z výběru nic nepřidá.</p>
+    <h3>Přechod na plnou verzi</h3>
+    <p>Vyberte <b>Koupit plnou verzi</b>. Cenu uvidíte a nákup potvrdíte ve Storu. Po návratu případně klikněte na kruhovou šipku <b>Ověřit nákup</b>. Po potvrzení licence zmizí panel i limity zkoušky. Pokračujete ve stejném trezoru se stejným heslem.</p>
+    <details><summary>Už jsem zaplatil, ale aplikace hlásí omezení</summary>
+    <p>V Microsoft Storu zkontrolujte účet, ze kterého jste QuietSafe koupili. Připojte se k internetu a podle hlášení zvolte <b>Ověřit licenci</b> nebo <b>Ověřit nákup</b>. Znovu neplaťte a aplikaci neresetujte. Do ověření se mohou omezit nové importy. Stávající soubory můžete dál otevřít, exportovat a zálohovat. Kvůli limitu nic nemažte.</p>
+    <p>Od verze 1.2.1 stačí při kontrole během přidávání chvíli počkat. Pokud to licence dovolí, přenos začne sám. Zamčením zrušíte čekající výběr.</p></details>
+    <a class="back" href="#topics">↑ Zpět na obsah</a>
   </section>
   <section id="updates">
-    <h2>Aktualizace</h2>
-    <p><strong>QuietSafe 1.1.4.0.</strong> Dostupné aktualizace hledejte v Microsoft Storu. Původní aplikaci ponechte nainstalovanou. Odinstalací nebo resetem můžete přijít o místní data. Po aktualizaci odemkněte původní trezor a zkontrolujte starší i nedávno přidané soubory.</p>
-    <p><strong>Připravovaná aktualizace.</strong> V <a href="/quietsafe/cs/#galerie">galerii QuietSafe</a> si můžete prohlédnout hledání v obsahu dokumentů, nové prohlížeče i ověřování záloh. Tyto ukázky se mohou lišit od vaší nainstalované verze.</p>
+    <h2>Jak aktualizovat QuietSafe</h2>
+    <ol>
+      <li>Nejprve <a href="#backup">ověřte zálohu</a>. V odemčeném trezoru otevřete <b>Nastavení</b> → <b>Informace o aplikaci</b>. Uvidíte číslo verze. Klikněte na <b>Zkontrolovat aktualizace</b>. Samotná kontrola instalaci nespustí.</li>
+      <li>Dokončete rozpracované přenosy. Zvolte <b>Aktualizovat nyní</b>. QuietSafe zavře prohlížeče a zamkne trezor. Postupujte podle pokynů Microsoft Storu. I po zrušení instalace zůstane trezor zamčený.</li>
+      <li>Pokud se QuietSafe sám neotevře, spusťte ho z nabídky Start. Odemkněte původní trezor dosavadním heslem a zkontrolujte soubory. <strong>Kvůli aktualizaci aplikaci neodinstalovávejte ani neresetujte.</strong> Mohli byste přijít o místní data.</li>
+    </ol>
+    <h3>Kdy se kontrolují aktualizace?</h3>
+    <p>Od verze 1.2.2 kontroluje spuštěný QuietSafe dostupnost automaticky nejvýše jednou za šest hodin. Volba <b>Připomenout později</b> odloží další automatickou kontrolu o 24 hodin. Ruční kontrola funguje kdykoli. V části <b>Informace o aplikaci</b> můžete vypnout <b>Automaticky kontrolovat aktualizace</b> a změnu uložit. V části <b>Spouštění</b> najdete <b>Znovu otevřít po aktualizaci ze Storu</b>. Opětovné spuštění závisí na Windows.</p>
+    <details><summary>Proč nevidím procenta nebo se průběh zastavil na 80 %?</summary>
+    <p>Ukazatel uvidíte při aktualizaci spuštěné v QuietSafe <strong>z verze 1.2.2 na další verzi</strong>. Při přechodu na 1.2.2 ještě pracuje původní aplikace. Aktualizace spuštěné přímo ve Storu mají vlastní zobrazení.</p>
+    <p>Dokud Store nesdělí procenta, lišta se pohybuje bez čísla. U jednoho balíčku znamená 80 % dokončení stahování. Zkontrolujte, zda Windows nečekají na potvrzení instalace. Systém může aplikaci zavřít ještě před zobrazením 100 %.</p>
+    <figure><img src="/assets/quietsafe-guide-progress-cs.png" alt="Zamčený trezor s ukazatelem stahování aktualizace" width="500" height="392" loading="lazy"><figcaption>Ukázka průběhu se simulovanou hodnotou 63 %</figcaption></figure></details>
+    <details><summary>Co je kopie trezoru před převodem?</summary>
+    <p>Při prvním odemčení staršího trezoru může QuietSafe automaticky převést data do novějšího formátu. Nechte dost místa na další kopii. Původní stav najdete v <b>Nastavení</b> → <b>Správa trezoru</b> → <b>Kopie trezorů před převodem</b>. Každý řádek je celý trezor před převodem. Ruční zálohy jsou ve vámi vybraných složkách.</p>
+    <p>Podle kódu složky vyberte kopii, zvolte <b>Obnovit kopii</b> a zadejte volný název. Obnovený trezor otevřete tehdejším heslem. Získáte starší stav dat, verze aplikace se nezmění. <a href="#delete">Kdy a jak starou kopii odstranit</a></p></details>
+    <details><summary>Používám ještě starší verzi bez těchto voleb</summary>
+    <p>Ve verzích 1.2.0 a 1.2.1 probíhá automatická kontrola nejvýše jednou denně. Pokud ve verzi 1.1.4 chybí tlačítko pro kontrolu, otevřete aktualizace přímo v Microsoft Storu.</p>
+    <p>Pokud nemáte vestavěné zálohování, dokončete přenosy a ukončete QuietSafe. Na externí disk zkopírujte celou složku trezoru včetně <code>vault.json</code>, složky <code>data</code> a skrytých souborů. Pokud si nejste jistí, zda máte všechny části, zachovejte původní data a požádejte o pomoc <a href="/podpora/#quietsafe">podporu</a>.</p></details>
+    <a class="back" href="#topics">↑ Zpět na obsah</a>
+  </section>
+  <section id="faq">
+    <h2>Časté otázky a řešení potíží</h2>
+    <details><summary>Co když jsem zapomněl hlavní heslo?</summary>
+    <p>Zkontrolujte vybraný trezor, rozložení klávesnice a Caps Lock. Po třech chybných pokusech počkejte 60 sekund. Pokud znáte heslo ke starší záloze, můžete <a href="#restore">obnovit tehdejší obsah</a>. Podpora heslo nedokáže zjistit ani resetovat.</p></details>
+    <details><summary>Proč nevidím trezor nebo některé soubory?</summary>
+    <p>Ověřte přihlášený účet Windows a označení trezoru. Vymažte filtr názvu a rozbalte složky. Pokud něco chybí, nezakládejte trezor stejného názvu, neslučujte složky a nemažte soubory. Uchovejte i zálohy a případné kopie před převodem.</p></details>
+    <details><summary>Přidávání nebo mazání se přerušilo. Jak pokračovat?</summary>
+    <p>Odemkněte stejný trezor. Pokud se zobrazí dotaz na dokončení operace, zkontrolujte název, typ operace a počet souborů. <b>Ano</b> dokončí popsanou operaci včetně případného mazání. Při nejistotě zvolte <b>Ne</b>. Trezor zůstane jen pro čtení a při příštím odemčení můžete rozhodnutí zopakovat. Při chybě nebo konfliktu zachovejte všechny kopie.</p></details>
+    <details><summary>Vejde se do trezoru velké video?</summary>
+    <p>Pro šifrovanou kopii počítejte s místem na celý soubor a rezervou navíc. Při exportu potřebujete prostor i v cíli. Pro jednotlivé soubory o velikosti 4 GiB a více použijte například NTFS nebo exFAT. Na FAT32 se nevejdou. Během dlouhého přenosu sledujte průběh, zamknutí ho může přerušit.</p></details>
+    <details><summary>Kam se obrátit při potížích?</summary>
+    <p>Na <a href="/podpora/#quietsafe">podporu QuietSafe</a> napište verzi aplikace a Windows, poslední krok a znění chyby. Vynechte hesla, soukromé cesty, obsah trezoru a osobní dokumenty.</p></details>
+    <a class="back" href="#topics">↑ Zpět na obsah</a>
   </section>
 </div>
   </main>
